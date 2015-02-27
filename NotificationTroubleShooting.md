@@ -22,7 +22,7 @@ To to that:
 2. being logged visit the page: https://www.google.com/settings/security/lesssecureapps
 3. Choose “Allow” to let less secure apps access your Google account. 
 
-Don't be worried of what Google says in generaly about this "less secure apps"; This is in fact a particular setting that affects normal Gmail behaviour but it has no relevance with GlobaLeaks.
+Don't be worried of what Google says in generaly about this "less secure apps"; this is in fact a particular setting that affects normal Gmail behaviour but it has no relevance with GlobaLeaks.
 
 ## Properly configure your GlobaLeaks account with the right SMTP settings:
 1. open your globaleaks instance
