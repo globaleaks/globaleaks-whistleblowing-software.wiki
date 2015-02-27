@@ -32,7 +32,7 @@ Don't be worried of what Google says in generaly about this "less secure apps"; 
 
 Settings 
 
-    Username your gmail account password
+    Username your gmail account email
     Password: your gmail account password
     SMTP server address: smtp.gmail.com
     SMTP server port: 587
