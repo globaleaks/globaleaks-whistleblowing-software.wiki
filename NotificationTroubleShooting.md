@@ -6,7 +6,7 @@ In order to make use of the Gmail Account basically you should do three basic st
 
 1. Create a new Gmail account dedicated to GlobaLeaks
 2. Apply a special configuration to this new account
-3. Configure GLobaLeaks with the right Gmail settings.
+3. Configure GlobaLeaks with the right Gmail settings.
 
 To easily do this, follow this step-by-step guide:
 
