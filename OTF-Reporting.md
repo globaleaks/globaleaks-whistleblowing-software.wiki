@@ -17,3 +17,5 @@ Here is the repository of the periodic reports we produce to illustrate the stat
 * [January 2015 State of Advancement]
 (https://docs.google.com/document/d/16YnFWAGuh69I5ia074N49_DZcXy0y-wFJluWeyoZRgQ/pub)
 
+* [February 2015 State of Advancement]
+(https://docs.google.com/document/d/1sOkagiIEwcqNWMJ4er15ike8n46_lj2ekUrFpaEoC-U/pub)
