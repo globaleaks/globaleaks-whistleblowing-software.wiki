@@ -5,7 +5,12 @@ Before starting installing be sure to have read and satisfied the [[Technical Re
 If you are installing on a Virtual Server, please read [OpenVZ Special Requirement](https://github.com/globaleaks/GlobaLeaks/wiki/Technical-requirements#openvz-special-requirements-nat)
 
 ### Install GlobaLeaks
-GlobaLeaks can be simply installed by cut&past the following coomand on your terminal:
+Be sure to have curl installed; if not cut&paste the following command on your terminal
+```
+apt-get install curl 
+```
+
+GlobaLeaks can be simply installed by cut&paste the following command on your terminal:
 ```
 curl https://deb.globaleaks.org/install-globaleaks.sh | bash
 ```
