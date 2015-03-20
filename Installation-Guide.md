@@ -9,7 +9,6 @@ Be sure to have curl installed; if not, copy&paste the following command on your
 ```
 apt-get install curl 
 ```
-
 GlobaLeaks can be simply installed by copy&paste the following command on your terminal:
 ```
 curl https://deb.globaleaks.org/install-globaleaks.sh | bash
