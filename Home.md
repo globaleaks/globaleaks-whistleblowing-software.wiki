@@ -19,7 +19,7 @@ For Bitcoin donation send you BTC to 1D1pTHEjRiGg1UEZxZRj46yMjapxhc6PZp .
 The following sections represent GlobaLeaks documentation:
 
 * [Glossary](https://docs.google.com/a/evilaliv3.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) section describes GlobaLeaks jargon
-* [Architecture](https://docs.google.com/a/evilaliv3.org/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub) section defines GlobaLeaks security architecture
+* [Architecture](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture) explain GlobaLeaks architecture and concepts
 * [Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki#setup_guide) section provides setup guidelines
 * [Software Security](https://github.com/globaleaks/GlobaLeaks/wiki#software-security) section provides description of Globaleaks security features
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#software-development) section documents Globaleaks Software development
