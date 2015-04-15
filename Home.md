@@ -55,7 +55,7 @@ For a general understanding of the project at large, you can read the [GlobaLeak
 
 ### Software Development Guidelines
 If you are approaching to the development of GlobaLeaks we would suggest you to read the following guidelines:
-- [How to sutup a GlobaLeaks development environment](https://github.com/globaleaks/GlobaLeaks/wiki/setting-up-globaleaks-development-environment)
+- [How to setup a GlobaLeaks development environment](https://github.com/globaleaks/GlobaLeaks/wiki/setting-up-globaleaks-development-environment)
 - [Code styles guidelines for Backend development](https://github.com/globaleaks/GlobaLeaks/wiki/code-style-guidelines-backend)
 - [Code styles guidelines for Client development](https://github.com/globaleaks/GlobaLeaks/wiki/code-style-guidelines-client)
 
