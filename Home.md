@@ -54,7 +54,11 @@ To get a deeper understanding of GlobaLeaks' architecture you should read the
 [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture).
 For a general understanding of the project at large, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub)
 
-To setup the build environment you need follow the [Setting Up GlobaLeaks Software Development](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment)
+If you are approaching to the development of GlobaLeaks we would suggest you to read the following documents:
+- [How to sutup a GlobaLeaks development environment](https://github.com/globaleaks/GlobaLeaks/wiki/setting-up-globaleaks-development-environment)
+- [Code styles guidelines for Backend development](https://github.com/globaleaks/GlobaLeaks/wiki/code-style-guidelines-backend)
+- [Code styles guidelines for Backend development](https://github.com/globaleaks/GlobaLeaks/wiki/code-style-guidelines-client)
+
 
 ### Software Translation
 
