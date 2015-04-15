@@ -11,7 +11,9 @@ apt-get install curl
 ```
 GlobaLeaks can be simply installed by copy&paste the following command on your terminal:
 ```
-curl https://deb.globaleaks.org/install-globaleaks.sh | bash
+wget https://deb.globaleaks.org/install-globaleaks.sh
+chmod +x install-globaleaks.sh
+./install-globaleaks.sh
 ```
 
 ### Configure GlobaLeaks
