@@ -1,5 +1,3 @@
-# Hacking on GLBackend
-
 This documents gives guidelines on where to start looking
 for helping out in developing on GLBackend and what guidelines you
 should follow when writing code. 
