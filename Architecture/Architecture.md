@@ -2,7 +2,7 @@
 
 The following text contains terms also described in [GlobaLeaks Glossary] (https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
 
-# GlobaLeaks Software
+# GlobaLeaks Framework
 
 GlobaLeaks (GL) software enables everyone, even if not technically skilled, to set up whistleblowing platforms.
 
