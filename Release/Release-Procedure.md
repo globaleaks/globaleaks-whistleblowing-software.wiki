@@ -43,7 +43,7 @@ You must first create new tags in the GlobaLeaks tree. Every time either one of 
 
 First edit the client version described in package.json and in bower.json changing the release version:
 
-    $ emacs client/package.json
+    $ vi client/package.json
 
     {
       ...
@@ -52,7 +52,7 @@ First edit the client version described in package.json and in bower.json changi
     }
 
 
-    $ emacs bower.json
+    $ vi bower.json
 
     {
       ...
@@ -67,7 +67,7 @@ Than you have to commit, tag and rebuild it.
 First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.com/globaleaks/GlobaLeaks/blob/master/backend/globaleaks/__init__.py) changing the release tag version:
 
 ```bash
-    $ emacs backend/globaleaks/__init__.py
+    $ vi backend/globaleaks/__init__.py
 ```
     __version__ = '0.1'
 
