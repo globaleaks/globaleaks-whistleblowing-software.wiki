@@ -26,13 +26,13 @@ The following sections represent GlobaLeaks documentation:
 * [Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#infrastructure) section describes our own development architecture
 
 ## Setup Guide
-The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge:
+The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site:
  * [[Technical Requirements]] to setup GlobaLeaks
  * [[Installation Guide]] on how setup GlobaLeaks
  * [[Configuration Guide]] on how to configure GlobaLeaks
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
- * [[Advanced Configuration]] on how to tweak deeply how GlobaLeaks works (settings.py, commandline, init script)
+ * [[Advanced Configuration]] on how to tweak deeply how GlobaLeaks works
  * [[Upgrade Guide]] on how to properly upgrade a GlobaLeaks system
  * [[Integration Guide]] on how to integrate GlobaLeaks within third party websites
 
