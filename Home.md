@@ -18,7 +18,6 @@ To support GlobaLeaks Project you can help us with donations that will goes enti
 
 [![Bitcoin](https://bitpay.com/img/donate-button-md.png)](https://www.globaleaks.org/bitcoin.html)
 
-For Bitcoin donation send you BTC to [1D1pTHEjRiGg1UEZxZRj46yMjapxhc6PZp](bitcoin:1D1pTHEjRiGg1UEZxZRj46yMjapxhc6PZp) 
 
 
 # GlobaLeaks Documentation
