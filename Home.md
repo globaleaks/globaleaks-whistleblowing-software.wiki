@@ -9,11 +9,17 @@ We want to help organization willing to setup a Whistleblowing Initiative for go
 
 GlobaLeaks is free software released under the [GNU Affero General Public License v3](https://github.com/globaleaks/GlobaLeaks/blob/master/LICENSE).
 
-GlobaLeaks makes use of a plethora of selected free softare. For the list of software used in GlobaLeaks refer to [[Technology Selection]].
+GlobaLeaks makes use of a plethora of selected free sofwtare. For the list of software used in GlobaLeaks refer to [[Technology Selection]].
 
 If you need help write send your inquiry to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](http://lists.globaleaks.org/listinfo/globaleaks-talk), chat on irc.oftc.net #globaleaks or [Contact Us Directly](http://logioshermes.org/home/about-mission/) if you want to talk privately.
 
-For Bitcoin donation send you BTC to 1D1pTHEjRiGg1UEZxZRj46yMjapxhc6PZp .
+# Donate
+To support GlobaLeaks Project you can help us with donations that will goes entirely for the software development! 
+
+[![Bitcoin](https://bitpay.com/img/donate-button-md.png)](https://www.globaleaks.org/bitcoin.html)
+
+For Bitcoin donation send you BTC to [1D1pTHEjRiGg1UEZxZRj46yMjapxhc6PZp](bitcoin:1D1pTHEjRiGg1UEZxZRj46yMjapxhc6PZp) 
+
 
 # GlobaLeaks Documentation
 The following sections represent GlobaLeaks documentation:
