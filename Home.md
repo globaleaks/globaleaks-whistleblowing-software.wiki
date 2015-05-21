@@ -18,7 +18,7 @@ To support GlobaLeaks Project you can help us with donations that will goes enti
 
 [![Bitcoin](https://bitpay.com/img/donate-button-md.png)](https://www.globaleaks.org/bitcoin.html)
 
-[![PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id= 22CAHH6GRRCTC)
+[![PayPal](https://www.paypalobjects.com/en_US/i/btn/x-click-butcc-donate.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id= 22CAHH6GRRCTC)
 
 
 # GlobaLeaks Documentation
