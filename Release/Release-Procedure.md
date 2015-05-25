@@ -74,50 +74,35 @@ First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.
 ##### Add a git tag
 
 To complete you must **commit and tag GlobaLeaks** with:
-
-    $ git commit -a -m "commit before new tag message"
-    $ git push origin
-    $ git tag -s v0.1 -m 'GlobaLeaks version 0.1' -u $signing_user
-    $ git push origin --tags
-
-### Build GlobaLeaks for each supported platform
-
-GlobaLeaks can be built just like any other debian package. Refer to Debian's [New Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/) for any trouble.
-
-For each distro/version you should checkout on the relevant branch and perform the following packaging steps.
-```bash
-$ git checkout packaging_branch
-$ git merge master
-```
-to fetch all new code changes, and in particular the tagged commit containing version changes.
-
-available branches are:
-* release/debian/jessie
-* release/debian/wheezy
-* release/ubuntu/precise
-* release/ubuntu/trusty
-
-#### Update debian/changelog
-
-Then you will need to update also `debian/changelog`:
 ```bash
 $ export DEBFULLNAME="GlobaLeaks software signing key"
 $ export DEBEMAIL="info@globaleaks.org"
 $ dch -i
+$ git commit -a -m "commit before new tag message"
+$ git push origin
+$ git tag -s v0.1 -m 'GlobaLeaks version 0.1' -u $signing_user
+$ git push origin --tags
 ```
+### Install build dependencies
+$ sudo mk-build-deps -i  # to install build dependencies
 
-#### Commit the changelog
+At this point, you are ready to build the package.
 
-To complete you must **commit** the changelog with:
+### Build GlobaLeaks for each supported platform
+GlobaLeaks can be built just like any other debian package. Refer to Debian's [New Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/) for any trouble.
 
-    $ git commit -a -m "Apply changelog for $disto_codename release $gl_version"
-    $ git push origin
+For each distro/version you should checkout on the relevant branch and perform the following packaging steps.
 
-At this point, you are ready to build the package:
+Available distributions: precise, trusty, wheezy, jessie
 
 ```bash
-$ sudo mk-build-deps -i  # to install build dependencies
-$ debuild  # to build the debian package
+mkdir GLRelease
+cd GLRelease
+git clone git@github.com:globaleaks/GlobaLeaks.git
+cd GlobaLeaks
+ln -s control.$DISTRIBUTION debian/control
+sed -i "s/UNRELEASED/$DISTRIBUTION/g" debian/changelog
+debuild
 ```
 
 Note that `dpkg` is supposed to run also the unittests via `python setup.py test`.
@@ -134,7 +119,6 @@ Simply as
 ```bash
 $ dput globaleaks ../globaleaks_${version}_all.changes
 ```
-
 
 ### Generate GlobaLeaks images
 
