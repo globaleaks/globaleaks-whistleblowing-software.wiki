@@ -25,15 +25,16 @@ Configure dput for the upload to `deb.globaleaks.org`:
 ### Update Translation
 On your local PC:
 ```bash
-$ git clone https://github.com/globaleaks/GlobaLeaks.git
+git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
 
 You must first update the translation strings from transifex and commit them by running the following commands over the client source code directory:
-
-     $ cd client
-     $ grunt updateTranslations
-     $ git commit -a -m "Update translatons"
-     $ git push
+```bash
+cd client
+grunt updateTranslations
+git commit -a -m "Update translatons"
+git push
+```
 
 ### Tag and Sign the Release
 
@@ -43,22 +44,23 @@ You must first create new tags in the GlobaLeaks tree. Every time either one of 
 
 First edit the client version described in package.json and in bower.json changing the release version:
 
-    $ vi client/package.json
+```
+vi client/package.json
 
-    {
-      ...
-      "version": "0.1",
-      ...
-    }
+{
+  ...
+  "version": "0.1",
+  ...
+}
 
 
-    $ vi bower.json
+vi bower.json
 
-    {
-      ...
-      "version": "0.1",
-      ...
-    }
+{
+  ...
+  "version": "0.1",
+  ...
+}
 
 Than you have to commit, tag and rebuild it.
 
@@ -67,25 +69,27 @@ Than you have to commit, tag and rebuild it.
 First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.com/globaleaks/GlobaLeaks/blob/master/backend/globaleaks/__init__.py) changing the release tag version:
 
 ```bash
-    $ vi backend/globaleaks/__init__.py
+vi backend/globaleaks/__init__.py
 ```
-    __version__ = '0.1'
+__version__ = '0.1'
 
 ##### Add a git tag
 
 To complete you must **commit and tag GlobaLeaks** with:
 ```bash
-$ export DEBFULLNAME="GlobaLeaks software signing key"
-$ export DEBEMAIL="info@globaleaks.org"
-$ dch -i
-$ git commit -a -m "commit before new tag message"
-$ git push origin
-$ git tag -s v0.1 -m 'GlobaLeaks version 0.1' -u $signing_user
-$ git push origin --tags
+export DEBFULLNAME="GlobaLeaks software signing key"
+export DEBEMAIL="info@globaleaks.org"
+dch -i
+git commit -a -m "commit before new tag message"
+git push origin
+git tag -s v0.1 -m 'GlobaLeaks version 0.1' -u $signing_user
+git push origin --tags
 ```
 ### Install build dependencies
-$ sudo mk-build-deps -i  # to install build dependencies
-
+To install build dependencies execute:
+```bash
+mk-build-deps -i
+```
 At this point, you are ready to build the package.
 
 ### Build GlobaLeaks for each supported platform
@@ -117,7 +121,7 @@ in your `debian/rules` file.
 Simply as
 
 ```bash
-$ dput globaleaks ../globaleaks_${version}_all.changes
+dput globaleaks ../globaleaks_${version}_all.changes
 ```
 
 ### Generate GlobaLeaks images
@@ -126,8 +130,8 @@ After generating a `GlobaLeaks` package, you can build the new images.
 Don't forget to test it manually too!
 
 ```bash
-$ cd appliance/platform-version/
-$ /path/to/packer build -var deb=/path/to/globaleaks_*.deb template.json
+cd appliance/platform-version/
+/path/to/packer build -var deb=/path/to/globaleaks_*.deb template.json
 ```
 
 ### GlobaLeaks Release Announcment Procedure
