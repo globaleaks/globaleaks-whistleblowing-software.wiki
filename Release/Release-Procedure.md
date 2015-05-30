@@ -6,7 +6,7 @@ This is the procedure to release a GlobaLeaks software version.
 
 On your local pc:
 ```bash
-$ apt-get install dput
+apt-get install dput
 ```
 Hopefully, you already have GlobaLeaks' signing key (mail: `info@globaleaks.org`), and an user at `deb.globaleaks.org` in group `dput`. You are warmly suggested to configure ssh (i.e., your `.ssh/config`) to login with your assigned user, and with your associated identity file. 
 
