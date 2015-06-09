@@ -13,10 +13,6 @@ If you need to contact us privately to propose whistleblowing projects you wish 
 
 Follow us on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.imgur.com/wWzX9uB.png)](https://twitter.com/globaleaks) and [Facebook](https://www.facebook.com/globaleaks) [![Facebook](http://i.imgur.com/fep1WsG.png)](https://www.facebook.com/globaleaks)
 
-GlobaLeaks is free software released under the [GNU Affero General Public License v3](https://github.com/globaleaks/GlobaLeaks/blob/master/LICENSE).
-
-GlobaLeaks makes use of a plethora of selected free software. For the list of software used in GlobaLeaks refer to [[Technology Selection]].
-
 # Donate
 To support GlobaLeaks Project you can help us with donations that will goes entirely for the software development! 
 
@@ -95,6 +91,12 @@ This section describe our own infrastructure. Please note that we do not accept 
 
  * [[Cloud Services]] that keep running GlobaLeaks stuff
  * [[Dedicated Servers]] that keep running GlobaLeaks stuff
+
+## Software License
+
+GlobaLeaks is free software released under the [GNU Affero General Public License v3](https://github.com/globaleaks/GlobaLeaks/blob/master/LICENSE).
+
+GlobaLeaks makes use of a plethora of selected free software. For the list of software used in GlobaLeaks refer to [[Technology Selection]].
 
 ## Grant Reporting
 ### Radio Free Asia Freedom 2 Connect Grant
