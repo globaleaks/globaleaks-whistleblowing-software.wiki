@@ -7,11 +7,15 @@ Here the you can access the [Changelog](https://raw.githubusercontent.com/global
 
 We want to help organization willing to setup a Whistleblowing Initiative for good purposes, we do recommend to follow our [GlobaLeaks Fast Track Program](https://docs.google.com/document/d/1uUQXCpM-9Oc0o5ICD8jAEhSABa2tnx0XQNnmoU0E5mM/pub) to follow a workflow of work together to get your GlobaLeaks quickly up & running.
 
+If you need help write your inquiry to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](https://lists.ghserv.net/mailman/listinfo/globaleaks-talk), IRC chat on [irc.oftc.net channel #globaleaks](https://irc.lc/OFTC/globaleaks/GL_github_user) .
+
+If you need to contact us privately to propose whistleblowing projects you wish to involve us as Hermes Center, please do [Contact Us Directly](http://logioshermes.org/home/about-mission/).
+
+Follow us on [![Twitter](http://i.imgur.com/tXSoThF.png)](https://twitter.com/globaleaks) and [![Facebook](http://i.imgur.com/P3YfQoD.png)](https://www.facebook.com/globaleaks)
+
 GlobaLeaks is free software released under the [GNU Affero General Public License v3](https://github.com/globaleaks/GlobaLeaks/blob/master/LICENSE).
 
-GlobaLeaks makes use of a plethora of selected free sofwtare. For the list of software used in GlobaLeaks refer to [[Technology Selection]].
-
-If you need help write send your inquiry to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](http://lists.globaleaks.org/listinfo/globaleaks-talk), chat on irc.oftc.net #globaleaks or [Contact Us Directly](http://logioshermes.org/home/about-mission/) if you want to talk privately.
+GlobaLeaks makes use of a plethora of selected free software. For the list of software used in GlobaLeaks refer to [[Technology Selection]].
 
 # Donate
 To support GlobaLeaks Project you can help us with donations that will goes entirely for the software development! 
