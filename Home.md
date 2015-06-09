@@ -9,7 +9,7 @@ We want to help organization willing to setup a Whistleblowing Initiative for go
 
 If you need help write your inquiry to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](https://lists.ghserv.net/mailman/listinfo/globaleaks-talk), IRC chat on [irc.oftc.net channel #globaleaks](https://irc.lc/OFTC/globaleaks/GL_github_user) .
 
-If you need to contact us privately to propose whistleblowing projects you wish to involve us as Hermes Center, please do [Contact Us Directly](http://logioshermes.org/home/about-mission/).
+If you need to contact us privately to propose Whistleblowing specific projects, to involve us as Hermes Center, please do [Contact Us Directly](http://logioshermes.org/home/about-mission/).
 
 Follow us on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.imgur.com/wWzX9uB.png)](https://twitter.com/globaleaks) and [Facebook](https://www.facebook.com/globaleaks) [![Facebook](http://i.imgur.com/fep1WsG.png)](https://www.facebook.com/globaleaks)
 
