@@ -17,8 +17,52 @@ You can reach the authentication interface with your browser in two way:
 
 *Note: The interface loading may take a while, due to the High Latency of [Tor Hidden Service](https://www.torproject.org/docs/tor-hidden-service.html.en).*
 
+This will bring you to your "Step by step setup" page.
+
+Here you can choose your primary language of the site.
+The default one is English but you can choose among many.
+
+Once selected, pls click on "next".
+
+The second page will bring you to the setup of your project.
+Needed fields are, by section: 
+
+"General" section
+Project name
+Project description
+
+
+"Admin" section
+
+email address
+password
+confirm password
+
+
+"Receiver" section
+
+Name
+Email address
+Password
+PGP Key
+Enable insecure configuration without PGP encryption.
+
+
+"Context" section
+
+Name
+
+
+Once this is done, "next step" button will become available.
+Click on it when ready.
+
+The setup is done.
+Remember to login as admin and change default passwords.
+
+
 ### STEP 2 - Login as admin
 You should login to the admin interface of your GlobaLeaks node. 
+Link http://your-url:your-port/#/admin/landing
 
 Login with the following default credentials:
 * Username: **admin**
