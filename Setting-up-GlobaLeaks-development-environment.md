@@ -18,12 +18,18 @@ Clone the repository:
 Install updated Pip, NodeJS, Grunt and Bower
 
 ###
-````bash
-curl -sL https://deb.nodesource.com/setup | sudo bash -
+```bash
 sudo apt-get update
 sudo apt-get install build-essential nodejs python-pip libssl-dev libffi-dev
 sudo npm install -g grunt grunt-cli bower
 ```
+
+Optionally, use this version of npm, instead of the Ubuntu package:
+
+```bash
+curl -sL https://deb.nodesource.com/setup | sudo bash -
+```
+
 
 Set up the client:
 
