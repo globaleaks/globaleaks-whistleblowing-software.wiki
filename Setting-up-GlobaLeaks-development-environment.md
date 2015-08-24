@@ -15,12 +15,12 @@ Clone the repository:
  git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
 
-Install updated Pip, NodeJS, Grunt and Bower
+Install updated Pip, Virtualenv, NodeJS, Grunt and Bower
 
 ###
 ```bash
 sudo apt-get update
-sudo apt-get install build-essential nodejs python-pip libssl-dev libffi-dev
+sudo apt-get install build-essential nodejs python-pip libssl-dev libffi-dev python-virtualenv
 sudo npm install -g grunt grunt-cli bower
 ```
 
