@@ -61,6 +61,7 @@ vi bower.json
   "version": "0.1",
   ...
 }
+```
 
 Than you have to commit, tag and rebuild it.
 
