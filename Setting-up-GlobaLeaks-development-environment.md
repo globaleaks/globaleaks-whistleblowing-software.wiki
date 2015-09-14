@@ -15,13 +15,12 @@ Clone the repository:
  git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
 
-Install updated Pip, Virtualenv, NodeJS, Grunt and Bower
+Install updated Pip, Virtualenv, NodeJS
 
 ###
 ```bash
 sudo apt-get update
 sudo apt-get install build-essential nodejs python-pip libssl-dev libffi-dev python-virtualenv
-sudo npm install -g grunt grunt-cli bower
 ```
 
 Optionally, use this version of npm, instead of the Ubuntu package:
@@ -29,7 +28,12 @@ Optionally, use this version of npm, instead of the Ubuntu package:
 ```bash
 curl -sL https://deb.nodesource.com/setup | sudo bash -
 ```
+Install updated Grunt and Bower
 
+###
+```bash
+sudo npm install -g grunt grunt-cli bower
+```
 
 Set up the client:
 
