@@ -11,7 +11,7 @@ You can reach the authentication interface with your browser in two way:
 
     Example: http://127.0.0.1:8082/#/login
 
-* From your Tor Hidden Service hostname with [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en): 
+* From your Tor Hidden Service hostname with [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en): 
 
     Example: http://2rwejhgkn3c2z56g.onion/#/login
 
