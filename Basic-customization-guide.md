@@ -1,7 +1,8 @@
 The Basic Customization Guide enables you to customize all the most important features of the application like for example:
 * texts of the interface;
-* the look and feel (CSS, Fonts, Logos, Background);
-All this settings are available through the admin panel offered by the application and so represent the safe way to customize the application.
+* the look and feel (CSS, Fonts, Logos, Background)
+
+All this settings are available through the admin panel offered by the application and this is the safe way to customize the application.
 
 This is the safe and suggested guide to customize GlobaLeaks.
 
@@ -77,11 +78,11 @@ On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Tr
 
 GlobaLeaks is currently translated in a lot of languages thanks to the [Transifex community Effort](https://www.transifex.com/projects/p/globaleaks/).
 
-Translations are added to the Globaleaks package upon a new language reach more than 50% of translated sentences; if your language is missing the best you can do is to [help translating](https://www.transifex.com/projects/p/globaleaks/) it!
+Translations are added to the Globaleaks package upon a new language reach more than 50% of translated sentences; if your language is missing, the best you can do is to [help translating](https://www.transifex.com/projects/p/globaleaks/) it!
 
 ### Translated links useful for landing pages
 
-Globaleaks offers the possibility to provide users links automatically localized in a chosen language in order to avoid users to switch tha language manually.
+Globaleaks offers the possibility to provide users links automatically localized in a chosen language in order to avoid users to switch the language manually.
 For every link it would be possible to provide localized links by simply appending the short code of the language to the url. For example to provide a internationalized landing page for [http://[...]/#/admin/submission](/#/submission)) it would be possible to use:
 
 - [http://[...]/#/admin/submission/it](/#/submission/it) for Italian page
