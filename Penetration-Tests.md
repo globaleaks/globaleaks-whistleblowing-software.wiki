@@ -1,8 +1,8 @@
 GlobaLeaks Project is periodically subject to independent Security Audit and Penetration Tests in order to verify and improve the security of the system.
 
-Thanks to the [Open Technology Fund](https://www.opentechfund.org) the [GlobaLeaks](https://globaleaks.org) and [Tor2web](https://tor2web.org) has received a total of 4 penetration tests.
+Thanks to the [Open Technology Fund](https://www.opentechfund.org), [GlobaLeaks](https://globaleaks.org) and [Tor2web](https://tor2web.org) have been subject to 4 penetration tests as of today.
 
-We additionally invite independent security researchers to apply to our [Bug Hunting](https://globaleaks.org/bughunting/) project.
+We additionally invite independent security researchers to apply to our [Bug Hunting](https://hackerone.com/globaleaks) initiative, which it's currently hosted on [HackerOne](https://hackerone.com/).
 
 Below the detailed reports of penetration tests we've received along with the transparent feedback and fixing we've followed:
 
@@ -14,4 +14,4 @@ Below the detailed reports of penetration tests we've received along with the tr
 | 2014 Q1  | GlobaLeaks | [LeastAuthority](https://leastauthority.com/) | Source Code Audit | [[LeastAuthority-Report]]
 
 
-If you want to carry on or sponsor an Independent Security Audit please email us to projects at logioshermes.org 
+If you want to carry on or sponsor an Independent Security Audit, please email us to projects at logioshermes.org 
