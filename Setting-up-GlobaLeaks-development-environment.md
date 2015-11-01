@@ -15,18 +15,19 @@ Clone the repository:
  git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
 
-Install updated Pip, Virtualenv, NodeJS
+Install updated Pip, Virtualenv
 
 ###
 ```bash
 sudo apt-get update
-sudo apt-get install build-essential nodejs python-pip libssl-dev libffi-dev python-virtualenv
+sudo apt-get install build-essential python-pip libssl-dev libffi-dev python-virtualenv
 ```
 
-Optionally, use this version of npm, instead of the Ubuntu package:
+Install updated NodeJS and NPM:
 
 ```bash
 curl -sL https://deb.nodesource.com/setup | sudo bash -
+sudo apt-get install nodejs
 ```
 Install updated Grunt and Bower
 
