@@ -135,8 +135,39 @@ cd appliance/platform-version/
 /path/to/packer build -var deb=/path/to/globaleaks_*.deb template.json
 ```
 
-### GlobaLeaks Release Announcment Procedure
+### GlobaLeaks Release Announcement Procedure
 * Prepare email message for announcement
 * Send an email to mailing lists
 * Send a Tweet (and retweet trough other social accounts)
 * Send an irc message to relevant chat/channels and social networks groups
+
+### Rollback Procedure (in case of broken packages)
+This procedure is a guidelines to rollback deb.globaleaks.org to an older globaleaks version
+
+```
+# become buildbot user
+su buildbot
+
+# kill dinstall
+mini-dinstall -k
+
+# delete old package definition
+cd /srv/packages
+rm *.db
+
+# delete old version (here we're just removing last broken release 2.60.114)
+rm */globaleaks_2.60.114* */Sources* */Packages* */Release*
+
+# re-sign everything
+gpg --detach-sign -o Release.gpg Release
+cd precise
+gpg --detach-sign -o Release.gpg Release
+cd ../trusty
+gpg --detach-sign -o Release.gpg Release
+cd ../wheezy
+gpg --detach-sign -o Release.gpg Release
+cd ../jessie
+gpg --detach-sign -o Release.gpg Release
+
+# done
+```
