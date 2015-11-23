@@ -40,3 +40,6 @@ Here is the repository of the periodic reports we produce to illustrate the stat
 
 * [September 2015 State of Advancement]
 (https://docs.google.com/document/d/1nvojSuGPsGZXBQYn6PIvVFLX3oskZ6tVA0cfedKPtAg/pub)
+
+* [October 2015 State of Advancement]
+(https://docs.google.com/document/d/1QMKEFDQExHgST-jx6d-mffOSqF_4r7zaNNxO13ml5gQ/pub)
