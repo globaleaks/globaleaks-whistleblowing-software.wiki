@@ -26,8 +26,8 @@ sudo apt-get install build-essential python-pip libssl-dev libffi-dev python-vir
 Install updated NodeJS and NPM:
 
 ```bash
-curl -sL https://deb.nodesource.com/setup | sudo bash -
-sudo apt-get install nodejs
+curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+sudo apt-get install -y nodejs
 ```
 Install updated Grunt and Bower
 
