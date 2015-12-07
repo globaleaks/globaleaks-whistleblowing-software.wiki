@@ -3,6 +3,8 @@ This guide will help you to set up the environment for developing on globaleaks.
 In this guide (evolving during the development) you will find updated
 information to get engaged in the development of GlobaLeaks.
 
+If you are an Ubuntu user you can skip the guide and use the official [setup_development_environment.sh](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/devel/scripts/setup_development_environment.sh) script
+
 ### Requirements
 
 We assume installed on your system:
