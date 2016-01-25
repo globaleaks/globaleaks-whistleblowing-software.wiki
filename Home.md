@@ -1,7 +1,7 @@
 # GlobaLeaks
 GlobaLeaks is a project aimed at creating a secure and anonymous whistleblowing platform.
 
-You can read our [guidelines for whistleblowing Iinitiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) for GlobaLeaks adopters as a non technical user to plan and organize your whistleblowing initiative.
+You can read our [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) for GlobaLeaks adopters as a non technical user to plan and organize your whistleblowing initiative.
 
 Here the you can access the [Changelog](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG) detailing Feature improvements and bugfixes.
 
