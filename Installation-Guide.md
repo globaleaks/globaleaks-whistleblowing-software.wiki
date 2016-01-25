@@ -14,3 +14,7 @@ chmod +x install-globaleaks.sh
 
 ### Configure GlobaLeaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
+
+### Configure Let's Encrypt Certificate
+Quick step by sep guide to setup GlobaLeaks in HTTPS with Tor2web and Letsencrypt free digital certificate: 
+https://github.com/globaleaks/GlobaLeaks/wiki/Installing-GlobaLeaks-Tor2web-Letsencrypt
