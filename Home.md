@@ -32,6 +32,7 @@ The following sections represent GlobaLeaks documentation:
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site:
  * [[Technical Requirements]] to setup GlobaLeaks
  * [[Installation Guide]] on how setup GlobaLeaks
+ * [Quick Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Installing-GlobaLeaks-Tor2web-Letsencrypt) to setup GlobaLeaks in HTTPS with Tor2web and Letsencrypt free digital certificate
  * [[Configuration Guide]] on how to configure GlobaLeaks
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
