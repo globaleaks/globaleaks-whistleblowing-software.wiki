@@ -7,7 +7,6 @@ This guidelines is a quick guide for quick deployment of GlobaLeaks + Tor2web + 
 This basic deployment architecture is suitable for mid/low-risks whistleblowing initiatives (es: anticorruption in western country) where :
 
 - The whistleblowers are given access by HTTPS with Tor2web, other than only with Tor Onion Services
-
 - The GlobaLeaks server does not require the "location anonymity" properties of Tor Onion Services
 By following this guidelines you'll have a working GlobaLeaks + Tor2web + Letsencrypt setup running on the same machine for easy of deployments, with free-automated digital certificate procurement by lets encrypt and automatic tor2web configuration.
 
@@ -104,7 +103,8 @@ Now you can connect to the just installed Tor+HTTPS GlobaLeaks:
 
 - With normal browser going to https://secure.yourdomain.org
 - With Tor Browser going to the hostname saved in the file /var/globaleaks/torhs/hostname
-Setup automated Renewal
+
+# Setup automated Renewal
 
 **TODO**: Handle automatic certificate renewal, because Letsencrypt issued certificates are valid for 90 days
 
