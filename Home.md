@@ -70,7 +70,7 @@ The work on translation is performed in collaboration with the [Localization Lab
 To read more on how translation is performed and you you could help on this side visit the [Localization Lab guidelines](http://www.localizationlab.org/translator-getting-started-guide).
 
 ### Unit-Testing
-GlobaLeaks codebase is kept continuosly under Unit Testing thanks to the [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/) and [Landscape](https://landscape.io) cloud services.
+GlobaLeaks codebase is kept continuosly under Unit Testing thanks to the [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/) and [Code Climate](https://codeclimate.com) cloud services.
 
 ## Build Status
 | Branch | Build status | Code coverage
