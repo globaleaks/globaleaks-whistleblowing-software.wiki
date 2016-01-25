@@ -1,7 +1,7 @@
 # GlobaLeaks
-GlobaLeaks is a project aimed at creating a secure and anonymous Whistleblowing platform.
+GlobaLeaks is a project aimed at creating a secure and anonymous whistleblowing platform.
 
-You can read our [Guidelines for Whistleblowing Initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) for GlobaLeaks adopters as a non technical user to plan and organize your whistleblowing initiative.
+You can read our [guidelines for whistleblowing Iinitiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) for GlobaLeaks adopters as a non technical user to plan and organize your whistleblowing initiative.
 
 Here the you can access the [Changelog](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG) detailing Feature improvements and bugfixes.
 
@@ -17,7 +17,6 @@ If you need to contact us privately to propose Whistleblowing specific projects,
 To support GlobaLeaks Project you can help us with donations that will goes entirely for the software development! 
 
 [![Bitcoin](https://bitpay.com/img/donate-button-sm.png)](https://www.globaleaks.org/bitcoin.html) [![PayPal](https://www.paypalobjects.com/en_US/i/btn/x-click-butcc-donate.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id= 22CAHH6GRRCTC) [![Subscription](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://globaleaks.org/paypal.html) [![Flattr](http://api.flattr.com/button/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=GlobaLeaks&url=https://github.com/globaleaks/globaleaks&title=GlobaLeaks&language=en&tags=github&category=software)
-
 
 # GlobaLeaks Documentation
 The following sections represent GlobaLeaks documentation:
