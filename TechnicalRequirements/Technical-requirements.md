@@ -17,7 +17,7 @@ GlobaLeaks uses iptables to enforce [network sandboxing](https://github.com/glob
 
 Otherwise globaleaks will not install, failing to startup enabling network firewall.
 
-Ask your Virtual Server provider to enable iptables/NAT support or if you manage the OpenVZ host [do it yourself](http://thelinuxnoob.com/linux/enable-nat-module-for-vps-can%E2%80%99t-initialize-iptables-table-nat%E2%80%99-table-does-not-exist/)
+Ask your Virtual Server provider to enable iptables/NAT support or if you manage the OpenVZ host [do it yourself](http://linuxworldweb.blogspot.it/2012/04/enable-iptable-nat-support-on-openvz.html)
 
 If you need to install it anyway and you know what you are doing:
 * before installing: set TRAVIS variable as "export TRAVIS=true"
