@@ -11,7 +11,7 @@ Follow us on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.imgu
 
 We want to help organization willing to setup a Whistleblowing Initiative for good purposes, we do recommend to follow our [GlobaLeaks Fast Track Program](https://docs.google.com/document/d/1uUQXCpM-9Oc0o5ICD8jAEhSABa2tnx0XQNnmoU0E5mM/pub) to follow a workflow of work together to get your GlobaLeaks quickly up & running.
 
-If you need to contact us privately to propose Whistleblowing specific projects, to involve us as Hermes Center, please do [Contact Us Directly](http://logioshermes.org/home/about-mission/contacts/), we'd love to help you out!
+If you need to contact us privately to propose Whistleblowing specific projects, to involve us as Hermes Center, please [contact us directly](http://logioshermes.org/home/about-mission/contacts/), we'd love to help you out!
 
 # Donate
 To support GlobaLeaks Project you can help us with donations that will goes entirely for the software development! 
