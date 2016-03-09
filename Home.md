@@ -55,7 +55,7 @@ In order to understand the jargon used across the
 project, the first thing to look at is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
 To get a deeper understanding of GlobaLeaks' architecture you should read the
 [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture).
-For a general understanding of the project, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub)
+For a general understanding of the project, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub).
 
 ### Software Development Guidelines
 If you plan to contribute to the development of GlobaLeaks we suggest you read the following setup and style guides:
