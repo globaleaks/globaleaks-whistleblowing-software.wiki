@@ -1,6 +1,6 @@
 **[GlobaLeaks Documentation](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-globaleaks-documentation)**
 
-* [Glossary](https://docs.google.com/a/evilaliv3.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub)
+* [[Glossary]]
 * [Architecture](https://docs.google.com/a/evilaliv3.org/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub)
 * [[Features]]
 * [Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki#setup-guide)
