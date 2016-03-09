@@ -18,10 +18,8 @@
   * [Operating System Security](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security)
   * [Encryption](https://github.com/globaleaks/GlobaLeaks/wiki/Encryption)
   * [Penetration Tests](https://github.com/globaleaks/GlobaLeaks/wiki/Penetration-Tests)
-
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-software-development)
   * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
   * [[Release Procedure]]
-
 * [Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#infrastructure)
 * [Contribute](https://github.com/globaleaks/GlobaLeaks/blob/master/CONTRIBUTING.md)
