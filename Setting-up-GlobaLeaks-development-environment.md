@@ -6,11 +6,11 @@ If you are an Ubuntu user you can skip this guide and use the official [setup_de
 ### Requirements
 This guide assumes you run a Debian based system.
 
-These instructions can work on other systems such as Mac OSX. **Please note** that the commands that use `apt-get` will not be available. You must use other methods instead of `apt-get` and `curl` to install `npm`, `nodejs`, and `virtualenv`.
+These instructions can work on other systems such as Mac OSX. **Please note** that the commands that use `apt-get` will not be available. You must use other methods instead of `apt-get` and `curl` to install `npm`, `nodejs`, `pip`, and `virtualenv`.
 
 We assume the following software is installed on your system:
-* [apt-get](http://manpages.ubuntu.com/manpages/wily/man8/apt-get.8.html) see the note above 
 * [Python](http://python.org/download/) version 2.7 available as `python` in your path;
+* [apt-get](http://manpages.ubuntu.com/manpages/wily/man8/apt-get.8.html) see the note above 
 
 ### Setup
 Clone the repository:
@@ -20,7 +20,7 @@ Clone the repository:
  git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
 
-Install the latest versions of Pip, Virtualenv:
+Install the latest versions of Pip and Virtualenv:
 
 ###
 ```bash
@@ -58,14 +58,14 @@ Setup the backend and its dependencies:
  python setup.py develop --always-unzip
 ```
 
-### Running the GlobaLeaks backend in development mode
+### Run the Backend
 
 Usually the init script provided by the [GlobaLeaks
 package](https://github.com/globaleaks/GlobaLeaks) relies on a system path like
 `/var/globaleaks` to store instance files, and `/usr/share/globaleaks` to store
 static file like the javascript+html client served by the backend service.
 
-In the development environment, we can't rely on these path. Therefore you need to specify that the paths must change. The backend makes this easy with the following option "-z" (development mode):
+In a development environment, we can't rely on these path. Therefore, we need to specify that the paths must change. The backend makes this easy with the following option "-z" (development mode):
 
 ```bash
 ./backend/bin/globaleaks -z -d -n
@@ -90,25 +90,29 @@ For more help with the available options run:
 ./backend/bin/globaleaks --help
 ```
 
+Some useful options for development are: 
 
-**Other useful options**
-
+```
     -l DEBUG, --loglevel DEBUG: enable verbose debug logging
     -n, --nodeamon: do not run in background, ^C kills the process
     -d, --disable-mail-torification: do not use Tor for email notifications
+```
 
-For even more control of the development settings, modify the `backend/globaleaks/settings.py` file.
+For even more control of the development settings, modify the `settings.py file in `backend/globaleaks/`
 
 ### Unit testing
 Globaleaks follows twisted's unit testing workflow named [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html) which should already be on your environment after installing twisted.
 
-Check that everything is ok by running the unit tests:
+Ensure that the system is working properly by running the unit tests:
 ```
   cd backend/
   python setup.py test
 ```
 
-If you run into an error, read the [Troubleshooting Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide). If that doesn't help please report it to the [ticketing system](https://github.com/globaleaks/globaleaks/issues) or try to resolve it yourself!
+### Getting Help
+
+If you run into an error at this step or any previous step, read the [Troubleshooting Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide). If that doesn't help, please report the issue to the [ticketing system](https://github.com/globaleaks/globaleaks/issues) or try to resolve it yourself!
 
 ### Fin
+
 Congratulations! You are now ready to contribute to the Globaleaks project or customize your own Globaleaks Client installation.
