@@ -1,15 +1,16 @@
-This guide will help you to set up the environment for developing on globaleaks.
+This guide will help you set up an environment for working with the Globaleaks code base.
 
-In this guide (evolving during the development) you will find updated
-information to get engaged in the development of GlobaLeaks.
+If you are an Ubuntu user you can skip this guide and use the official [setup_development_environment.sh](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/devel/scripts/setup_development_environment.sh) script.
 
-If you are an Ubuntu user you can skip this guide and use the official [setup_development_environment.sh](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/devel/scripts/setup_development_environment.sh) script
+These instructions are known to work on Ubuntu and Mac OSX. **Please note** that the commands that use `apt-get` are not available on non-debian based systems. You must find other ways to get the relevant software.
 
 ### Requirements
+This guide assumes you run a debian based system.
 
-We assume installed on your system:
+We assume the following software is installed on your system:
 * [Python](http://python.org/download/) version 2.7 already available on your system;
 
+### Setup
 Clone the repository:
 
 ###
@@ -17,7 +18,7 @@ Clone the repository:
  git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
 
-Install updated Pip, Virtualenv
+Install the latest versions of Pip, Virtualenv:
 
 ###
 ```bash
@@ -25,20 +26,20 @@ sudo apt-get update
 sudo apt-get install build-essential python-pip libssl-dev libffi-dev python-virtualenv
 ```
 
-Install updated NodeJS and NPM:
+Install the latest versions of NodeJS and NPM:
 
 ```bash
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
-Install updated Grunt and Bower
 
-###
+Install the latest versions of Grunt and Bower:
+
 ```bash
 sudo npm install -g grunt grunt-cli bower
 ```
 
-Set up the client:
+Setup the client:
 
 ```bash
  cd GlobaLeaks/client
@@ -46,7 +47,7 @@ Set up the client:
  grunt setupDependencies
 ```
 
-Set up the backend and it's dependencies
+Setup the backend and its dependencies:
 
 ```bash
  cd GlobaLeaks/backend
@@ -55,53 +56,59 @@ Set up the backend and it's dependencies
  python setup.py develop --always-unzip
 ```
 
-### Starting GlobaLeaks on Development Environment
+### Running the GlobaLeaks backend in development mode
 
 Usually the init script provided by the [GlobaLeaks
-package](https://github.com/globaleaks/GlobaLeaks) works in system path like
-/var/globaleaks to store instance files, and /usr/share/globaleaks to store
+package](https://github.com/globaleaks/GlobaLeaks) relies on a system path like
+`/var/globaleaks` to store instance files, and `/usr/share/globaleaks` to store
 static file like the javascript+html client served by the backend service.
 
-In this environment, you can't rely on these path, therefore you need to specify that the path are changed. This can be done with the options "-z" (development mode):
+In the development environment, we can't rely on these path. Therefore you need to specify that the paths must change. The backend makes this easy with the following option "-z" (development mode):
 
-    ./backend/bin/globaleaks -z -d -n
+```bash
+./backend/bin/globaleaks -z -d -n
+```
 
-If you want to run globaleaks over the server ethernet IP address, useful if you are running it into a VM and would like to access it, you need to add the "-a" and "-i" options as follow (assuming the IP of the VM running globaleaks is 172.16.225.238):
+When running the globaleaks backend in a VM or an external server, to inform the backend of the server's ethernet IP address add the "-a" and "-i" options as follows – assuming the IP of the VM running globaleaks is 172.16.225.238:
 
-    ./bin/globaleaks -z -d -n -i 172.16.225.238 -a 172.16.225.238
+```bash
+./backend/bin/globaleaks -z -d -n -i 172.16.225.238 -a 172.16.225.238
+```
+
+When the backend starts, the service will expose these urls:
+
+```
+- http://127.0.0.1:8082
+- http://localhost:8082
+```
+
+For more help with the available options run:
+
+```
+./backend/bin/globaleaks --help
+```
+
 
 **Other useful options**
 
-  * -l DEBUG: enable verbose debug logging
-  * -t: enable twisted logging
-  * -n: do not run in background, ^C kill the process
-  * -d: disable Tor usage for send notification.
+    -l DEBUG, --loglevel DEBUG: enable verbose debug logging
+    -n, --nodeamon: do not run in background, ^C kills the process
+    -d, --disable-mail-torification: do not use Tor for email notifications
 
-When is stated, you will see the URL exposed by the service:
-
-    2013-04-30 15:50:44+0200 Visit http://127.0.0.1:8082 to interact with me
-    2013-04-30 15:50:44+0200 Visit http://localhost:8082 to interact with me
-
-Read well the available options with
-
-    bin/globaleaks -h
-
-and eventually modify the settings.py file, to hack on static variable.
-
-    emacs globaleaks/settings.py
+For even more control of the development settings, modify the `backend/globaleaks/settings.py` file.
 
 ### Unit testing
-Globaleaks, following twisted's unit-testing workflow, uses [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html), which should be already present on your environment after installing twisted.
+Globaleaks follows twisted's unit testing workflow – [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html) – which should be already present on your environment after installing twisted.
 
-Check that everything is ok running the unit tests:
+Check that everything is ok by running the unit tests:
 ```
   cd backend/
   python setup.py test
 ```
 
-In case of error, please consider solving it and then reporting to https://github.com/globaleaks/globaleaks/issues
+If you run into an error, please reporting it to https://github.com/globaleaks/globaleaks/issues or try to resolve it yourself!
 
-### Code
+### Fin
 Congratulations! You are now ready to contribute to the Globaleaks project or to customize your own Globaleaks Client installation.
 
 If you've some issue, please check the [Troubleshooting Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide)
