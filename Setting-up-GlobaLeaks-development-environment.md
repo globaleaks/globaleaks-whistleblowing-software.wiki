@@ -2,13 +2,15 @@ This guide will help you set up an environment for working with the Globaleaks c
 
 If you are an Ubuntu user you can skip this guide and use the official [setup_development_environment.sh](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/devel/scripts/setup_development_environment.sh) script.
 
-These instructions are known to work on Ubuntu and Mac OSX. **Please note** that the commands that use `apt-get` are not available on non-debian based systems. You must find other ways to get the relevant software.
 
 ### Requirements
-This guide assumes you run a debian based system.
+This guide assumes you run a Debian based system.
+
+These instructions can work on other systems such as Mac OSX. **Please note** that the commands that use `apt-get` will not be available. You must use other methods instead of `apt-get` and `curl` to install `npm`, `nodejs`, and `virtualenv`.
 
 We assume the following software is installed on your system:
-* [Python](http://python.org/download/) version 2.7 already available on your system;
+* [apt-get](http://manpages.ubuntu.com/manpages/wily/man8/apt-get.8.html) see the note above 
+* [Python](http://python.org/download/) version 2.7 available as `python` in your path;
 
 ### Setup
 Clone the repository:
@@ -98,7 +100,7 @@ For more help with the available options run:
 For even more control of the development settings, modify the `backend/globaleaks/settings.py` file.
 
 ### Unit testing
-Globaleaks follows twisted's unit testing workflow – [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html) – which should be already present on your environment after installing twisted.
+Globaleaks follows twisted's unit testing workflow named [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html) which should already be on your environment after installing twisted.
 
 Check that everything is ok by running the unit tests:
 ```
@@ -106,9 +108,7 @@ Check that everything is ok by running the unit tests:
   python setup.py test
 ```
 
-If you run into an error, please reporting it to https://github.com/globaleaks/globaleaks/issues or try to resolve it yourself!
+If you run into an error, read the [Troubleshooting Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide). If that doesn't help please report it to the [ticketing system](https://github.com/globaleaks/globaleaks/issues) or try to resolve it yourself!
 
 ### Fin
-Congratulations! You are now ready to contribute to the Globaleaks project or to customize your own Globaleaks Client installation.
-
-If you've some issue, please check the [Troubleshooting Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide)
+Congratulations! You are now ready to contribute to the Globaleaks project or customize your own Globaleaks Client installation.
