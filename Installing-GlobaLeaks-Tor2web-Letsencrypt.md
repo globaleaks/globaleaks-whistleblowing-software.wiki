@@ -44,9 +44,7 @@ export ONIONSERVICE=`cat /var/globaleaks/torhs/hostname`
 ```
 
 # Configure Tor2web
-You need to use the template configuration file available in **/usr/share/tor2web/data/conf/tor2web-globaleaks.conf**
-
-# Adjust config file (with previously defined variables)
+You need to use the template configuration file available in **/usr/share/tor2web/data/conf/tor2web-globaleaks.conf** and adjust the config file with previously defined variables with the following command lines:
 
 ```bash
 sed -e "s/PUBLIC.DOMAIN.CHANGE.ME/$PUBLICHOSTNAME/g" -e "s/PUBLIC.IP.CHANGE.ME/$IPADDRESS/" -e "s/ONION.SERVICE.CHANGE.ME/$ONIONSERVICE/" /usr/share/tor2web/data/conf/tor2web-globaleaks.conf > /etc/tor2web.conf
