@@ -106,7 +106,7 @@ Globaleaks follows twisted's unit testing workflow named [trial](http://twistedm
 Ensure that the system is working properly by running the unit tests:
 ```
   cd backend/
-  python setup.py test
+  trial globaleaks
 ```
 
 ### Getting Help
