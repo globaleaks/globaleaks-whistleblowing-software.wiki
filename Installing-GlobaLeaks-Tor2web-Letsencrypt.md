@@ -44,19 +44,12 @@ export ONIONSERVICE=`cat /var/globaleaks/torhs/hostname`
 ```
 
 # Configure Tor2web
-Download tor2web.conf template for tor2web-with-globaleaks setup (Location to be fixed once the template get included by tor2web package on https://github.com/globaleaks/Tor2web/issues/270)
-
-```bash
-apt-get install wget unzip
-cd /tmp
-wget https://github.com/globaleaks/Tor2web/files/77625/tor2web-globaleaks-template.conf.zip
-unzip tor2web-globaleaks-template.conf.zip
-```
+You need to use the template configuration file available in **/usr/share/tor2web/data/conf/tor2web-globaleaks.conf**
 
 # Adjust config file (with previously defined variables)
 
 ```bash
-sed -e "s/PUBLIC.DOMAIN.CHANGE.ME/$PUBLICHOSTNAME/g" -e "s/PUBLIC.IP.CHANGE.ME/$IPADDRESS/" -e "s/ONION.SERVICE.CHANGE.ME/$ONIONSERVICE/" /tmp/tor2web-globaleaks-template.conf > /etc/tor2web.conf
+sed -e "s/PUBLIC.DOMAIN.CHANGE.ME/$PUBLICHOSTNAME/g" -e "s/PUBLIC.IP.CHANGE.ME/$IPADDRESS/" -e "s/ONION.SERVICE.CHANGE.ME/$ONIONSERVICE/" /usr/share/tor2web/data/conf/tor2web-globaleaks.conf > /etc/tor2web.conf
 ```
 
 # Install Letsencrypt
