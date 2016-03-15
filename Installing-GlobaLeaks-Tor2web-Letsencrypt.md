@@ -99,6 +99,10 @@ Now you can connect to the just installed Tor+HTTPS GlobaLeaks:
 
 **TODO**: Handle automatic certificate renewal, because Letsencrypt issued certificates are valid for 90 days
 
+This require completing the following two tickets:
+* https://github.com/globaleaks/Tor2web/issues/267
+* https://github.com/globaleaks/Tor2web/issues/273
+
 Enjoy!
 
 # Comments and Feedback
