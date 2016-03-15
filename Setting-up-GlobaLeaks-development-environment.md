@@ -1,16 +1,17 @@
 This guide will help you set up an environment for working with the Globaleaks code base.
 
-If you are an Ubuntu user you can skip this guide and use the official [setup_development_environment.sh](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/devel/scripts/setup_development_environment.sh) script.
+If you are an Ubuntu user you can skip this guide and use the official [setup_development_environment.sh](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/devel/scripts/setup_development_environment.sh) bash script.
 
 
 ### Requirements
 This guide assumes you run a Debian based system.
 
-These instructions can work on other systems such as Mac OSX. **Please note** that the commands that use `apt-get` will not be available. You must use other methods instead of `apt-get` and `curl` to install `npm`, `nodejs`, `pip`, and `virtualenv`.
-
 We assume the following software is installed on your system:
 * [Python](http://python.org/download/) version 2.7 available as `python` in your path;
-* [apt-get](http://manpages.ubuntu.com/manpages/wily/man8/apt-get.8.html) see the note above 
+* [apt-get](http://manpages.ubuntu.com/manpages/wily/man8/apt-get.8.html) see the note below 
+
+These instructions can work on other systems such as Mac OSX. Just **note** that the commands that use `apt-get` will not be available. You must use other methods instead of `apt-get` and `curl` to install `npm`, `nodejs`, `pip`, and `virtualenv`.
+
 
 ### Setup
 Clone the repository:
@@ -101,12 +102,11 @@ Some useful options for development are:
 For even more control of the development settings, modify the `settings.py file in `backend/globaleaks/`
 
 ### Unit testing
-Globaleaks follows twisted's unit testing workflow named [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html) which should already be on your environment after installing twisted.
+Globaleaks follows twisted's unit testing workflow named [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html) which should already be in your environment after installing twisted.
 
 Ensure that the system is working properly by running the unit tests:
 ```
-  cd backend/
-  trial globaleaks
+  trial backend/globaleaks
 ```
 
 ### Getting Help
