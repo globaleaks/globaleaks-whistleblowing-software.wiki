@@ -101,12 +101,21 @@ Some useful options for development are:
 
 For even more control of the development settings, modify the `settings.py file in `backend/globaleaks/`
 
-### Unit testing
+### Run Some Tests
 Globaleaks follows twisted's unit testing workflow named [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html) which should already be in your environment after installing twisted.
 
 Ensure that the system is working properly by running the unit tests:
 ```
   trial backend/globaleaks
+```
+
+Additionally test that the system works end to end using a browser test:
+```bash
+# Daemonize a fresh instance of globaleaks:
+./backend/bin/globaleaks -z -n -c
+# Run the browser tests (they require firefox)
+cd client
+grunt end2end-coverage
 ```
 
 ### Getting Help
