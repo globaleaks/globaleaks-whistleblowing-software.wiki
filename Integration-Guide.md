@@ -1,53 +1,77 @@
-It is possible to integrate GlobaLeaks within third party websites, hosting it centrally on a main site and integrating in many other sites.
+This guide illustrates the integration capabilities of GlobaLeaks with an existing website.
 
-Distributed organizations can take advantage of such integration to facilitate/empower all of the network partners.
-
-GlobaLeaks does provide two "embeddable" interface that are:
-* Submission Interface (to make a new submission): **/#/embedded/submission**
-* Receipt page (to get back on an existing submission): **/#/embedded/receipt**
 
 ## Integration architecture
-Those interface MUST be integrated over HTTPS into websites with architecture that works as follow:
+The typical use case is the one of of a media/NGO wanting to expose the platform via an existing HTTPS website.
+On such a condition its recommended to setup the platform in reverse proxy under a /globaleaks path of the existing website in order to leverage the additional plausible deniability of such a setup where the whistleblower would be possibly covered by all the other visitors accessing the website.
 
-Source **--HTTPS-->** PublicWebsite **--HTTPS-->** Tor2web **--Tor-->** GlobaLeaks 
 
-The Public Website shall be running Apache2 under HTTPS and must proxy to Tor2web following the guidelines described at https://github.com/globaleaks/GlobaLeaks/issues/1128 (that will be better refined/simplified after implemeting https://github.com/globaleaks/GlobaLeaks/issues/1130).
+Distributed organizations can also take advantage of such integration to facilitate/empower all of the network partners.
 
-In general the best configuration is to have the platform Tor2web address be configured in reverse proxy under a /whistleblowing resourse;
 
+The following diagram illustrates the network architecture of the typical setup: 
+
+
+**Source** --HTTPS--> **Public Website** --HTTPS--> **Tor2web** --Tor--> **GlobaLeaks**
+
+
+Its mandatory that the **Public Website** runs a webserver (e.g.: Apache2 or NGINX) implementing HTTPS featuring a reverse proxy configuration to and must proxy to Tor2web/GlobaLeaks.
+Additional guidelines on this topic are available at:
+- https://github.com/globaleaks/GlobaLeaks/issues/1128
+- https://github.com/globaleaks/GlobaLeaks/issues/1130)
+
+## Integration main components
+The main component that could be integrated in the website are:
+* **Submission interface** (to make a new submission): **/#/submission**
+* **Receipt interface** (to get back on an existing submission): **/#/receipt**
+
+This are the main examples but the following applies in general to every URL of the application.
+
+Each URL could be suffixed with ?embedded=true in order to embed the platform without its header/footer.
+
+## Integration modes:
 Then depending on the integration requirements the following configurations are possible:
 
-**Submission**
+- Plugin based integration (suggested)
+- Iframe based integration
+
+### Plugin based integration
+
+### Iframe based integration
+**Submission interface**
 ````
-<iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/leaks/#/embedded/submission?lang=en">
+<iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/globaleaks/#/submission">
 </iframe>
 ````
 
-**Receipt**
+**Receipt interface**
 ````
-<iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/leaks/#/embedded/receipt?lang=en"></iframe>
+<iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/globaleaks/#/receipt"></iframe>
 ````
-
-The embedded resources being integrated does not load neither the Header neither the Footer of GlobaLeaks, giving to the web designer the full control over the integration.
-
-When a resource is being embedded there will be no automatic Tor redirection by Tor2web.
 
 ## GlobaLeaks Parameters
 There are several parameters that the web developer can use to integrate GlobaLeaks and change it's behaviours:
 
 ### Language Selection
 
-You can pre-select the language to be used with parameter such as **?lang=langcode** (ie: ?lang=en for english)
+The embedded URL allows pre-selection of the language by means of the ```lang``` parameter like in the following example:
+
+```
+https://PublicWebsite/globaleaks/#/submission?lang='en'
+```
 
 ### Context Selection
+The embedded URL allows pre-selection of the submission context by means of the ```context``` parameter like in the following example:
 
-You can pre-select the Context to display into the embedded form with parameters such as **?context=ContectUUID** (ie: ?context=06cb60d2-13a4-4aa3-926f-85b64f12239d)
-You can get the ContextUUID in the Web Admin interface as UUID, under the Context editing section.
+```
+https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85b64f12239d
+```
+Contexts UUIDs can be read on the platform in the configuration section each context.
 
 ### Receivers Selection
-
 You can make some receiver to be pre-selected on the submission interface by using parameters such as **?receivers=[Receiver1UUID,Receiver2UUID]** (ie: ?receivers=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z])
 You can read the ReceiverUID in the Web Admin interface as UUID, under the Receiver editing section.
+
 
 ### Enable/Disabling Context Selection
 
