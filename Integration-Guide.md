@@ -9,11 +9,13 @@ GlobaLeaks does provide two "embeddable" interface that are:
 ## Integration architecture
 Those interface MUST be integrated over HTTPS into websites with architecture that works as follow:
 
-Source --HTTPS--> PublicWebsite --HTTPS--> Tor2web --Tor--> GlobaLeaks 
+Source **--HTTPS-->** PublicWebsite **--HTTPS-->** Tor2web **--Tor-->** GlobaLeaks 
 
-The Public Website shall be running Apache2 under HTTPS and must proxy to Tor2web following the guidelines described at https://github.com/globaleaks/GlobaLeaks/issues/1128 (that will be better refined/simplified after implemeting https://github.com/globaleaks/GlobaLeaks/issues/1130) .
+The Public Website shall be running Apache2 under HTTPS and must proxy to Tor2web following the guidelines described at https://github.com/globaleaks/GlobaLeaks/issues/1128 (that will be better refined/simplified after implemeting https://github.com/globaleaks/GlobaLeaks/issues/1130).
 
-Integration can be done by using iframe like the following example where the reverse-proxy is on /leaks/ resource:
+In general the best configuration is to have the platform Tor2web address be configured in reverse proxy under a /whistleblowing resourse;
+
+Then depending on the integration requirements the following configurations are possible:
 
 **Submission**
 ````
