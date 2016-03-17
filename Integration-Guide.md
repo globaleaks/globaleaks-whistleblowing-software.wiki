@@ -93,7 +93,7 @@ Receivers's UUIDs can be read on the platform in the configuration section each 
 
 ## Tor2web settings
 The following are few relevant settings to apply to Tor2web in order to configure it specifically for the integration described above:
-````
+```
 # Redirection should be managed internally by the GlobaLeaks platform in order to avoid Mixed-Content error in the browser.
 **disable_tor_redirection = True**
 ````
