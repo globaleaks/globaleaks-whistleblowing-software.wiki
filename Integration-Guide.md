@@ -3,7 +3,7 @@ This guide illustrates the ways in which GlobaLeaks can be integrated into an ex
 
 ## Integration Architecture
 
-Usually a media organization or an NGO wants to make the platform available through an existing HTTPS website. A key advantage of integrating GlobaLeaks into an HTTPS website is that it lets organizational partners present a shared, unified, and collaborative initiative to the public.
+Usually a media organization or an NGO wants to make the platform available through an existing HTTPS website. A key advantage to integrating GlobaLeaks into an HTTPS website is that it lets organizational partners present a shared, unified, and collaborative initiative to the public.
 
 
 When using an existing HTTPS website with GlobaLeaks, we recommend that the GlobaLeaks platform and Tor2Web – the service which makes globaleaks accessible – be setup as a reverse proxy on a path like `/globaleaks`. Using a reverse proxy over HTTPS through the existing website improves the safety of whistleblowers because it lets them blend in with other users who are just visiting the website. This gives a whistleblower plausible deniability at the network level as well at the human level.
@@ -26,7 +26,7 @@ There are two main components that need to be integrated into an initiative's we
 * The **Submission interface** (this lets a whistleblower make a new submission): **/#/submission**
 * The **Receipt interface** (this lets a whistleblower interact with an existing submission): **/#/receipt**
 
-These are the main examples which are typically required. In general though, every URL in GlobaLeaks can be embedded on the host's website. If a GlobaLeaks URL is suffixed with `?embedded=true` its header and footer is removed and it becomes embeddable on a page. 
+These are the main examples which are typically required. In general though, every URL in GlobaLeaks can be embedded on the host's website. If the URL Parameter `?embedded=true` is appended to a GlobaLeaks URL, the page's header and footer is removed and the page becomes embeddable within another page. 
 
 ## Integration modes:
 Then depending on the integration requirements the following configurations are possible:
@@ -34,58 +34,62 @@ Then depending on the integration requirements the following configurations are 
 - Plugin based integration (suggested)
 - IFRAME based integration
 
-### Plugin based integration
+### Plugin Based Integration
 GlobaLeaks provides a specific Javascript plugin to be used for integration. The platform makes it available at `/js/plugin.js`. 
 
-The plugin can be included on the host's website with a script tag like:
+The plugin can be included on a website with a script tag like:
 ```
 <script type="text/javascript" src="https://PublicWebsite/globaleaks/js/plugin.js"></script>
 ```
 
-The plugin allow to safely load the platform as a widget by means of a function StartGlobaLeaks().
+The plugin safely loads the platform as a widget by calling the function `StartGlobaLeaks()`.
 
-That function can be used to embed specific platform resources like in the following example:
+This function can be used to embed specific platform resources. In the following example the submission interface is loaded when the link is clicked.
 ```
 <a href="javascript:startGlobaLeaks('https://PublicWebsite/globaleaks/#/submission')" style="text-decoration: none;">Blow the Whistle!</a>
 ```
 
-### IFRAME based integration
+### IFRAME Based Integration
+
+Using `iframes` to integrate GlobaLeaks into a website is not recommended because browsers are known to leak information about a whistleblowers browsing activity. However, they been used in the past in low-risk environments and are worth mentioning. Including the two main components is similar to the plugin based solution discussed above.
+ 
 **Submission interface**
 ````
 <iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/globaleaks/#/submission">
 </iframe>
 ````
 
-**Receipt interface**
+**Receipt Interface**
 ````
 <iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/globaleaks/#/receipt"></iframe>
 ````
 
-## GlobaLeaks parameters
-There are several parameters that the web developer can use to integrate GlobaLeaks and change it's behaviours:
+## GlobaLeaks Parameters
+There are several URL parameters that a web developer can use to change the GlobaLeaks platform's behavior when integrating the platform into a website.
 
-### Language selection
-The integrated URL allows pre-selection of the language by means of the ```lang``` parameter like in the following example:
+### Language Selection
+The `lang` URL parameter pre-selects the language used in the interface. The example below loads the submission interface in english.
 
 ```
 https://PublicWebsite/globaleaks/#/submission?lang=en
 ```
 
-### Context selection
-The integrated URL allows pre-selection of the submission context by means of the ```context``` parameter like in the following example:
+### Context Selection
+The `context` URL parameter selects a specific submission context to load by passing a UUID. For example:
 
 ```
 https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85b64f12239d
 ```
 
-Contexts's UUIDs can be read on the platform in the configuration section each context.
+Note that a context's UUIDs can be found on the platform in the `context` configuration section of the administration interface.
 
-### Recipients selection
-The integrated URL allows pre-selection of the submission recipients by means of the ```receivers``` parameter like in the following example:
+### Recipients Selection
+The `receivers` URL parameter selects specific recipients to the submission by passing a list of UUIDs. For example:
+
 ```
 https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85b64f12239d&receivers=["06cb60d2-13a4-4aa3-926f-85b64f12239d","03cb60d2-13a4-43a3-926f-85b64f12232z"]
 ```
 
-Such a configuration requires the context to be specified and recipients to be selected among the ones configured for that context.
+This configuration requires that the `context` parameter is set and the recipients are selected from among those configured for the specified context.
 
-Receivers's UUIDs can be read on the platform in the configuration section each recipient.
+The UUIDs of receivers can be found on the platform in configuration section for each context.
