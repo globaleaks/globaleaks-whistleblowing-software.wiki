@@ -33,11 +33,24 @@ Each URL could be suffixed with ?embedded=true in order to embed the platform wi
 Then depending on the integration requirements the following configurations are possible:
 
 - Plugin based integration (suggested)
-- Iframe based integration
+- IFRAME based integration
 
 ### Plugin based integration
+GlobaLeaks provides a specific Javascript plugin to be used for integration.
 
-### Iframe based integration
+The platform exposes it under /js/plugin.js and it can be included like in the following example:
+```
+<script type="text/javascript" src="https://PublicWebsite/globaleaks/js/plugin.js"></script>
+```
+
+The plugin allow to safely load the platform as a widget by means of a function StartGlobaLeaks().
+
+That function can be used to embed specific platform resources like in the following example:
+```
+<a href="javascript:startGlobaLeaks('https://PublicWebsite/globaleaks/#/submission')" style="text-decoration: none;">Blow the Whistle!</a>
+```
+
+### IFRAME based integration
 **Submission interface**
 ````
 <iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/globaleaks/#/submission">
@@ -75,9 +88,6 @@ https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85
 Such a configuration requires the context to be specified and recipients to be selected among the ones configured for that context.re
 
 Receivers's UUIDs can be read on the platform in the configuration section each recipient.
-
-### Enable / Disabling Context Selection
-If you wish to avoid the context-select drop-down, displaying submission interface only on for a given context (e.g.: a given media or a given topic of a shared submission platform) you can use the parameter **contexts_selectable=false** .
 
 ### Full example with all the above setting in place:
 You can concatenate multiple parameters like for example:
