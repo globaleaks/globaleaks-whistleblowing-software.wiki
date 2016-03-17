@@ -84,19 +84,15 @@ Contexts's UUIDs can be read on the platform in the configuration section each c
 ### Recipients Selection
 The integrated URL allows pre-selection of the submission recipients by means of the ```receivers``` parameter like in the following example:
 ```
-https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85b64f12239d&receivers=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z]
+https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85b64f12239d&receivers=["06cb60d2-13a4-4aa3-926f-85b64f12239d","03cb60d2-13a4-43a3-926f-85b64f12232z"]
+```
+
 Such a configuration requires the context to be specified and recipients to be selected among the ones configured for that context.re
 
 Receivers's UUIDs can be read on the platform in the configuration section each recipient.
 
-### Full example with all the above setting in place:
-You can concatenate multiple parameters like for example:
-```
-https://PublicWebsite/globaleaks/#/embedded/submission?lang=en&context=06cb60d2-13a4-4aa3-926f-85b64f12239d&contexts_selectable=false&receivers=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z]
-```
-
 ## Tor2web settings
-On the Tor2web settings those are the relevant stuff to make it working:
+On the Tor2web settings those are the relevant settings to make it working:
 ````
 # Enable loading of images from iframe (usually disable for public tor2web servers)
 **blockhotlinking = False**
