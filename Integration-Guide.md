@@ -72,7 +72,7 @@ The integrated URL allows pre-selection of the language by means of the ```lang`
 https://PublicWebsite/globaleaks/#/submission?lang=en
 ```
 
-### Context Selection
+### Context selection
 The integrated URL allows pre-selection of the submission context by means of the ```context``` parameter like in the following example:
 
 ```
