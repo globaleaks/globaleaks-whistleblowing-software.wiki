@@ -15,6 +15,11 @@ chmod +x install-globaleaks.sh
 ### Configure GlobaLeaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
 
-### GlobaLeaks in HTTPS with Tor2web?
-If you want to setup GlobaLeaks to be reachable, not just over Tor, but also in HTTPS with Tor2web, please follow this step by sep guide to setup GlobaLeaks in HTTPS with Tor2web and Letsencrypt free digital certificate: 
+### Expose GlobaLeaks via HTTPS as a normal website
+GlobaLeaks is generally exposed only via Tor.
+
+Whenever you need to expose it via HTTPS as a normal website that is doable by means of a specialized HTTPS proxy called Tor2web.
+
+For doing this you can follow the step by step guide for setupping GlobaLeaks in HTTPS via Tor2web that show how to use Letsencrypt:
+
 https://github.com/globaleaks/GlobaLeaks/wiki/Installing-GlobaLeaks-Tor2web-Letsencrypt
