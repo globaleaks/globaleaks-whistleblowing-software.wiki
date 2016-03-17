@@ -69,7 +69,7 @@ There are several parameters that the web developer can use to integrate GlobaLe
 The integrated URL allows pre-selection of the language by means of the ```lang``` parameter like in the following example:
 
 ```
-https://PublicWebsite/globaleaks/#/submission?lang='en'
+https://PublicWebsite/globaleaks/#/submission?lang=en
 ```
 
 ### Context Selection
@@ -87,7 +87,7 @@ The integrated URL allows pre-selection of the submission recipients by means of
 https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85b64f12239d&receivers=["06cb60d2-13a4-4aa3-926f-85b64f12239d","03cb60d2-13a4-43a3-926f-85b64f12232z"]
 ```
 
-Such a configuration requires the context to be specified and recipients to be selected among the ones configured for that context.re
+Such a configuration requires the context to be specified and recipients to be selected among the ones configured for that context.
 
 Receivers's UUIDs can be read on the platform in the configuration section each recipient.
 
