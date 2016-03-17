@@ -53,37 +53,39 @@ Then depending on the integration requirements the following configurations are 
 There are several parameters that the web developer can use to integrate GlobaLeaks and change it's behaviours:
 
 ### Language Selection
-
-The embedded URL allows pre-selection of the language by means of the ```lang``` parameter like in the following example:
+The integrated URL allows pre-selection of the language by means of the ```lang``` parameter like in the following example:
 
 ```
 https://PublicWebsite/globaleaks/#/submission?lang='en'
 ```
 
 ### Context Selection
-The embedded URL allows pre-selection of the submission context by means of the ```context``` parameter like in the following example:
+The integrated URL allows pre-selection of the submission context by means of the ```context``` parameter like in the following example:
 
 ```
 https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85b64f12239d
 ```
-Contexts UUIDs can be read on the platform in the configuration section each context.
 
-### Receivers Selection
-You can make some receiver to be pre-selected on the submission interface by using parameters such as **?receivers=[Receiver1UUID,Receiver2UUID]** (ie: ?receivers=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z])
-You can read the ReceiverUID in the Web Admin interface as UUID, under the Receiver editing section.
+Contexts's UUIDs can be read on the platform in the configuration section each context.
 
+### Recipients Selection
+The integrated URL allows pre-selection of the submission recipients by means of the ```receivers``` parameter like in the following example:
+```
+https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85b64f12239d&receivers=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z]
+Such a configuration requires the context to be specified and recipients to be selected among the ones configured for that context.re
 
-### Enable/Disabling Context Selection
+Receivers's UUIDs can be read on the platform in the configuration section each recipient.
 
-If you wish to avoid the context-select drop-down, displaying submission interface only on for a given context (ie: a given media or a given topic of a shared submission platform) you can use the parameter **contexts_selectable=false** .
+### Enable / Disabling Context Selection
+If you wish to avoid the context-select drop-down, displaying submission interface only on for a given context (e.g.: a given media or a given topic of a shared submission platform) you can use the parameter **contexts_selectable=false** .
 
-### Example parameters
+### Full example with all the above setting in place:
 You can concatenate multiple parameters like for example:
-https://PublicWebsite/leaks/#/embedded/submission?lang=en&context=06cb60d2-13a4-4aa3-926f-85b64f12239d&contexts_selectable=false&receivers=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z]
-
+```
+https://PublicWebsite/globaleaks/#/embedded/submission?lang=en&context=06cb60d2-13a4-4aa3-926f-85b64f12239d&contexts_selectable=false&receivers=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z]
+```
 
 ## Tor2web settings
-
 On the Tor2web settings those are the relevant stuff to make it working:
 ````
 # Enable loading of images from iframe (usually disable for public tor2web servers)
