@@ -96,9 +96,9 @@ The following are few relevant settings to apply to Tor2web in order to configur
 ```
 # Redirection should be managed internally by the GlobaLeaks platform in order to avoid Mixed-Content error in the browser.
 **disable_tor_redirection = True**
-````
+```
 
 # Enable loading of images from iframe (usually disabled on public tor2web servers)
-````
+```
 **blockhotlinking = False**
-````
+```
