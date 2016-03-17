@@ -1,13 +1,12 @@
-This guide illustrates the integration capabilities of GlobaLeaks with an existing website.
+This guide illustrates the ways in which GlobaLeaks can be integrated into an existing website.
 
 
-## Integration architecture
-The typical use case is the one of of a media/NGO wanting to expose the platform via an existing HTTPS website.
-On such a condition its recommended to setup the platform in reverse proxy under a /globaleaks path of the existing website in order to leverage the additional plausible deniability of such a setup where the whistleblower would be possibly covered by all the other visitors accessing the website.
+## Integration Architecture
+
+Usually a media organization or an NGO wants to make the platform available through an existing HTTPS website. A key advantage of integrating GlobaLeaks into an HTTPS website is that it lets organizational partners present a shared, unified, and collaborative initiative to the public.
 
 
-Distributed organizations can also take advantage of such integration to facilitate/empower all of the network partners.
-
+When using an existing HTTPS website with GlobaLeaks, we recommend that the GlobaLeaks platform and Tor2Web – the service which makes globaleaks accessible – be setup as a reverse proxy on a path like `/globaleaks`. Using a reverse proxy over HTTPS through the existing website improves the safety of whistleblowers because it lets them blend in with other users who are just visiting the website. This gives a whistleblower plausible deniability at the network level as well at the human level.
 
 The following diagram illustrates the network architecture of the typical setup: 
 
@@ -15,19 +14,19 @@ The following diagram illustrates the network architecture of the typical setup:
 **Source** --HTTPS--> **Public Website** --HTTPS--> **Tor2web** --Tor--> **GlobaLeaks**
 
 
-Its mandatory that the **Public Website** runs a webserver (e.g.: Apache2 or NGINX) implementing HTTPS featuring a reverse proxy configuration to and must proxy to Tor2web/GlobaLeaks.
+It is mandatory that the **Public Website** runs a webserver (e.g.: Apache2 or NGINX) that uses HTTPS with a reverse proxy configuration that proxies requests to Tor2web/GlobaLeaks. 
+
 Additional guidelines on this topic are available at:
 - https://github.com/globaleaks/GlobaLeaks/issues/1128
 - https://github.com/globaleaks/GlobaLeaks/issues/1130)
 
-## Integration main components
-The main component that could be integrated in the website are:
-* **Submission interface** (to make a new submission): **/#/submission**
-* **Receipt interface** (to get back on an existing submission): **/#/receipt**
+## The Main Components to Integrate
+There are two main components that need to be integrated into an initiative's website. They are:
 
-This are the main examples but the following applies in general to every URL of the application.
+* The **Submission interface** (this lets a whistleblower make a new submission): **/#/submission**
+* The **Receipt interface** (this lets a whistleblower interact with an existing submission): **/#/receipt**
 
-Each URL could be suffixed with ?embedded=true in order to embed the platform without its header/footer.
+These are the main examples which are typically required. In general though, every URL in GlobaLeaks can be embedded on the host's website. If a GlobaLeaks URL is suffixed with `?embedded=true` its header and footer is removed and it becomes embeddable on a page. 
 
 ## Integration modes:
 Then depending on the integration requirements the following configurations are possible:
@@ -36,9 +35,9 @@ Then depending on the integration requirements the following configurations are 
 - IFRAME based integration
 
 ### Plugin based integration
-GlobaLeaks provides a specific Javascript plugin to be used for integration.
+GlobaLeaks provides a specific Javascript plugin to be used for integration. The platform makes it available at `/js/plugin.js`. 
 
-The platform exposes it under /js/plugin.js and it can be included like in the following example:
+The plugin can be included on the host's website with a script tag like:
 ```
 <script type="text/javascript" src="https://PublicWebsite/globaleaks/js/plugin.js"></script>
 ```
