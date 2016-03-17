@@ -90,15 +90,3 @@ https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85
 Such a configuration requires the context to be specified and recipients to be selected among the ones configured for that context.
 
 Receivers's UUIDs can be read on the platform in the configuration section each recipient.
-
-## Tor2web settings
-The following are few relevant settings to apply to Tor2web in order to configure it specifically for the integration described above:
-```
-# Redirection should be managed internally by the GlobaLeaks platform in order to avoid Mixed-Content error in the browser.
-**disable_tor_redirection = True**
-```
-
-```
-# Enable loading of images from iframe (usually disabled on public tor2web servers)
-**blockhotlinking = False**
-```
