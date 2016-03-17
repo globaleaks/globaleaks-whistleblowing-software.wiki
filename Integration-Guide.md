@@ -62,10 +62,10 @@ That function can be used to embed specific platform resources like in the follo
 <iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/globaleaks/#/receipt"></iframe>
 ````
 
-## GlobaLeaks Parameters
+## GlobaLeaks parameters
 There are several parameters that the web developer can use to integrate GlobaLeaks and change it's behaviours:
 
-### Language Selection
+### Language selection
 The integrated URL allows pre-selection of the language by means of the ```lang``` parameter like in the following example:
 
 ```
@@ -81,7 +81,7 @@ https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85
 
 Contexts's UUIDs can be read on the platform in the configuration section each context.
 
-### Recipients Selection
+### Recipients selection
 The integrated URL allows pre-selection of the submission recipients by means of the ```receivers``` parameter like in the following example:
 ```
 https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85b64f12239d&receivers=["06cb60d2-13a4-4aa3-926f-85b64f12239d","03cb60d2-13a4-43a3-926f-85b64f12232z"]
@@ -92,15 +92,13 @@ Such a configuration requires the context to be specified and recipients to be s
 Receivers's UUIDs can be read on the platform in the configuration section each recipient.
 
 ## Tor2web settings
-On the Tor2web settings those are the relevant settings to make it working:
+The following are few relevant settings to apply to Tor2web in order to configure it specifically for the integration described above:
 ````
-# Enable loading of images from iframe (usually disable for public tor2web servers)
-**blockhotlinking = False**
-````
-
-````
-# Redirection will be managed only by GlobaLeaks in the GLClient, otherwise Mixed-Content error will happens
+# Redirection should be managed internally by the GlobaLeaks platform in order to avoid Mixed-Content error in the browser.
 **disable_tor_redirection = True**
 ````
 
-* Embedding GlobaLeaks as a Widget into an existing web page
+# Enable loading of images from iframe (usually disabled on public tor2web servers)
+````
+**blockhotlinking = False**
+````
