@@ -112,7 +112,7 @@ Ensure that the system is working properly by running the unit tests:
 Additionally test that the system works end to end using a browser test:
 ```bash
 # Daemonize a fresh instance of globaleaks:
-./backend/bin/globaleaks -z "blah@blah.org" -n -c
+./backend/bin/globaleaks -z "rando calrissian" -n -c
 # Run the browser tests (they require firefox)
 cd client
 grunt end2end-coverage
