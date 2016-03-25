@@ -69,13 +69,13 @@ static file like the javascript+html client served by the backend service.
 In a development environment, we can't rely on these path. Therefore, we need to specify that the paths must change. The backend makes this easy with the following option "-z" (development mode):
 
 ```bash
-./backend/bin/globaleaks -z -d -n
+./backend/bin/globaleaks -z "Random GL Dev" -d -n
 ```
 
 When running the globaleaks backend in a VM or an external server, to inform the backend of the server's ethernet IP address add the "-a" and "-i" options as follows – assuming the IP of the VM running globaleaks is 172.16.225.238:
 
 ```bash
-./backend/bin/globaleaks -z -d -n -i 172.16.225.238 -a 172.16.225.238
+./backend/bin/globaleaks -z "blah@blah.org" -d -n -i 172.16.225.238 -a 172.16.225.238
 ```
 
 When the backend starts, the service will expose these urls:
@@ -112,7 +112,7 @@ Ensure that the system is working properly by running the unit tests:
 Additionally test that the system works end to end using a browser test:
 ```bash
 # Daemonize a fresh instance of globaleaks:
-./backend/bin/globaleaks -z -n -c
+./backend/bin/globaleaks -z "blah@blah.org" -n -c
 # Run the browser tests (they require firefox)
 cd client
 grunt end2end-coverage
