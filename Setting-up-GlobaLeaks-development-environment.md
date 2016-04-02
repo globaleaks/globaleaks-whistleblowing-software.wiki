@@ -87,7 +87,7 @@ When the backend starts, the service will expose these urls:
 
 For more help with the available options run:
 
-```
+```bash
 ./backend/bin/globaleaks --help
 ```
 
@@ -105,7 +105,7 @@ For even more control of the development settings, modify the `settings.py file 
 Globaleaks follows twisted's unit testing workflow named [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html) which should already be in your environment after installing twisted.
 
 Ensure that the system is working properly by running the unit tests:
-```
+```bash
   trial backend/globaleaks
 ```
 
@@ -116,6 +116,22 @@ Additionally test that the system works end to end using a browser test:
 # Run the browser tests (they require firefox)
 cd client
 grunt end2end-coverage
+```
+
+### Deal with the internationalization of GlobaLeaks
+In order to push translations on Transifex the following grunt commends are available.
+
+All the commands should be run from inside the ```/client``` directory.
+
+#### Push translations source
+
+```bash
+grunt pushTranslationsSource
+```
+
+#### Pull updated translations
+```bash
+grunt updateTranslations
 ```
 
 ### Getting Help
