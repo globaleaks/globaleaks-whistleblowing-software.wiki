@@ -1,11 +1,11 @@
 # GlobaLeaks
 The secure and anonymous whistleblowing platform.
 
-Feel free to consult our non-technical [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) to plan and organise your whistleblowing initiative.
+Consult our non-technical [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) to plan and organise your whistleblowing initiative.
 
 Feature improvements and bug fixes to GlobaLeaks are detailed in the [Changelog](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG)
 
-Inquiry about help with the software can be directed to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](https://lists.ghserv.net/mailman/listinfo/globaleaks-talk), or get an immediate response in the [IRC chatroom](https://kiwiirc.com/client/irc.oftc.net/?nick=Im_patient|?#globaleaks)
+Requests for help and inquiries about software can be directed to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](https://lists.ghserv.net/mailman/listinfo/globaleaks-talk), or get an immediate response in the [IRC chatroom](https://kiwiirc.com/client/irc.oftc.net/?nick=Im_patient|?#globaleaks)
 
 Follow us on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.imgur.com/wWzX9uB.png)](https://twitter.com/globaleaks) and [Facebook](https://www.facebook.com/globaleaks) [![Facebook](http://i.imgur.com/fep1WsG.png)](https://www.facebook.com/globaleaks)
 
