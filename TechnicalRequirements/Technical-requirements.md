@@ -1,21 +1,18 @@
-Below are the technical requirements to be satisfied by a GlobaLeaks installation.
-
-You should carefully satisfy each of them, as described in following sections
+Make sure you understand and satisfy each of these technical requirements:
 
 ## Operating System
-While GlobaLeaks is designed to run over multiple operating systems, we officially support now a specific versions of Linux:
-* [Ubuntu 14.04 LTS](http://releases.ubuntu.com/trusty/)
+GlobaLeaks can run on many different operating systems, and [Ubuntu Trusty Tahr 14.04 LTS](http://releases.ubuntu.com/trusty/) is officially supported.
 
-In the near future, we hope to be able to support other linux flavors.
+Support for more Linux|GNU distributions is planned.
 
-You are advised to use one of these Linux distributions in order to achieve better compatibility and reliability purposes.
+# Dependencies
 
-If for whatever reason you would like to experiment GlobaLeaks on another Linux distribution, be advised that you need at least Python 2.7 and AppArmor support, so you may encounter packaging-related issue.
+Python 2.7 and AppArmor support is required. These come pre-installed in Ubuntu 14.04.
 
 ## OpenVZ Special Requirements (NAT)
-GlobaLeaks uses iptables to enforce [network sandboxing](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security#network-firewall) and so require to have full iptables support, with NAT.
+GlobaLeaks uses iptables to enforce [network sandboxing](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security#network-firewall) so full iptables support with NAT is needed.
 
-Otherwise globaleaks will not install, failing to startup enabling network firewall.
+Failing to meet these requirements will result in GlobaLeaks failing to install, or failing to start the network firewall.
 
 Ask your Virtual Server provider to enable iptables/NAT support or if you manage the OpenVZ host [do it yourself](http://linuxworldweb.blogspot.it/2012/04/enable-iptable-nat-support-on-openvz.html)
 
