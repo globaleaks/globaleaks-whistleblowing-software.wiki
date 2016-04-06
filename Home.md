@@ -1,5 +1,5 @@
 # GlobaLeaks
-GlobaLeaks is a project aimed at creating a secure and anonymous whistleblowing platform.
+The secure and anonymous whistleblowing platform.
 
 Feel free to consult our non-technical [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) to plan and organise your whistleblowing initiative.
 
