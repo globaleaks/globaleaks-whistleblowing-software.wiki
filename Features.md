@@ -1,12 +1,12 @@
-Main features offered by the GlobaLeaks whistleblowing platform
+This and more
 
-- Configurable Contexts;
-- Configurable Submission Steps and Fields;
-- Configurable Receivers;
-- Support for Anonymous submissions (via Tor) and Confidential Submissions (via Tor2web/HTTPS);
+- Configurable contexts;
+- Configurable submission steps and custom fields;
+- Configurable recipients;
+- Support for anonymous submissions (via Tor) and confidential submissions (via Tor2web/HTTPS);
 - Support for end-to-end encryption (soon by means of the PGP encryption standard);
-- Support for temporary encryption of data that touches disk storage with AES encryption standard;
-- Configurable secure submission delivery with PGP;
+- Support for temporary AES encryption of data that touches disk storage;
+- Configurable secure submission deliveries with PGP;
 - Mail templating system for all the different notifications mails sent by the system;
 - Support for common DB systems: SQLite, (soon MySQL and PostgreSQL);
 - Rich configuration options.
