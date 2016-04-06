@@ -1,31 +1,31 @@
-The following guide let you configure a GlobaLeaks node by following the procedure and instruction reported below.
-
-At the end of the procedure you will have a working globaleaks installation, capable of receiving submission anonymous that get dispatched to configured receivers.
+Customize your installation, making it capable of receiving anonymoussubmissio that get dispatched to configured recipients.
 
 ### STEP 1 - Access Authentication interface
-You should access to the authentication interface to be able to login.
-From this interface both admin and receivers users can authenticate with username and password.
+The authentication interface is where you can log in.
+Both admin and recipients can authenticate with username and password.
 
-You can reach the authentication interface with your browser in two way:
-* From the same computer your installed globaleaks:
+You can reach the authentication interface with your browser in two ways:
+* From the same computer you installed GlobaLeaks:
 
     Example: http://127.0.0.1:8082/#/login
 
-* From your Tor Hidden Service hostname with [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en): 
+* **Or** from your Tor Hidden Service hostname with [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en): 
 
     Example: http://2rwejhgkn3c2z56g.onion/#/login
 
-*Note: The interface loading may take a while, due to the High Latency of [Tor Hidden Service](https://www.torproject.org/docs/tor-hidden-service.html.en).*
+*Note: Loading the interface may take a while, due to the High Latency of [Tor Hidden Service](https://www.torproject.org/docs/tor-hidden-service.html.en).*
 
-This will bring you to your "Step by step setup" page.
+------------------------------------------------------------------------
 
-Here you can choose your primary language of the site.
-The default one is English but you can choose among many.
+This will bring you to the page for "Step-by-step setup"
 
-Once selected, pls click on "next".
+Choose the primary language for the site.
+The default is English but many others are available.
+
+Once selected, click "next".
 
 The second page will bring you to the setup of your project.
-Needed fields are, by section: 
+Needed fields are, by section:
 
 "General" section
 Project name
@@ -36,16 +36,16 @@ Project description
 
 email address
 password
-confirm password
+password confirmation
 
 
-"Receiver" section
+"Recipient" section
 
 Name
 Email address
 Password
 PGP Key
-Enable insecure configuration without PGP encryption.
+Option: Enable insecure configuration without PGP encryption.
 
 
 "Context" section
@@ -53,12 +53,8 @@ Enable insecure configuration without PGP encryption.
 Name
 
 
-Once this is done, "next step" button will become available.
+Once this is done, a "next step" button will appear.
 Click on it when ready.
-
-The setup is done.
-Remember to login as admin and change default passwords.
-
 
 ### STEP 2 - Login as admin
 You should login to the admin interface of your GlobaLeaks node. 
@@ -70,29 +66,28 @@ Login with the following default credentials:
 
 ### STEP 3 - Change your admin password
 
-**Click on Admin Password** . As a first step you should change the default globaleaks password.
+**Click on Admin Password** . As a first step you should change the default GlobaLeaks password.
 
 Change your password by filling:
 * Old Password: **globaleaks**
 * New Password: **YourOwnChoosenPassword**
 
-### STEP 4 - Configure GlobaLeaks Basic Data
-**Click on Content Settings** . Now you should configure your basic branding information about your node.
+### STEP 4 - Configure GlobaLeaks basic data
+**Click on Content Settings** . The time has come to set up the basic branding information about your node.
 
-Fill the following data:
-* **Logo**: You should upload your logo in 140x140 pixel, png format 
+* **Logo**: Upload an image of 140x140 pixels, in PNG-format 
   * Select File
   * Click Upload
-* **Node Name**: The name of your Node initiative (will appear in the header)
+* **Node Name**: The name of your initiative (will appear in the header)
 * **Node Subtitle**: The payoff to be shown under your Node Name  (will appear in the header)
-* **Description**: The description of your node  (will appear in the header)
-* **Email**: The email of the node maintainer (Currently not used by the software)
-* **Presentation**: The text shown on the main entry page
-* **Footer**: The footer shown on each page
+* **Description**: Information about your initiative  (will appear in the header)
+* **Email**: The email to the initiative maintainer (Currently not used by the software)
+* **Presentation**: The text shown on the landing page that users are presented with.
+* **Footer**: A small text shown at the bottom of each page
 * **Tor Hidden Service**: Your Tor Hidden Service hostname with HTTP:// (Used in notification email)
 * **Tor2web Public Site**: Your Tor2web Public Site with HTTPS:// (Used in notification email)
 
-Please consider that currently GlobaLeaks does only allow "text" editing with no formatting or url linking. We will improve in future those editing with a dual WYSIWYG rich text editor, enabling markdown manual tweaking as per https://github.com/globaleaks/GlobaLeaks/issues/618 . 
+Please consider that currently GlobaLeaks does only allow "text" editing with no formatting or URL-linking. We will improve in future those editing with a dual WYSIWYG rich text editor, enabling markdown manual tweaking as per https://github.com/globaleaks/GlobaLeaks/issues/618 . 
 If you want to help us improving this functionality please consider making a donation at http://logioshermes.org/home/about-mission/support-us/ .
 
 ### STEP 5 - Configure Email Notification
