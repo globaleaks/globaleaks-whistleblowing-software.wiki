@@ -137,11 +137,11 @@ It may be a representation of a vertical topic (Corruption, Human Rights Abuse, 
 - A set of **context description**s that will be shown to the whistleblower (such as name and description)
 - A set of **Submission fields** that represent the questions you want to ask to the whistleblower
 - A set of **Recipients** (people who take care of the submission for that specific topic)
-- A set of **Advanced Configurations** to customize various security/authorization criteria & behaviors of the user interface.
+- A set of **Advanced configurations** to customize various security/authorisation criteria & behaviours of the user interface.
 
 On this step you will edit:
 * **Context**: Represent the different topics for which your GlobaLeaks initiative accepts submissions
-* **Recipients**: Recipients that are part of this context that recieve the submissions for it.
+* **Recipients**: Recipients that are part of this context that receive the submissions for it.
 * **Submission fields**: Represents the content of the web form inquiry and data you are asking to the whistleblower
 * **Context Configuration**: Security, Authorization and UI behaviour specific for that context
 
@@ -177,7 +177,7 @@ Note: "Description of file" will became a dedicated field associated to each fil
 In the context advanced settings is possible to modify all of the following values and behaviours:
 * **Require at least one file to be uploaded**: It's mandatory to upload at least one file to submit a submission on this context?
 * **Select all recipients by default**: Should all recipients be selected by default for the submission on this context? (The whistleblower can always deselect them)
-* **Show small reccipients cards on submission interface**: If there are many recipients and you want to improve the visualisation, enable it to display recipient's cards in lines of 4.
+* **Show small recipients cards on submission interface**: If there are many recipients and you want to improve the visualisation, enable it to display recipient's cards in lines of 4.
 * **Permit recipients the ability to postpone expiration date of the Tips**: Can all of the recipients of this context be able to postpone the expiration of a Tip? (To avoid a Tip expire while dealing with a whistleblower for more days than the expiration time)
 * **Permit recipients to delete Tips**: Can all of the recipients of this context be able to delete tips?
 * **Incomplete submissions expiry time (hours)**: After how much time an incomplete submission need to be self-deleted
@@ -206,4 +206,4 @@ Read [[Advanced Configuration]] to know how to change that settings.
 ### STEP 9 - Customize your node
 Now that your GlobaLeaks node is installed and configured, you may need to further customize it.
 
-Please follow the [[Customization Guide]] to adjust the text, css and overall look and feel.
+Please follow the [[Customization Guide]] to adjust the text, CSS and overall look and feel.
