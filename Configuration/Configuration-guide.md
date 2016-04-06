@@ -134,32 +134,32 @@ Store the account of the recipient by clicking
 The context represent the topic / category of your whistleblowing site. 
 
 It may be a representation of a vertical topic (Corruption, Human Rights Abuse, etc) or of a geographical area for which you MUST carefully define:
-- A set of **Context Description** that will be shown to the whistleblower (such as Name, Description)
+- A set of **context description**s that will be shown to the whistleblower (such as name and description)
 - A set of **Submission fields** that represent the questions you want to ask to the whistleblower
-- A set of **Receivers** (that would take care of the submission for that specific topic)
-- A set of **Advanced Configurations** to customize various Security/Authorization criteria & Behaviors of UI
+- A set of **Recipients** (people who take care of the submission for that specific topic)
+- A set of **Advanced Configurations** to customize various security/authorization criteria & behaviors of the user interface.
 
 On this step you will edit:
-* **Context**: Represent the different topic for which your GlobaLeaks node accepts Submissions
-* **Receivers**: The receivers that are part of this Context and that will receive submissions
-* **Submission fields**: Represent the web form inquiry and data you are asking to the Whistleblower
-* **Context Configuration**: Security, Authorization and UI behavior specific for that context
+* **Context**: Represent the different topics for which your GlobaLeaks initiative accepts submissions
+* **Recipients**: Recipients that are part of this context that recieve the submissions for it.
+* **Submission fields**: Represents the content of the web form inquiry and data you are asking to the whistleblower
+* **Context Configuration**: Security, Authorization and UI behaviour specific for that context
 
 The Context configuration procedure is as follow:
-* Type the name of your Context and then click **Add**
-* Select the **Receiver** that will receive submissions for that Context
-* Add a **Description** about what this context is about (which kind of submission information you would like to collect)
+* Type the name of your context and then click **Add**
+* Select the **recipient** that will receive submissions for that specific context
+* Add a **description** about what this context is about (which kind of submission information you would like to collect)
 
-*Note: You can have multiple context to manage multiple topics and multiple submission forms on a single node.*
+*Note: You can have multiple contexts to manage multiple topics and multiple submission forms on a single installation.*
 
-Now you can manage the *Submission Fields* in the *Fields* section of the context editing area, by clicking *Add field* .
+Now you can manage the *submission fields* in the *fields* section of the context editing area, by clicking *Add field* .
 
 The submission fields can be configured to create the submission forms with the following information:
-* **Name:** a short string that represents the field (ex. my title, will not be visualized)
-* **Label:** What is the title of the field (will be visualized to the submitter)
-* **Hint:** What is shown on mouseover to explain the meaning of this field (will be visualized to the submitter)
+* **Name:** a short string that represents the field (ex. my title, will not be shown)
+* **Label:** What is the title of the field (will be visualised to the submitter)
+* **Hint:** What is shown on [mouseover](https://en.wikipedia.org/wiki/Mouseover) to explain the meaning of this field (will be visualised to the submitter)
 * **Required:** Yes/No
-* **Type:** Radio Buttons, Drop Menu (Select), Multi-Select, Checkboxes, Paragraph(s), Number, Url, Phone, Email
+* **Type:** Radio Buttons, Drop Menu (Select), Multi-Select, Checkboxes, Paragraph(s), Number, URL, Phone, Email
 
 The fields will be shown exactly in the order that's here defined.
 Still it's possible to change the order by dragging the context with the mouse and dropping to the appropriate order. It's also possible to change the order of the Contexts trough the UI with drag & drop.
