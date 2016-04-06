@@ -7,7 +7,7 @@
   * [[Technical Requirements]]
   * [[Installation Guide]]
   * [[Configuration Guide]]
-  * [[Customization Guide]]
+  * [[Customisation Guide]]
   * [[Troubleshooting Guide]]
   * [[Advanced Configuration]]
   * [[Upgrade Guide]]
