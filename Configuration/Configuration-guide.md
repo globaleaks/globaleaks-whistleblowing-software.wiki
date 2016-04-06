@@ -187,23 +187,22 @@ In the context advanced settings is possible to modify all of the following valu
 
 
 ### STEP 8 - Tweak Advanced Settings
-You may need to adjust some advanced settings depending on your needs.
+Adjustment of advanced settings is subject to the needs of your initiative.
 
-Those you may be most interested in are:
-* **Maximum File Size**: The maximum size of the files that can be uploaded (default 30Mb)
-* **Data Retention Policy**: After how many days the submissions will get cleaned up and automatically deleted
--deleted (default 15 days)
-* **Error Reporting**: Where to send software exception if the software hit an unexpected bug (default info@globaleaks.org)
+The most interesting ones are:
+* **Maximum file size**: Sets a threshold on how big files can be uploaded (default 30MB)
+* **Data Retention Policy**: The number of days submissions will be kept before they are cleaned up and automatically deleted (default 15 days)
+* **Error Reporting**: Where to send software exception reports if the software encounters an unexpected bug (default info@globaleaks.org)
 
-If you like to have one of the actors to be able to interact with the node via Tor2web:
+Setting up admin access to the initiative for someone else via Tor2web:
 * **Permit admin access via Tor2web**
-* **Permit recipients access via Tor2web**
+* **Permit recipient access via Tor2web**
 * **Permit whistleblower submissions via Tor2web**
 * **Permit access of public resources via Tor2web**
 
-Read [[Advanced Configuration]] to know how to change that settings.
+Read [[Advanced Configuration]] for how to change these settings.
 
-### STEP 9 - Customize your node
-Now that your GlobaLeaks node is installed and configured, you may need to further customize it.
+### STEP 9 - Customize your initiative
+Now that your GlobaLeaks installation set up, further customisation may be needed.
 
-Please follow the [[Customization Guide]] to adjust the text, CSS and overall look and feel.
+Follow the [[Customization Guide]] to adjust the text, CSS and overall look and feel.
