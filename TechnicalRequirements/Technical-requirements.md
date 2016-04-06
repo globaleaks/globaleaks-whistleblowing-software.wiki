@@ -28,27 +28,27 @@ The two-server architecture requires that you use different datacenters for host
 
 ### Minimum requirements:
 - CPU    : Dual core 2.0gHz 
-- RAM    : 4GB  (does not impact the maximum file size that a node can handle in upload)
-- STORAGE: 40GB  Depending also on data retention policy and expected traffic, this requirement scales with use.
+- RAM    : 4GB  (Does not impact the maximum file size that a node can handle in upload)
+- STORAGE: 40GB Allocate more based on data retention policy and (expected) traffic.
 - I/O    : 10Mbit/s (shared)
 
 ## Server security considerations
 
-It is very important to consider wisely where you decide to host your GlobaLeaks instance. While it is true that the location of your GlobaLeaks instance is not known, if an adversary is able to identify where it is located and it is hosted on a VPS this can lead to some risks.
+The hosting provider and physical location of GlobaLeaks instance is important. If an adversary is able to identify where it is located and it is hosted on a VPS this can lead to some risks.
 
-If you decide to host it on a VPS you have some added risks due given by [Virtual machine escapes](https://en.wikipedia.org/wiki/Virtual_machine_escape). There have been in the past known cases of virtual machine exploits [even in the hands of very sketchy companies](http://www.vupen.com/blog/20120904.Advanced_Exploitation_of_Xen_Sysret_VM_Escape_CVE-2012-0217.php).
+If you decide to host it on a VPS there are some added risks because of [Virtual machine escapes](https://en.wikipedia.org/wiki/Virtual_machine_escape). Cases where virtual machine exploits have been carried out are known to the public [even in the hands of very sketchy companies](http://www.vupen.com/blog/20120904.Advanced_Exploitation_of_Xen_Sysret_VM_Escape_CVE-2012-0217.php).
 
-It is important that when making this choice you carefully consider how powerful is the kind of adversary you want to protect against and when in doubt go for the most highly paranoid solution. In this case that is **not** host globaleaks on a virtual machine, but to use **dedicated hardware** for hosting your instance.
+Carefully consider the power of the kinds of adversaries you want to protection against. When in doubt go for the most secure option. For the purpose of server security, that is to **not** host globaleaks on a virtual machine, but instead using **dedicated hardware**.
 
-## Email Account
-GlobaLeaks make use of email to handle Tip notification. To this aim you need an email account to be used to send Tip related notifications to the Receivers.
-This email account needs to be available and the respective SMTP server must support SMTPS or SMTP/TLS in order to securely manage sending capabilities.
+## Email account
+GlobaLeaks makes use of email to handle yip notification. To this aim you need an email account to be used to send Tip related notifications to the recipients.
+This e-mail account needs to be available and the respective SMTP server must support [SMTPS](https://en.wikipedia.org/wiki/SMTPS) or SMTP/TLS in order to securely manage sending of e-mail.
 
-## Logo Image
-You should have someone capable with design and communication to design a logo for your node.
-The logo should 140x140 pixel in PNG format.
+## Logo image
+140x140 pixels in [PNG](https://en.wikipedia.org/wiki/PNG) format.
+You should have someone apt at design and communication to design a logo for your node.
 
-## Linux Skills
-To setup and maintain GlobaLeaks you should have some basic Linux skills with practice in installing packages, upgrading it, running web servers, basic debugging and email log analysis.
+## Linux skills
+To setup and maintain GlobaLeaks you should have basic Linux skills. Practice in installing packages, upgrading, running web servers, basic debugging and analysis email logs.
 
-Now you can proceed with the installation by following the [[Installation-Guide]]
+Proceed with the installation by following the [[Installation-Guide]]
