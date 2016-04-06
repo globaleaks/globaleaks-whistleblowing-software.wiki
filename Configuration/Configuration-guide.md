@@ -87,29 +87,28 @@ Change your password by filling:
 * **Tor Hidden Service**: Your Tor Hidden Service hostname with HTTP:// (Used in notification email)
 * **Tor2web Public Site**: Your Tor2web Public Site with HTTPS:// (Used in notification email)
 
-Please consider that currently GlobaLeaks does only allow "text" editing with no formatting or URL-linking. We will improve in future those editing with a dual WYSIWYG rich text editor, enabling markdown manual tweaking as per https://github.com/globaleaks/GlobaLeaks/issues/618 . 
-If you want to help us improving this functionality please consider making a donation at http://logioshermes.org/home/about-mission/support-us/ .
+Please consider that currently GlobaLeaks does only allow "text" editing with no formatting or URL-linking. Work is underway to enable editing with a dual WYSIWYG rich text editor, along with markdown manual tweaking as per https://github.com/globaleaks/GlobaLeaks/issues/618 .
 
 ### STEP 5 - Configure Email Notification
-**Click on Notification Settings** . Now you should configure the email account and related server configuration parameters, that will be used by GlobaLeaks to send out notifications related to Submission to the Receivers.
+**Click on Notification Settings** . Set up email account and related server parameters, used by GlobaLeaks to send out notifications related to submissions to recipients.
 
-We suggest you to setup a dedicated email account to send out notifications of GlobaLeaks.
+We suggest you to setup an email account dedicated to sending out notifications from your initiative.
 
-Fill the following data:
-* **Username**: The email account you are going to use as a username to authenticated to send email
+Enter the following data:
+* **Username**: Address of the email account used as a username to send email and authenticate with
 * **Password**: Password of the email account
-* **SMTP Server**: The SMTP server you use to send email with this account
-* **SMTP Port**: The port used to send email out (It maybe 465 or 587 depending on server settings)
-* **Transport Security**: The Security of SMTP (SMTP/TLS is at tcp port 587, but SMTP/SSL is at 465)
+* **SMTP Server**: Outgoing server (SMTP) used to send emails from this account
+* **SMTP Port**: Port used to send outgoing email (may be 465 or 587 depending on server settings)
+* **Transport Security**: The transport level security of SMTP (SMTP with TLS is at TCP port 587, but SMTP with SSL is at 465)
 
 ### STEP 6 - Create new Receivers
-**Click on Receiver**. Now you should add the Receivers, that are the people handling the Submission from Whistleblowers.
+**Click on Receiver**. Now you should add the recipients, people who handle the submissions from whistleblowers.
 
-Each Receiver has to be associated to one or more than one Context, this can be done both from the Receiver Configuration page and from the Context Configuration page after the creation of the first context.
+Each recipient has to be associated with one or more contexts, this can be done both from the 'recipient configuration'-page and from the 'context configuration'-page after creating the first context.
 
-So let's first create at least one receiver.
+So let's first create at least one recipient.
 
-Add the first receiver by filling the following data then click **Add** .
+Add the first recipient by filling in the following data then click **Add** .
 * **Name**: The email account you are going to use as a username to authenticated to send email
 * **Email**: Password of the email account
 * **Password**: The password that the receiver will use
