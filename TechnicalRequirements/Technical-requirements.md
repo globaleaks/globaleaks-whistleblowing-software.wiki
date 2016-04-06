@@ -20,21 +20,17 @@ If you need to install it anyway and you know what you are doing:
 * before installing: set TRAVIS variable as "export TRAVIS=true"
 * after installing: edit /etc/default/globaleaks and set NETWORK_SANDBOXING=0
 
-## Server Sizing
+## Server sizing
 
-GlobaLeaks does need to have a dedicated server to properly and securely run with enough resources.
+For security and resource availability, GlobaLeaks needs a dedicated server.
 Depending on the [[Architecture]] you may need one or two servers to be allocated to GlobaLeaks.
-The two-server architecture requires that you use different datacenters for the two hostings.
+The two-server architecture requires that you use different datacenters for hosting each of them.
 
-As minimum configuration requirements we suggest:
-- CPU: Dual core 2.0ghz 
-- RAM: 4GB
-- HD : 40GB
-- 10Mbit/s (shared)
-
-The following characteristics must be considered also:
-- Hard Disk size depending on your data retention policy and expected traffic
-- RAM size does not impact the maximum file size that a node can handle in upload
+### Minimum requirements:
+- CPU    : Dual core 2.0gHz 
+- RAM    : 4GB  (does not impact the maximum file size that a node can handle in upload)
+- STORAGE: 40GB  Depending also on data retention policy and expected traffic, this requirement scales with use.
+- I/O    : 10Mbit/s (shared)
 
 ## Server security considerations
 
