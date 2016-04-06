@@ -109,31 +109,31 @@ Each recipient has to be associated with one or more contexts, this can be done 
 So let's first create at least one recipient.
 
 Add the first recipient by filling in the following data then click **Add** .
-* **Name**: The email account you are going to use as a username to authenticated to send email
-* **Email**: Password of the email account
-* **Password**: The password that the receiver will use
+* **Name**: The address of their email account. Used as a username to send email and authenticate with
+* **Email**: Password of their email account
+* **Password**: The password that the recipient will use
 
-Now you should add some other detail for the receiver
-* **Picture**: Upload the picture of the receiver (this will be shown on Whistleblower submission interface)
-* **Description**: A brief description of the Receiver
+Additional details about recipient
+* **Picture**: Upload the picture of the receiver (this will be shown on the whistleblower submission interface)
+* **Description**: A brief description of the recipient
 
-Then you should add the Receiver's PGP key by clicking **Configure PGP Key** . 
-The PGP key must be loaded with a cut&paste of the text-ascii version of PGP public key of the receiver.
+Then you should add the recipients PGP-key by clicking **Configure PGP Key** . 
+Cut & paste the ASCII (text) version of PGP public key of the receiver.
 
-As a last step you may configure the extra authority of the receiver:
-* **Permit the Receiver to postpone expiration date of the Tips**
-* ** Permit the Receiver to delete Tips**
+As a last step you may give the recipient extra authority:
+* **Permit the Receiver to postpone expiration date of tips**
+* ** Permit the recipient to delete tips**
 
-Now save the receiver by clicking
+Store the account of the recipient by clicking
 * **Save**
 
 
-### STEP 7 - Create new Context & Submission fields
-**Click on Context Configuration** . 
+### STEP 7 - Create new context & submission fields
+**Click on context configuration** . 
 
-The Context represent the topic / category of your whistleblowing site. 
+The context represent the topic / category of your whistleblowing site. 
 
-It maybe a representation of a vertical topic (Corruption, Human Rights Abuse, etc) or of a geographical area for which you MUST carefully define:
+It may be a representation of a vertical topic (Corruption, Human Rights Abuse, etc) or of a geographical area for which you MUST carefully define:
 - A set of **Context Description** that will be shown to the whistleblower (such as Name, Description)
 - A set of **Submission fields** that represent the questions you want to ask to the whistleblower
 - A set of **Receivers** (that would take care of the submission for that specific topic)
