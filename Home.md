@@ -3,11 +3,11 @@ The secure and anonymous whistleblowing platform.
 
 Consult our non-technical [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) to plan and organise your whistleblowing initiative.
 
-Feature improvements and bug fixes to GlobaLeaks are detailed in the [Changelog](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG)
+Feature improvements and bug fixes to GlobaLeaks are detailed in the [changelog](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG)
 
-Requests for help and inquiries about software can be directed to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](https://lists.ghserv.net/mailman/listinfo/globaleaks-talk), or get an immediate response in the [IRC chatroom](https://kiwiirc.com/client/irc.oftc.net/?nick=Im_patient|?#globaleaks)
+Requests for help and inquiries about the software can be directed to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](https://lists.ghserv.net/mailman/listinfo/globaleaks-talk), or get an immediate response in the [IRC chatroom](https://kiwiirc.com/client/irc.oftc.net/?nick=Im_patient|?#globaleaks)
 
-Follow us on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.imgur.com/wWzX9uB.png)](https://twitter.com/globaleaks) and [Facebook](https://www.facebook.com/globaleaks) [![Facebook](http://i.imgur.com/fep1WsG.png)](https://www.facebook.com/globaleaks)
+Follow along on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.imgur.com/wWzX9uB.png)](https://twitter.com/globaleaks) and [Facebook](https://www.facebook.com/globaleaks) [![Facebook](http://i.imgur.com/fep1WsG.png)](https://www.facebook.com/globaleaks)
 
 [The Hermes Center for Transparency and Digital Human Rights](http://logioshermes.org) – the organisation established to support GlobaLeaks – wants to help other organisations with good intentions set up whistleblowing initiatives. We recommend you follow the [GlobaLeaks Fast Track Program](https://docs.google.com/document/d/1uUQXCpM-9Oc0o5ICD8jAEhSABa2tnx0XQNnmoU0E5mM/pub). This is a collaborative workflow to quickly and safely get a GlobaLeaks installation up and running.
 
@@ -30,14 +30,14 @@ The following sections form the complete documentation of the GlobaLeaks project
 
 ## Setup Guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site:
- * [[Technical Requirements]] - prerequisites to setup GlobaLeaks.
+ * [[Technical Requirements]] - prerequisites to GlobaLeaks.
  * [[Installation Guide]] - installation and setup of GlobaLeaks.
  * [Quick Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Installing-GlobaLeaks-Tor2web-Letsencrypt) - use of GlobaLeaks with Tor2web and HTTPS with a gratis digital certificate from Lets Encrypt.
  * [[Configuration Guide]] - how to set up GlobaLeaks.
  * [[Advanced Configuration]] - the more obscure and in-depth system settings.
  * [[Customization Guide]] - adjust and customize GlobaLeaks to suit your whistleblowing site.
  * [[Troubleshooting Guide]] - debug GlobaLeaks if something doesn't work.
- * [[Upgrade Guide]] - proper upgrade of a GlobaLeaks system.
+ * [[Upgrade Guide]] - stay up to date.
  * [[Integration Guide]] - use GlobaLeaks within third party websites.
 
 ## Software Security
