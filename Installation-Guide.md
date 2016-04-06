@@ -5,21 +5,17 @@ Before starting the installation, make sure to have read and satisfied the [[Tec
 If installing on a Virtual Server, please read [OpenVZ Special Requirement](https://github.com/globaleaks/GlobaLeaks/wiki/Technical-requirements#openvz-special-requirements-nat)
 
 ### Install GlobaLeaks
-Copy & paste the following commands in your terminal:
+Copy & paste the following commands (without ""s) in your terminal:
 ```
-wget https://deb.globaleaks.org/install-globaleaks.sh
-chmod +x install-globaleaks.sh
-./install-globaleaks.sh
+"wget https://deb.globaleaks.org/install-globaleaks.sh"
+"chmod +x install-globaleaks.sh"
+"./install-globaleaks.sh"
 ```
 
 ### Configure GlobaLeaks
-Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
+There is a [[Configuration Guide]] for your new GlobaLeaks node.
 
 ### Expose GlobaLeaks via HTTPS as a normal website
-GlobaLeaks is generally exposed only via Tor.
+GlobaLeaks is generally exposed only via [Tor](https://www.torproject.org/) (which is preferable)
 
-Whenever you need to expose it via HTTPS as a normal website that is doable by means of a specialized HTTPS proxy called Tor2web.
-
-For doing this you can follow the step by step guide for setupping GlobaLeaks in HTTPS via Tor2web that show how to use Letsencrypt:
-
-https://github.com/globaleaks/GlobaLeaks/wiki/Installing-GlobaLeaks-Tor2web-Letsencrypt
+While not as secure, the need to expose it via HTTPS as a normal website is doable by means of a specialized HTTPS proxy called Tor2web. For this you need to follow the [step-by-step guide](https://github.com/globaleaks/GlobaLeaks/wiki/Installing-GlobaLeaks-Tor2web-Letsencrypt) which also covers [Letsencrypt](https://letsencrypt.org/).
