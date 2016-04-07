@@ -1,4 +1,4 @@
-GlobaLeaks does implement several security features that are enforced trough the Operating System (Linux).
+GlobaLeaks does implement several security features that are enforced through the Operating System (Linux|GNU).
 
 
 ### Reduced Privileges
@@ -7,24 +7,24 @@ GlobaLeaks does run under a dedicated user and group "globaleaks" and is able to
 This is implemented by [Debian packaging](https://github.com/globaleaks/GlobaLeaks/blob/debian/debian/globaleaks.postinst) configuration.
 
 ### Network Firewall
-GlobaLeaks have a very strict firewall rules that only allow inbound and outbound connections from 127.0.0.1 (where Tor is running with Tor Hidden Service).
+GlobaLeaks has very strict firewall rules that only allow inbound and outbound connections from 127.0.0.1 (where Tor is running with Tor Hidden Service).
 
 This is implemented with iptables, part of [/etc/init.d/globaleaks](https://github.com/globaleaks/GlobaLeaks/blob/debian/debian/globaleaks.init) startup script.
 
 ### Network Sandboxing
-GlobaLeaks does automatically apply network sandboxing to all outbound communications that get automatically "torrified" (sent trough Tor), being outbound tcp connections or dns query for name resolution.
+GlobaLeaks does automatically apply network sandboxing to all outbound communications that get automatically "torrified" (sent trough Tor), being outbound TCP connections or DNS-query for name resolution.
 
 This is implemented with iptables, part of [/etc/init.d/globaleaks](https://github.com/globaleaks/GlobaLeaks/blob/debian/debian/globaleaks.init) startup script.
 
 ### Filesystem Sandboxing
-GlobaLeaks is strictly sandboxed by the use of AppArmor, preventing the application from reading/writing outside what it's strictly required to run and preventing to run other applications.
-Even in case of application break-in, this will make extremely difficult for the attacker to do anything on the system.
+GlobaLeaks is strictly sandboxed by the use of AppArmor, preventing the application from reading/writing outside what it's strictly required to run and preventing it from running other applications.
+Even in case of application break-in, this will make it extremely difficult for the attacker to do anything on the system.
 
 This feature is better detailed [here](https://github.com/globaleaks/GlobaLeaks/issues/126) .
 
 ### Package Signing
 GlobaLeaks is distributed with a Debian Package that's digitally signed with [GlobaLeaks Signing Key](http://pgp.mit.edu:11371/pks/lookup?op=vindex&search=0x32E6792624045008) .
-This allow to securely install and upgrade globaleaks. The [[Installation Guide]] does explain how to do it.
+This allow secure installation and upgrades of globaleaks. The [[Installation Guide]] explains how.
 
 ### Source Code Signing
 
