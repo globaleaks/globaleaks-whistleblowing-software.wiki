@@ -8,7 +8,7 @@ On your local pc:
 ```bash
 apt-get install dput
 ```
-Hopefully, you already have GlobaLeaks' signing key (mail: `info@globaleaks.org`), and an user at `deb.globaleaks.org` in group `dput`. You are warmly suggested to configure ssh (i.e., your `.ssh/config`) to login with your assigned user, and with your associated identity file. 
+Hopefully, you already have the GlobaLeaks' signing key (mail: `info@globaleaks.org`), and a user at `deb.globaleaks.org` in group `dput`. You are warmly suggested to configure ssh (i.e., your `.ssh/config`) to login with your assigned user, and with your associated identity file.
 
 Configure dput for the upload to `deb.globaleaks.org`:
 
@@ -30,10 +30,10 @@ git clone https://github.com/globaleaks/GlobaLeaks.git
 
 You must first update the translation strings from transifex and commit them by running the following commands over the client source code directory:
 ```bash
-cd client
-grunt updateTranslations
-git commit -a -m "Update translatons"
-git push
+"cd client"
+"grunt updateTranslations"
+"git commit -a -m "Update translatons"
+"git push"
 ```
 
 ### Tag and Sign the Release
@@ -89,7 +89,7 @@ git push origin --tags
 ### Install build dependencies
 To install build dependencies execute:
 ```bash
-mk-build-deps -i
+"mk-build-deps -i"
 ```
 At this point, you are ready to build the package.
 
@@ -98,19 +98,19 @@ GlobaLeaks can be built just like any other debian package. Refer to Debian's [N
 
 For each distro/version you should checkout on the relevant branch and perform the following packaging steps.
 
-Available distributions: precise, trusty, wheezy, jessie
+Available distributions: precise, trusty,(ubuntu) wheezy, jessie (debian)
 
 ```bash
-mkdir GLRelease
-cd GLRelease
-git clone git@github.com:globaleaks/GlobaLeaks.git
-cd GlobaLeaks
-ln -s control.$DISTRIBUTION debian/control
-sed -i "s/UNRELEASED/$DISTRIBUTION/g" debian/changelog
-debuild
+"mkdir GLRelease"
+"cd GLRelease"
+"git clone git@github.com:globaleaks/GlobaLeaks.git"
+"cd GlobaLeaks"
+"ln -s control.$DISTRIBUTION debian/control"
+"sed -i "s/UNRELEASED/$DISTRIBUTION/g" debian/changelog"
+"debuild"
 ```
 
-Note that `dpkg` is supposed to run also the unittests via `python setup.py test`.
+Note that `dpkg` is supposed to run also the unit-tests via `python setup.py test`.
 At any moment, you can exclude (or include, resp.) this by uncommenting (or commenting) the line
 ```bash
 export PYBUILD_DISABLE=test
@@ -139,10 +139,10 @@ cd appliance/platform-version/
 * Prepare email message for announcement
 * Send an email to mailing lists
 * Send a Tweet (and retweet trough other social accounts)
-* Send an irc message to relevant chat/channels and social networks groups
+* Send an IRC message to relevant chat/channels and social networks groups
 
 ### Rollback Procedure (in case of broken packages)
-This procedure is a guidelines to rollback deb.globaleaks.org to an older globaleaks version
+This procedure is a guideline to rollback deb.globaleaks.org to an older GlobaLeaks version
 
 ```
 # become buildbot user
