@@ -6,7 +6,7 @@ This guide illustrates the ways in which GlobaLeaks can be integrated into an ex
 Usually a media organization or an NGO wants to make the platform available through an existing HTTPS website. A key advantage to integrating GlobaLeaks into an HTTPS website is that it lets organizational partners present a shared, unified, and collaborative initiative to the public.
 
 
-When using an existing HTTPS website with GlobaLeaks, we recommend that the GlobaLeaks platform and Tor2Web – the service which makes globaleaks accessible – be setup as a reverse proxy on a path like `/globaleaks`. Using a reverse proxy over HTTPS through the existing website improves the safety of whistleblowers because it lets them blend in with other users who are just visiting the website. This gives a whistleblower plausible deniability at the network level as well at the human level.
+When using an existing HTTPS website with GlobaLeaks, we recommend that the GlobaLeaks platform and Tor2Web – the service which makes globaleaks accessible – be setup as a [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) on a path like `/globaleaks`. Using a reverse proxy over HTTPS through the existing website improves the safety of whistleblowers because it lets them blend in with other users who are just visiting the website. This gives a whistleblower plausible deniability at the network level as well at the human level.
 
 The following diagram illustrates the network architecture of the typical setup: 
 
@@ -32,7 +32,7 @@ These are the main examples which are typically required. In general though, eve
 Then depending on the integration requirements the following configurations are possible:
 
 - Plugin based integration (suggested)
-- IFRAME based integration
+- iframe based integration
 
 ### Plugin Based Integration
 GlobaLeaks provides a specific Javascript plugin to be used for integration. The platform makes it available at `/js/plugin.js`. 
@@ -49,9 +49,9 @@ This function can be used to embed specific platform resources. In the following
 <a href="javascript:startGlobaLeaks('https://PublicWebsite/globaleaks/#/submission')" style="text-decoration: none;">Blow the Whistle!</a>
 ```
 
-### IFRAME Based Integration
+### Iframe Based Integration
 
-Using `iframes` to integrate GlobaLeaks into a website is not recommended because browsers are known to leak information about a whistleblowers browsing activity. However, they been used in the past in low-risk environments and are worth mentioning. Including the two main components is similar to the plugin based solution discussed above.
+Using `iframes` to integrate GlobaLeaks into a website is not recommended because browsers are known to leak information about a whistleblowers browsing activity. However, they have been used in the past in low-risk environments and are worth mentioning. Including the two main components is similar to the plugin based solution discussed above.
  
 **Submission interface**
 ````
@@ -65,10 +65,10 @@ Using `iframes` to integrate GlobaLeaks into a website is not recommended becaus
 ````
 
 ## GlobaLeaks Parameters
-There are several URL parameters that a web developer can use to change the GlobaLeaks platform's behavior when integrating the platform into a website.
+There are several URL parameters that a web developer can use to change the GlobaLeaks platform's behaviour when integrating the platform into a website.
 
 ### Language Selection
-The `lang` URL parameter pre-selects the language used in the interface. The example below loads the submission interface in english.
+The `lang` URL parameter pre-selects the language used in the interface. The example below loads the submission interface in English.
 
 ```
 https://PublicWebsite/globaleaks/#/submission?lang=en
@@ -92,4 +92,4 @@ https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85
 
 This configuration requires that the `context` parameter is set and the recipients are selected from among those configured for the specified context.
 
-The UUIDs of receivers can be found on the platform in configuration section for each context.
+The UUIDs of recipients can be found on the platform in configuration section for each context.
