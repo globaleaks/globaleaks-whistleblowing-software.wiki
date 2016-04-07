@@ -1,19 +1,13 @@
-In order to upgrade GlobaLeaks the following commands should (in general) work:
-
-    apt-get update && apt-get install globaleaks
-
-Upgrading versions before 2.60.42 will need the following commads to be executed:
-(replace $DISTRO_VERSION with one between precise, trusty, wheezy or jessie depending on your ubuntu/debian version)
-
-    echo "deb http://deb.globaleaks.org $DISTRO_VERSION/" > /etc/apt/sources.list
-    apt-get update && apt-get install globaleaks
+## Safety first
 
 To safely backup a GlobaLeaks installation, being able to restore it after upgrade if something went wrong, before upgrading type the following commands:
 
     tar zcvfp /tmp/globaleaks-data-backup-pre-upgrade.tar.gz /var/globaleaks/ /etc/default/globaleaks
     tar zcvfp /tmp/globaleaks-package-backup-pre-upgrade.tar.gz /var/cache/apt/archives/globaleaks*   
 
-If something goes wrong and you need to rollback, you will be able to just uninstall the current package, install with "dpkg -i" the package you installed before from the deb file and unroll the /var/globaleaks data directory back.
+If something goes wrong and you need to rollback, you will be able to just uninstall the current package, install 
+
+with "dpkg -i" the package you installed before from the deb file and unroll the /var/globaleaks data directory back.
 
 If you are working with an hardware that do not use the GRUB bootloader, you should face a situation where the configuration of Globaleaks package fails in the postinstall script.
 
@@ -26,3 +20,15 @@ if the answer is something like "AppArmor not available in kernel" or you alread
 
 and give zero value to option APPARMOR_SANDBOXING=1 .
 Then re-run the upgrade procedure.
+
+## Upgrading
+
+In order to upgrade GlobaLeaks the following commands should (in general) work:
+
+    apt-get update && apt-get install globaleaks
+
+Upgrading versions before 2.60.42 will need the following commands to be executed:
+(replace $DISTRO_VERSION with the corresponding codename to the version you are running (precise, trusty, on Ubuntu) (wheezy, jessie) on Debian)
+
+    echo "deb http://deb.globaleaks.org $DISTRO_VERSION/" > /etc/apt/sources.list
+    apt-get update && apt-get install globaleaks
