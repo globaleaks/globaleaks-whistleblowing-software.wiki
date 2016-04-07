@@ -1,7 +1,7 @@
-Troubleshooting has the goal to enhance your GlobaLeaks administration skill, in order to investigate in the issues that may happen, and supply to us with more detailed report.
+Enhance your administration skill, to better investigate issues, and send more detailed reports about them.
 
 ## Change password
-If the admin password is forgotten, having access to the db is possible to change it by using a script called gl-reset-password
+If you forget the admin password, but have access to the database, changing it is possible by using a script called gl-reset-password
 
     gl-reset-password --help
 
@@ -10,7 +10,7 @@ If the admin password is forgotten, having access to the db is possible to chang
     Options:
       -h, --help            show this help message and exit
       -f DB_PATH, --file=DB_PATH
-                            change password on a provided db file
+                            change password on a provided database file
                             [default: /var/globaleaks/db/glbackend-5.db]
       -v, --verbose         enable verbose output of executed commands
                             [default: False]
@@ -28,24 +28,24 @@ here is an example of usage:
     =================================
 
 ## Installation issue
-If you encounter installation issue and you are not able to successfully access GlobaLeaks web interface, you should always:
-- Be sure to follow strictly the [[Installation Guide]] for installation
-- Be sure to match the [[Technical Requirements]] for the hardware and operating system version
+If you encounter an installation issue and you are not able to successfully access GlobaLeaks web interface, you should always:
+- Be sure to strictly follow the [[Installation Guide]] for installation
+- Be sure to satisfy the [[Technical Requirements]] for hardware and operating system version.
 
-If those procedure didn't worked, write us to support@logioshermes.org or come on irc.oftc.net #globaleaks looking around for help.
+Having tried that, write us to support@logioshermes.org or come to irc.oftc.net #globaleaks.
 
 ## Log files
 
-GlobaLeaks does have different kind of log files and logging priority to facilitate the debugging at various level.
+GlobaLeaks does have different kind of log files and logging priority to facilitate the debugging at various levels.
 
-The log files are stored in the working dir (by default **/var/globaleaks**), under the "log" directory, as follow:
+The log files are stored in the working directory (by default **/var/globaleaks**), under the "log" directory, as follows:
  * globaleaks.log - Main application log
- * twistd.log - Logging/debugging HTTP requests and Twisted related issue
- * jsondump/ - Log of json I/O of each request into this directory
+ * twistd.log - Logging/debugging HTTP-requests and Twisted related issue
+ * jsondump/ - Log of JSON I/O of each request into this directory
 
 ### GlobaLeaks Log
 
-globaleaks.log contain the applicative log of GlobaLeaks. You can choose the working_dir using
+globaleaks.log contains the applicative log of GlobaLeaks. You can choose the working_dir using
 the command line option --working-dir, and you can enhance the log verbosity using:
 
     --loglevel DEBUG
@@ -53,11 +53,11 @@ the command line option --working-dir, and you can enhance the log verbosity usi
     --loglevel INFO
     --loglevel CRITICAL (default option)
 
-This will increase the amount of the event reported.
+This will increase the amount of recorded detail about of the event.
 
-**Privacy Note**: some log entry of DEBUG and ERROR level, may contain information about the users
-and about the file. This option is likely better if used only while troubleshooting and not
-in a stable production.
+**Privacy Note**: some log entries of the DEBUG and ERROR level may contain information about users
+and the file. This option is likely better used only while troubleshooting and not
+in production.
 
 ### Twisted Log
 
@@ -65,12 +65,12 @@ maybe enabled the twisted logging, using via command line the option:
 
     --twistd_log (or -t)
 
-twistd.log contain the HTTP requests, with HTTP code and time of service.
-Some error information are presented also in twistd.log
+twistd.log contains the HTTP-requests, with HTTP code and time of service.
+Some error information is presented also in twistd.log
 
 This log is stored in **/var/globaleaks/log/** (or in the specified *workingdir*/log)
 
-### Json I/O Log
+### JSON I/O Log
 
 Using the option:
 
@@ -80,31 +80,26 @@ Or:
 
     -j $NUMBER_OR_ZERO
 
-you enable an extremely verbose logging activity, and inside the directory, you can found a
-different file for every HTTP path contacted in the REST communications, with their requests
-and response logged.
+Enables extremely verbose logging activity. Inside the directory, a different file is made for every HTTP path contacted in the REST communications, with their requests and response logged.
 
-the $NUMBER_MAJOR_THAN_ZERO passed to the option, specify the amount of requestes/responses
-that would be logged before the option deactiate.
+If $NUMBER_MAJOR_THAN_ZERO is passed to the option, specify the amount of requests/responses
+that to be logged before the option deactivates.
 
 The logs are stored in **/var/globaleaks/log/jsondump/** (or in the specified
 *workingdir*/log/jsondump)
 
-## Error Reporting (via Email)
+## Error reporting (via Email)
 
-GlobaLeaks does support a method to catch all Python/Twisted language exception that represent
-software bugs, sending that via email as a way to preemptive detect issues.
+GlobaLeaks does support a method to catch all Python/Twisted language exceptions, unexpected and unhandled exception that represent
+software bugs, then sending them via email as a way to pre-emptively detect issues.
 
-By default this is enabled on globaleaks 0.2 and send application errors to the GlobaLeaks Project.
-We strongly advised to change the email for error reporting from settings.py at the line.
-
-Different changes may be done on GlobaLeaks, this line need to be update to specify your email
-address, if you want receive unexpected and unhandled exception, via mail.
+By default this is enabled on GlobaLeaks 0.2 and also sends application errors to the GlobaLeaks Project.
+We strongly advise changing the line for error reporting via email in settings.py.
 
     self.error_reporting_destmail = your_email_address@domain.com
 
-These informations are filled with some spare (not guarantee working) settings, a login
-password server able do send SMTP mails.
+These settings (that are not guaranteed to work), sets up a SMTP server, protected by login
+and password, to send mails.
 
     self.error_reporting_username = smtp@address.tld
     self.error_reporting_password = mysafepassword
@@ -113,26 +108,23 @@ password server able do send SMTP mails.
 
 ## General overview
 
-From the Administrator panel there are three *overview* option, they permit a general overview
-of the database content and node usage. some anomalies may be spotted from this point of
-view. The three view are: Tip usage (frequency of access, time to live, etc), Files reference
-on the DB and eventually inconsistency with files stored but not recorded on the DB (nothing
-that can happen normally, but if the db is removed from a running node, the files related
+From the Administrator panel there are three *overview* options, they permit a general overview
+of the database content and initiative usage. some anomalies may be spotted from here. The three views are: Tip usage (frequency of access, time to live, etc), Files reference
+on the database and eventually inconsistency with files stored but not recorded on the database (nothing
+that can happen normally, but if the database is removed from a running installation, the files related
 would remain stored).
 
 ### Tip overview
 
-  * status: is usually **first**, and mean that the InternalTip has been delivered the
+  * status: is usually **first**, and means that the InternalTip has been delivered for the
     first time to the receiver.
-  * creation_date: aligned with the timezone of the server, the creation date mean the time
-    when whistleblower has accessed to the submission interface.
-  * wb_last_access: its a relative date showing if the wb has come back with the receipt
-  * internalfiles: size, filename and content-type to the submitted files.
-  * receivertips: the status of the users tips, **notified** mean that they have already
+  * creation_date: aligned with the time-zone of the server, the creation date states the time the whistleblower accessed the submission interface.
+  * wb_last_access: A relative date showing if the wb has come back with the receipt
+  * internalfiles: size, filename and content-type of the submitted files.
+  * recipienttips: the status of users tips, **notified** means they have already
     received an email with the new Tip notification.
-  * expiration_date: the absolute time of when the tip, related files and comment, would
-    be deleted by the system (check customization guide to change it, search for "timetolive")
-  * context: name to the context which the submission belongs to.
+  * expiration_date: Time when tip, related files and comment will be deleted, (check the [customization guide] to change it, search for "timetolive")
+  * context: name to the context the submission is submitted under.
   * comments: comments authors and timing.
 
 ### User overview
