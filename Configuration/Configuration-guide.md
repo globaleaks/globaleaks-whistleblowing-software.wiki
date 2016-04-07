@@ -121,8 +121,8 @@ Then you should add the recipients PGP-key by clicking **Configure PGP Key** .
 Cut & paste the ASCII (text) version of PGP public key of the recipient.
 
 As a last step you may give the recipient extra authority:
-* **Permit the recipient to postpone expiration date of tips**
-* ** Permit the recipient to delete tips**
+* **Permit the recipient to postpone expiration date of submissions**
+* ** Permit the recipient to delete submissions**
 
 Store the account of the recipient by clicking
 * **Save**
@@ -165,7 +165,7 @@ The fields will be shown exactly in the order that's here defined.
 Still it's possible to change the order by dragging the context with the mouse and dropping to the appropriate order. It's also possible to change the order of the Contexts trough the UI with drag & drop.
 
 It's very important to mark at least a couple of the most relevant fields as "Preview". 
-Those will be shown to the recipient in it's Tip List interface, to provide better sorting and understanding of each Tip available into the system.
+Those will be shown to the recipient in it's submission list interface, to provide better sorting and understanding of each submission available into the system.
 
 By default there are two Fields (that MUST be modified):
 * Headline
@@ -178,11 +178,11 @@ In the context advanced settings is possible to modify all of the following valu
 * **Require at least one file to be uploaded**: It's mandatory to upload at least one file to submit a submission on this context?
 * **Select all recipients by default**: Should all recipients be selected by default for the submission on this context? (The whistleblower can always deselect them)
 * **Show small recipients cards on submission interface**: If there are many recipients and you want to improve the visualisation, enable it to display recipient's cards in lines of 4.
-* **Permit recipients the ability to postpone expiration date of the Tips**: Can all of the recipients of this context be able to postpone the expiration of a Tip? (To avoid a Tip expire while dealing with a whistleblower for more days than the expiration time)
-* **Permit recipients to delete Tips**: Can all of the recipients of this context be able to delete tips?
+* **Permit recipients the ability to postpone expiration date of the submissions**: Decides whether all recipients of this context can postpone the expiration of a submission. (To avoid expiry of a submission while dealing with a whistleblower for more days than the expiration time allows)
+* **Permit recipients to delete submissions**: Can all of the recipients of this context be able to delete submissions?
 * **Incomplete submissions expiry time (hours)**: After how much time an incomplete submission need to be self-deleted
 * **Maximum file downloads**: How many times a file can be downloaded by recipients
-* **Submitted Tip expiry time (days)**: When the Tip will self-delete (default 2 weeks)
+* **Submissions expiration time (days)**: When the submission will self-delete (default 2 weeks)
 * **Receipt format (regular expression)**: Which format is the receipt (default 10 digits)
 
 
