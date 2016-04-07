@@ -117,7 +117,7 @@ would remain stored).
 ### Tip overview
 
   * status: is usually **first**, and means that the InternalTip has been delivered for the
-    first time to the receiver.
+    first time to the recipient.
   * creation_date: aligned with the time-zone of the server, the creation date states the time the whistleblower accessed the submission interface.
   * wb_last_access: A relative date showing if the wb has come back with the receipt
   * internalfiles: size, filename and content-type of the submitted files.
@@ -131,7 +131,7 @@ would remain stored).
 
   * User: Name and link to the recipient
   * failed login: Number of failed logins since the last successful access.
-  * Receiver Tips: A list containing the status of the available recipienttip (notified,
+  * Recipient tips: A list containing the status of the available recipient-tip (notified,
     commonly), and the notification date, if available.
   * Files and download: list of available files and the number of downloads.
 
