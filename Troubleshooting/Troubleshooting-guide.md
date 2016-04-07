@@ -124,23 +124,23 @@ would remain stored).
   * recipienttips: the status of users tips, **notified** means they have already
     received an email with the new Tip notification.
   * expiration_date: Time when tip, related files and comment will be deleted, (check the [customization guide] to change it, search for "timetolive")
-  * context: name to the context the submission is submitted under.
-  * comments: comments authors and timing.
+  * context: Name of the context the submission is submitted under.
+  * comments: Comments authors and timing.
 
 ### User overview
 
-  * User: name and link to the Receiver
-  * failed login: number of failed login since the last successful access.
-  * Receiver Tips: a list containing the status of the available receivertip (notified,
+  * User: Name and link to the recipient
+  * failed login: Number of failed logins since the last successful access.
+  * Receiver Tips: A list containing the status of the available recipienttip (notified,
     commonly), and the notification date, if available.
-  * Files and download: list of available files and the number of download performed.
+  * Files and download: list of available files and the number of downloads.
 
 ### Files overview
 
-  * Name: Original filename, interntip (ID) which belog to, date of submission and path on the disk
-  * Info: content-type declared by the whistleblowers browser.
-  * Size: in byte.
-  * References: number of ReceiverTips associated to that file.
+  * Name: Original filename, interntip (ID) which belong to, date of submission and path on the disk
+  * Info: Content-type declared by the whistleblowers browser.
+  * Size: In byte.
+  * References: Number of Recipienttips associated to that file.
 
 ## User Interface troubleshooting
 
@@ -166,8 +166,10 @@ Mac OS X: ALT-⌘-K
 
 ### A screenshot
 
-If the issue is a UI bug (i.e. a problem in visualization) please attach a screenshot.
+If the issue is a flaw with the user interface (i.e. something that looks wrong) please attach a screenshot.
 
 Look here for details on [how to take a screenshot on Windows](http://www.wikihow.com/Take-a-Screenshot-in-Microsoft-Windows).
 
 Look here for details on [how to take a screenshot on Mac OS X](http://guides.macrumors.com/Taking_Screenshots_in_Mac_OS_X)
+
+For Linux|GNU, pressing PrtScr usually brings up a screen-capture tool.
