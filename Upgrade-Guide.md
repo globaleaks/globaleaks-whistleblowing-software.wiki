@@ -24,8 +24,15 @@ Then re-run the upgrade procedure.
 ## Upgrading
 
 In order to upgrade GlobaLeaks the following commands should (in general) work:
+```
+apt-get update && apt-get install globaleaks
+```
 
-    apt-get update && apt-get install globaleaks
+If your system will report a missing or expired PGP key for the repository be sure to fetch the updated key:
+```bash
+gpg --refresh-keys
+gpg --export --armor 24045008 | apt-key add -
+```
 
 Upgrading versions before 2.60.42 will need the following commands to be executed:
 (replace $DISTRO_VERSION with the corresponding codename to the version you are running (precise, trusty, on Ubuntu) (wheezy, jessie) on Debian)
