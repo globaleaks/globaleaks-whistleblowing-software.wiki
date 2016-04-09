@@ -24,7 +24,7 @@ Then re-run the upgrade procedure.
 ## Upgrade script
 GlobaLeaks includes an update script intented to easy the upgrade process.
 
-In order to upgrade GlobaLeaks the following commands should (in general) work:
+In order to upgrade GlobaLeaks perform the following command:
 ```
 gl-update
 ```
