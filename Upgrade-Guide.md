@@ -21,21 +21,21 @@ if the answer is something like "AppArmor not available in kernel" or you alread
 and give zero value to option APPARMOR_SANDBOXING=1 .
 Then re-run the upgrade procedure.
 
-## Upgrading
+## Upgrade script
+GlobaLeaks includes an update script intented to easy the upgrade process.
 
 In order to upgrade GlobaLeaks the following commands should (in general) work:
+```
+gl-update
+```
+
+## Manual update
+GlobaLeaks can be upgraded manually with the following commands:
 ```
 apt-get update && apt-get install globaleaks
 ```
 
 If your system will report a missing or expired PGP key for the repository be sure to fetch the updated key:
 ```bash
-gpg --refresh-keys
-gpg --export --armor 24045008 | apt-key add -
+curl https://deb.globaleaks.org/globaleaks.asc | apt-key add -
 ```
-
-Upgrading versions before 2.60.42 will need the following commands to be executed:
-(replace $DISTRO_VERSION with the corresponding codename to the version you are running (precise, trusty, on Ubuntu) (wheezy, jessie) on Debian)
-
-    echo "deb http://deb.globaleaks.org $DISTRO_VERSION/" > /etc/apt/sources.list
-    apt-get update && apt-get install globaleaks
