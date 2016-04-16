@@ -8,7 +8,7 @@ On your local pc:
 ```bash
 apt-get install dput
 ```
-Hopefully, you already have the GlobaLeaks' signing key (mail: `info@globaleaks.org`), and a user at `deb.globaleaks.org` in group `dput`. You are warmly suggested to configure ssh (i.e., your `.ssh/config`) to login with your assigned user, and with your associated identity file.
+Hopefully, you already have the GlobaLeaks' signing key (email: `info@globaleaks.org`), and a user at `deb.globaleaks.org` in group `dput`. You are warmly suggested to configure ssh (i.e., your `.ssh/config`) to login with your assigned user, and with your associated identity file.
 
 Configure dput for the upload to `deb.globaleaks.org`:
 
