@@ -47,7 +47,7 @@ Setup the client:
 ```bash
  cd GlobaLeaks/client
  npm install
- grunt setupDependencies
+ bower update
 ```
 
 Setup the backend and its dependencies:
