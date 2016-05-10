@@ -1,4 +1,4 @@
-This guide will help you set up an environment for working with the Globaleaks code base.
+This guide will help you set up an environment for working with the Globaleaks code base. After completing this guide you will be ready to contribute to the Globaleaks project or customize your own installation of Globaleaks to the max!
 
 If you are an Ubuntu user you can skip this guide and use the official [setup_development_environment.sh](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/devel/scripts/setup_development_environment.sh) bash script.
 
@@ -26,7 +26,7 @@ Install the latest versions of Pip and Virtualenv:
 ###
 ```bash
 sudo apt-get update
-sudo apt-get install build-essential python-pip libssl-dev libffi-dev python-virtualenv
+sudo apt-get install build-essential python-pip libssl-dev libffi-dev python-virtualenv python-dev
 ```
 
 Install the latest versions of NodeJS and NPM:
@@ -112,7 +112,7 @@ Ensure that the system is working properly by running the unit tests:
 Additionally test that the system works end to end using a browser test:
 ```bash
 # Daemonize a fresh instance of globaleaks:
-./backend/bin/globaleaks -z "rando calrissian" -n -c
+./backend/bin/globaleaks -z "rando calrissian" -n -d
 # Run the browser tests (they require firefox)
 cd client
 grunt end2end-coverage
@@ -121,7 +121,7 @@ grunt end2end-coverage
 ### Deal with the internationalization of GlobaLeaks
 In order to push translations on Transifex the following grunt commends are available.
 
-All the commands should be run from inside the ```/client``` directory.
+All the commands should be run from inside the `/client` directory.
 
 #### Push translations source
 
@@ -140,4 +140,4 @@ If you run into an error at this step or any previous step, read the [Troublesho
 
 ### Fin
 
-Congratulations! You are now ready to contribute to the Globaleaks project or customize your own Globaleaks Client installation.
+Congratulations! You are done! If you found anything out of order, out of date, or inaccurate please create an issue!
