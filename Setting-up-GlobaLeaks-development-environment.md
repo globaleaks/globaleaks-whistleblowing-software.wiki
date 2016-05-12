@@ -39,7 +39,7 @@ sudo apt-get install -y nodejs
 Install the latest versions of Grunt and Bower:
 
 ```bash
-sudo npm install -g grunt grunt-cli bower
+sudo npm install -g grunt-cli bower
 ```
 
 Setup the client:
