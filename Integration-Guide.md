@@ -20,6 +20,8 @@ Additional guidelines on this topic are available at:
 - https://github.com/globaleaks/GlobaLeaks/issues/1128
 - https://github.com/globaleaks/GlobaLeaks/issues/1130)
 
+*NOTE:* If your reverse proxy have limitations or issues in rewriting the URL/path (example https://www.website.org/submission/ become https://globaleaks_installation/submission/ instead of https://globaleaks_installation/), like Cisco ACE 4700 appliance, you need to configure the [https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#reverse-proxy-hack Reverse Proxy Hack]
+
 ## The Main Components to Integrate
 There are two main components that need to be integrated into an initiative's website. They are:
 
