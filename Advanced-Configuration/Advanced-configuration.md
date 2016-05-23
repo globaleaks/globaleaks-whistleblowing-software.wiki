@@ -74,16 +74,6 @@ ALLOWED_SRC_IP=( 127.0.0.1 )
 ALLOWED_DST_IP=( 127.0.0.1 )
 ```
 
-### Reverse Proxy
-GlobaLeaks easily support a reverse proxy configuration in which the platform is exposed on an existing domain below a specific subpath: e.g. ```/whistleblowing```.
-
-All the configuration is generally specific to the proxy server adopted and generally no issue should exist.
-
-To solve the most common failures in the proxy servers, the platform allows also the configuration of a prefix on which the platform will answer.
-```
-API_PREFIX=/whistleblowing
-```
-
 ### Tor integration
 Technical parameters for strict integration with Tor.
 
@@ -114,6 +104,16 @@ This parameter specifies from where the Tor hidden service hostname is fetched. 
 If the public website (commonly the tor2web version of the HS) is not configured, a Tor2Web URL is generated using the proxy services of **onion.to**
 
 If the public website is already configured, it is never replaced. Therefore a dedicated public site can be configured without being replaced.
+
+### Reverse Proxy Hack
+GlobaLeaks easily support a reverse proxy configuration in which the platform is exposed on an existing domain below a specific subpath: e.g. ```/whistleblowing```.
+
+All the configuration is generally specific to the proxy server adopted and generally no issue should exist.
+
+To solve the most common failures in the proxy servers, the platform allows also the configuration of a prefix on which the platform will answer.
+```
+API_PREFIX=/whistleblowing
+```
 
 ## GlobaLeaks widget
 Under various circumstances it may be necessary to open GlobaLeaks from an existing website. In such situations it is useful to exploit iframe capabilities in order to prevent user access from being logged to browser history. To this aim, the following widget has been designed.
