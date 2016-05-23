@@ -20,7 +20,7 @@ Additional guidelines on this topic are available at:
 - https://github.com/globaleaks/GlobaLeaks/issues/1128
 - https://github.com/globaleaks/GlobaLeaks/issues/1130)
 
-*NOTE:* If you need to configure the subpath where GlobaLeaks handler answers because you are using a limited reverse-proxy (es: Cisco ACE 4700), then you need to configure it as documented on [Reverse Proxy Hack https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#reverse-proxy-hack]
+NOTE: If you need to configure the subpath where GlobaLeaks handler answers because you are using a limited reverse-proxy (es: Cisco ACE 4700), then you need to configure it as documented on [Reverse Proxy Hack](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#reverse-proxy-hack)
 
 ## The Main Components to Integrate
 There are two main components that need to be integrated into an initiative's website. They are:
@@ -95,3 +95,4 @@ https://PublicWebsite/globaleaks/#/submission?context=06cb60d2-13a4-4aa3-926f-85
 This configuration requires that the `context` parameter is set and the recipients are selected from among those configured for the specified context.
 
 The UUIDs of recipients can be found on the platform in configuration section for each context.
+
