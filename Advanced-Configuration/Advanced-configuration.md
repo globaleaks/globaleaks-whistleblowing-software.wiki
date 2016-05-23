@@ -74,6 +74,16 @@ ALLOWED_SRC_IP=( 127.0.0.1 )
 ALLOWED_DST_IP=( 127.0.0.1 )
 ```
 
+### Reverse Proxy
+GlobaLeaks easily support a reverse proxy configuration in which the platform is exposed on an existing domain below a specific subpath: e.g. ```/whistleblowing```.
+
+All the configuration is generally specific to the proxy server adopted and generally no issue should exist.
+
+To solve the most common failures in the proxy servers, the platform allows also the configuration of a prefix on which the platform will answer.
+```
+API_PREFIX=/whistleblowing
+```
+
 ### Tor integration
 Technical parameters for strict integration with Tor.
 
