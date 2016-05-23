@@ -51,7 +51,9 @@ Discussed currently is the use of [OpenPGP-Python](https://github.com/globaleaks
 We want to integrate Linux's [LuKS disk encryption](https://github.com/globaleaks/GlobaLeaks/issues/159
 ) in order to have protection of all the data in /var/globaleaks/ .
 
-##### Entropy Improvements
+##### Entropy generation
+The main source of entropy for the platform is /dev/urandom.
+
 In order to increase the entropy available into the system, the platform integrate the [```haveged algorithm```](https://github.com/globaleaks/GlobaLeaks/issues/720).
 
 The solution integrated for this is the [```haveged daemon```](http://www.issihosts.com/haveged/)
