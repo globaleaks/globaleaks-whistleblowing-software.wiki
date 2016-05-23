@@ -52,7 +52,9 @@ We want to integrate Linux's [LuKS disk encryption](https://github.com/globaleak
 ) in order to have protection of all the data in /var/globaleaks/ .
 
 ##### Entropy Improvements
-In order to increase the entropy available into the system, the platform integrate the [```haveged``` algorithm](https://github.com/globaleaks/GlobaLeaks/issues/720).
+In order to increase the entropy available into the system, the platform integrate the [```haveged algorithm```](https://github.com/globaleaks/GlobaLeaks/issues/720).
+
+The solution integrated for this is the [```haveged daemon```](http://www.issihosts.com/haveged/)
 
 ##### Swap Encryption
 We want to [Encrypt the Swap](https://github.com/globaleaks/GlobaLeaks/issues/843) automatically in order to further reduce possible attacks caused by memory pressure
