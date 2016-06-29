@@ -5,11 +5,11 @@ Before starting the installation, make sure to have read and satisfied the [[Tec
 If installing on a Virtual Server, please read [OpenVZ Special Requirement](https://github.com/globaleaks/GlobaLeaks/wiki/Technical-requirements#openvz-special-requirements-nat)
 
 ### Install GlobaLeaks
-Copy & paste the following commands (without ""s) in your terminal:
+Copy & paste the following commands in your terminal:
 ```
-"wget https://deb.globaleaks.org/install-globaleaks.sh"
-"chmod +x install-globaleaks.sh"
-"./install-globaleaks.sh"
+wget https://deb.globaleaks.org/install-globaleaks.sh
+chmod +x install-globaleaks.sh
+./install-globaleaks.sh
 ```
 
 ### Configure GlobaLeaks
