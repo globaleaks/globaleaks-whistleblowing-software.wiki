@@ -115,8 +115,20 @@ Additionally test that the system works end to end using a browser test:
 ./backend/bin/globaleaks -z "rando calrissian" -n -d
 # Run the browser tests (they require firefox)
 cd client
-grunt end2end-coverage
+grunt protractor:coverage
 ```
+
+If you would like to run the end2end protractor tests with chrome run the following command to get the lasted version of the chrome driver for your operating system:
+
+```bash
+./client/node_modules/protractor/bin/webdriver-manager update
+```
+
+Then you can run the chrome browser with:
+```bash
+grunt protractor:test
+```
+
 
 ### Deal with the internationalization of GlobaLeaks
 In order to push translations on Transifex the following grunt commends are available.
