@@ -7,7 +7,7 @@
   * [[Technical Requirements]]
   * [[Installation Guide]]
   * [[Configuration Guide]]
-  * [[Customisation Guide]]
+  * [[Customization Guide]]
   * [[Troubleshooting Guide]]
   * [[Advanced Configuration]]
   * [[Upgrade Guide]]
@@ -21,6 +21,7 @@
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-software-development)
   * [Getting Started](https://github.com/globaleaks/GlobaLeaks/wiki/setting-up-globaleaks-development-environment)
   * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
+  * [[Experimental Browser Cryptography Release]]
   * [[Release Procedure]]
 * [Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#infrastructure)
 * [Contribute](https://github.com/globaleaks/GlobaLeaks/blob/master/CONTRIBUTING.md)
