@@ -15,5 +15,5 @@ chmod +x install-globaleaks.sh
 
 ## Build instructions
 ```
-./scripts/build.sh -n -t browser-crypto -d experimental
+./scripts/build.sh -n -t browser-crypto -d unstable
 ```
