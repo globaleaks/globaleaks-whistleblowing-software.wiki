@@ -2,6 +2,8 @@ The following is the repository of the periodic reports we produce on monthly ba
 
 Project: ```OTF Grant 2014-16```
 
+Reference period: ```July 2014 - June 2016```
+
 
 * [2014 July to August](https://docs.google.com/document/d/1_8svPsyPSqqJCptbd5UimBIyIEX-cuK9YZLxTPSFDgU/pub)
 
