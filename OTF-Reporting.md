@@ -1,4 +1,4 @@
-The following is the repository of the periodic reports we produce on montly basis to illustrate our activity with respect to our research and development funder, the Open Technology Fund.
+The following is the repository of the periodic reports we produce on monthly basis to illustrate our activity with respect to our research and development funders.
 
 
 * [2014 July to August](https://docs.google.com/document/d/1_8svPsyPSqqJCptbd5UimBIyIEX-cuK9YZLxTPSFDgU/pub)
@@ -7,9 +7,9 @@ The following is the repository of the periodic reports we produce on montly bas
 
 * [2014 October] (https://docs.google.com/document/d/1q4rEKYYSyszqv54_OsK2eFD4d65h6wtGh0c8lUM78is/pub)
 
-* [2015 November](https://docs.google.com/document/d/1VFLjjlfM1uwv6nPoiJy8N1oIEqXEKsdS_zbJg1WwbCE/pub) 
+* [2014 November](https://docs.google.com/document/d/1VFLjjlfM1uwv6nPoiJy8N1oIEqXEKsdS_zbJg1WwbCE/pub) 
 
-* [2015 December 2014]
+* [2014 December]
 (https://docs.google.com/document/d/1No_AW3on9oCnxpMvA0McNoidPdve6DUBdZeVXxB8qaY/pub)
 
 * [2015 January]
