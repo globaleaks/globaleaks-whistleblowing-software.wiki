@@ -7,9 +7,9 @@ This specification is still under peer review.
 ```WARNING```: The GlobaLeaks Experimental Release MUST NOT be used in production and should be used only for testing purposes.
 
 ## Installation instructions
-The platform this release has been tested on is `Ubuntu 14.04 trusty`
+This release has been tested on `Ubuntu 14.04 trusty`
 
-The following script installs this experimental release from the GlobaLeaks [Debian repository](https://deb.globaleaks.org/) as globaleaks-unstable.
+The following script installs this experimental release from the GlobaLeaks (https://deb.globaleaks.org/unstable) repository.
 
 ```bash
 wget https://deb.globaleaks.org/install-globaleaks.sh
