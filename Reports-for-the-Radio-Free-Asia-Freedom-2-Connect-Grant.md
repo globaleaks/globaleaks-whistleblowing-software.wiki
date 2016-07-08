@@ -1,3 +1,9 @@
+The following is the repository of the periodic reports we produce on monthly basis to illustrate our activity with respect to our research and development funders.
+
+Project: ```Radio Free Asia Freedom 2 Connect Grant```
+
+Reference period: ```June 2012 - April 2013```
+
 * [2012 June] (https://docs.google.com/document/d/1gcXjIVocPhAooAw6uZfrPld_keSjfzCFhyIqsbKX8w0/pub)
 
 * [2012 July] (https://docs.google.com/document/d/1C3ZhkKT8Y4hMSnRsythPwkrxuEadHfIyR8NKusrsnj4/pub)
