@@ -19,6 +19,7 @@
   * [Encryption](https://github.com/globaleaks/GlobaLeaks/wiki/Encryption)
   * [Penetration Tests](https://github.com/globaleaks/GlobaLeaks/wiki/Penetration-Tests)
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-software-development)
+  * [Getting Started](https://github.com/globaleaks/GlobaLeaks/wiki/setting-up-globaleaks-development-environment)
   * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
   * [[Release Procedure]]
 * [Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#infrastructure)
