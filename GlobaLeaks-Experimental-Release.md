@@ -1,6 +1,6 @@
-This page contains the instructions for the installation of the GlobaLeaks Experimental Release.
+This page contains the instructions for the installation of an experimental release of GlobaLeaks.
 
-This release implement the [Browser PGP Encryption specification](link-to-pdf.pdf).
+This release implements the [Browser PGP Encryption specification](link-to-pdf.pdf).
 
 This specification is still under peer review.
 
@@ -14,6 +14,6 @@ chmod +x install-globaleaks.sh
 ```
 
 ## Build instructions
-```
+```bash
 ./scripts/build.sh -n -t browser-crypto -d unstable
 ```
