@@ -9,7 +9,7 @@ This specification is still under peer review.
 ## Installation instructions
 The following script installs this experimental release from the GlobaLeaks [/unstable](https://deb.globaleaks.org/unstable) repository.
 
-Requirement for the experimental release is a `Ubuntu 14.04 trusty`.
+The required platform is `Ubuntu 14.04 trusty`.
 
 ```bash
 wget https://deb.globaleaks.org/install-globaleaks.sh
