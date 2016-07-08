@@ -4,6 +4,8 @@ Before starting the installation, make sure to have read and satisfied the [[Tec
 
 If installing on a Virtual Server, please read [OpenVZ Special Requirement](https://github.com/globaleaks/GlobaLeaks/wiki/Technical-requirements#openvz-special-requirements-nat)
 
+If you want to support our research here you find the guidelines for setupping the [[GlobaLeaks Experimental Release]].
+
 ### Install GlobaLeaks
 Copy & paste the following commands in your terminal:
 ```
