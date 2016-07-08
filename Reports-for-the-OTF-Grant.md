@@ -34,7 +34,7 @@ Reference period: ```July 2014 - June 2016```
 * [2015 June]
 (https://docs.google.com/document/d/1dWI_LCl39GGK10yJ2PdsrRA4rPGuQLsymh4r5a_17pI/pub)
 
-* 2015 [July]
+* [2015 July]
 (https://docs.google.com/document/d/1I8aEzymAyPdjbHSEcGlrsOmHXal0E3pQ_7KuZKW1h8c/pub)
 
 * [2015 August]
