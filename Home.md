@@ -108,4 +108,4 @@ GlobaLeaks makes use of a plethora of other free software projects. For a list o
 The [following page](https://github.com/globaleaks/GlobaLeaks/wiki/Reports-for-the-Radio-Free-Asia-Freedom-2-Connect-Grant) lists the monthly reports concerning the state of advancement of GlobaLeaks during the period financed by the Freedom 2 Connect Grant – June 2012 to April 2013.
 
 ### Open Technology Fund Grant
-The [following page](https://github.com/globaleaks/GlobaLeaks/wiki/OTF-Reporting) lists the monthly reports concerning the state of advancement of GlobaLeaks during the period financed by the OTF Grant – July 2014 to January 2016.
+The [following page](https://github.com/globaleaks/GlobaLeaks/wiki/Reports-for-the-OTF-Grantg) lists the monthly reports concerning the state of advancement of GlobaLeaks during the period financed by the OTF Grant – July 2014 to January 2016.
