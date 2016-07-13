@@ -21,7 +21,9 @@ On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Ma
 
 ## Look and Feel Customization
 
-On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Theme Customization" it's possible to customize the look and feel by uploading a custom CSS.
+On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Theme Customization" it's possible to customize the look and feel by uploading custom CSS.
+
+`DANGER!` Be aware that you can easily compromise a whistleblowers identity by embedding custom fonts, images from external sources, and links to other websites. This is especially important if you are making the platform available over HTTPS.
 
 The file uploaded permits to override all the default Globaleaks's CSS directives.
 
