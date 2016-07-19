@@ -82,13 +82,17 @@ GlobaLeaks is currently translated in a lot of languages thanks to the [Transife
 
 Translations are added to the Globaleaks package upon a new language reach more than 50% of translated sentences; if your language is missing, the best you can do is to [help translating](https://www.transifex.com/projects/p/globaleaks/) it!
 
-### CSS class extension
-The application also attaches the following CSS classes to the `#bodyDefault` `<div>`  so that you can customize pages based on application state.
+### CSS #BodyDefault class extensions
+The application also attaches the following CSS classes to the `#bodyDefault` `<div>`  so that you can customize pages based on the applications location and state. For example, when a user navigates from `/#/submission` to `/#/login` the class `.ext-public` will be removed from #BodyDefault and `.ext-login` will be added.
 
-- `.ext-public` is appended on every page intended for Whistleblower's. These are the public pages.
-- `.ext-login` is appended to every page used for logging users (IE receivers, custodians, and admins).
-- `.ext-embedded` is always appended to #bodyDefault if the url of page includes `?embedded=true`
-- `.ext-auth` is appended to every page when a user is authenticated. This field may be deprecated.
+
+| Class       | Description |
+|-------------|-------------|
+| .ext-public | appended on every page intended for Whistleblower's. These are the public pages. |
+| .ext-login  | appended to every page used for logging users (IE receivers, custodians, and admins). |
+| .ext-embed  | always appended to #bodyDefault if the url of page includes `?embedded=true` |
+| .ext-auth   | appended to every page when a user is authenticated. This field may be deprecated. |
+
  
 Refer to [this file](https://github.com/globaleaks/GlobaLeaks/blob/devel/client/tests/end2end/files/application-home.css) for an example on how to use these classes.
 
