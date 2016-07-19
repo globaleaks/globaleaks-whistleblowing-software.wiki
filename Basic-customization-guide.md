@@ -27,15 +27,6 @@ On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Th
 
 The file uploaded permits to override all of the default Globaleaks' CSS directives.
 
-The application also attaches the following CSS classes to the `<div>` `#bodyDefault` so that you can customize pages based on application state.
-
-- `.ext-public` is appended on every page intended for Whistleblower's. These are the public pages.
-- `.ext-login` is appended to every page used for logging users (IE receivers, custodians, and admins).
-- `.ext-embedded` is always appended to #bodyDefault if the url of page includes `?embedded=true`
-- `.ext-auth` is appended to every page when a user is authenticated. This field may be deprecated.
- 
-Refer to [this file](https://github.com/globaleaks/GlobaLeaks/blob/devel/client/tests/end2end/files/application-home.css) for an example on how to use these classes.
-
 On the same page it's possible to upload a custom file "Load Custom File", in order to load custom  files  (e.g., a custom favicon.ico, a robots.txt or a background.png).
 
 Uploaded files will be accessible in the /static path (e.g., static/file.ext).
@@ -90,6 +81,16 @@ On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Tr
 GlobaLeaks is currently translated in a lot of languages thanks to the [Transifex community Effort](https://www.transifex.com/projects/p/globaleaks/).
 
 Translations are added to the Globaleaks package upon a new language reach more than 50% of translated sentences; if your language is missing, the best you can do is to [help translating](https://www.transifex.com/projects/p/globaleaks/) it!
+
+### CSS class extension
+The application also attaches the following CSS classes to the `#bodyDefault` `<div>`  so that you can customize pages based on application state.
+
+- `.ext-public` is appended on every page intended for Whistleblower's. These are the public pages.
+- `.ext-login` is appended to every page used for logging users (IE receivers, custodians, and admins).
+- `.ext-embedded` is always appended to #bodyDefault if the url of page includes `?embedded=true`
+- `.ext-auth` is appended to every page when a user is authenticated. This field may be deprecated.
+ 
+Refer to [this file](https://github.com/globaleaks/GlobaLeaks/blob/devel/client/tests/end2end/files/application-home.css) for an example on how to use these classes.
 
 ### Translated links useful for landing pages
 
