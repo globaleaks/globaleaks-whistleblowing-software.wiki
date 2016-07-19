@@ -8,7 +8,7 @@ This is the safe and suggested guide to customize GlobaLeaks.
 
 ## Node Info Customization
 
-On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Main Configuration" it's possible to customize the following options:
+On page [http://yoursite.com/#/admin/content](http://[...]/#/admin/content), in the "Main Configuration" tab it's possible to customize the following options:
 
 * Initiative logo
 * Node name
@@ -25,7 +25,16 @@ On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Th
 
 `DANGER!` Be aware that you can easily compromise a whistleblowers identity by embedding custom fonts, images from external sources, and links to other websites. This is especially important if you are making the platform available over HTTPS.
 
-The file uploaded permits to override all the default Globaleaks's CSS directives.
+The file uploaded permits to override all of the default Globaleaks' CSS directives.
+
+The application also attaches the following CSS classes to the `<div>` `#bodyDefault` so that you can customize pages based on application state.
+
+- `.ext-public` is appended on every page intended for Whistleblower's. These are the public pages.
+- `.ext-login` is appended to every page used for logging users (IE receivers, custodians, and admins).
+- `.ext-embedded` is always appended to #bodyDefault if the url of page includes `?embedded=true`
+- `.ext-auth` is appended to every page when a user is authenticated. This field may be deprecated.
+ 
+Refer to [this file](https://github.com/globaleaks/GlobaLeaks/blob/devel/client/tests/end2end/files/application-home.css) for an example on how to use these classes.
 
 On the same page it's possible to upload a custom file "Load Custom File", in order to load custom  files  (e.g., a custom favicon.ico, a robots.txt or a background.png).
 
