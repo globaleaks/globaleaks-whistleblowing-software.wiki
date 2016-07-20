@@ -1,6 +1,6 @@
 This page contains the instructions for the installation of an experimental release of GlobaLeaks.
 
-This release implements the [Browser PGP Encryption specification](https://globaleaks.org/papers/GL-PGP-BC-SPEC.pdf).
+This release implements the [Browser PGP Encryption specification](https://docs.google.com/document/d/1ShdxubexlFPKedhO28i0RvnjHSiQU4lma5B0DSs2xsQ/pub).
 
 This specification is still under peer review.
 
