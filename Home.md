@@ -68,15 +68,15 @@ An effort in coordination with the [Localization Lab](http://www.localizationlab
 To read more about how translation works and how you can help, visit the [Localization Lab's translator guide](http://www.localizationlab.org/guide).
 
 ### Unit-Testing
-The GlobaLeaks codebase is continuously and comprehensively unit tested thanks to both [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/), and [Code Climate](https://codeclimate.com).
+The GlobaLeaks codebase is continuously and comprehensively unit tested thanks to both [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/), and [Codacy](https://codacy.com).
 
-## Build Status
+#### Build Status
 | Branch | Build status | Browser compatibility
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 | [master](https://github.com/globaleaks/GlobaLeaks/tree/master) | [![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.svg?branch=master)](https://travis-ci.org/globaleaks/GlobaLeaks) | [![Browser Status](https://badges.herokuapp.com/sauce/globaleaks?tag=master&labels=none)](https://saucelabs.com/u/globaleaks)
 | [devel](https://github.com/globaleaks/GlobaLeaks/tree/devel) | [![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.svg?branch=devel)](https://travis-ci.org/globaleaks/GlobaLeaks) | [![Browser Status](https://badges.herokuapp.com/sauce/globaleaks?tag=devel&labels=none)](https://saucelabs.com/u/globaleaks)
 
-## Code quality:
+### Code quality:
 | Branch | Codacy | Coveralls
 | ------------- |:-------------:|:-------------:|:-------------:|
 | [master](https://github.com/globaleaks/GlobaLeaks/tree/master) | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/829f1847c5794c758e17d6e939cb76f0?branch=master)](https://www.codacy.com/app/GlobaLeaks/GlobaLeaks) | [![Coverage Status](https://coveralls.io/repos/globaleaks/GlobaLeaks/badge.svg?branch=master)](https://coveralls.io/r/globaleaks/GlobaLeaks?branch=master)
