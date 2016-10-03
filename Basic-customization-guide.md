@@ -91,7 +91,7 @@ The application also attaches the following CSS classes to the `#bodyDefault` `<
 | .ext-public | appended on every page intended for Whistleblower's. These are the public pages. |
 | .ext-login  | appended to every page used for logging users (IE receivers, custodians, and admins). |
 | .ext-embed  | always appended to #bodyDefault if the url of page includes `?embedded=true` |
-| .ext-auth   | appended to every page when a user is authenticated. This field may be deprecated. |
+| .ext-authenticated   | appended to every page when a user is authenticated. This field may be deprecated. |
 
  
 Refer to [this file](https://github.com/globaleaks/GlobaLeaks/blob/devel/client/tests/end2end/files/application-home.css) for an example on how to use these classes.
