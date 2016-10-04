@@ -21,7 +21,7 @@
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-software-development)
   * [Getting Started](https://github.com/globaleaks/GlobaLeaks/wiki/setting-up-globaleaks-development-environment)
   * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
-  * [[Experimental Browser Cryptography Release]]
+  * [[GlobaLeaks Experimental Release]]
   * [[Release Procedure]]
 * [Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#infrastructure)
 * [Contribute](https://github.com/globaleaks/GlobaLeaks/blob/master/CONTRIBUTING.md)
