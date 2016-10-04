@@ -20,7 +20,7 @@
   * [Penetration Tests](https://github.com/globaleaks/GlobaLeaks/wiki/Penetration-Tests)
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-software-development)
   * [Getting Started](https://github.com/globaleaks/GlobaLeaks/wiki/setting-up-globaleaks-development-environment)
-  * [Guideline](https://github.com/globaleaks/GlobaLeaks/wiki#software-development-guidelines)
+  * [Guidelines](https://github.com/globaleaks/GlobaLeaks/wiki#software-development-guidelines)
   * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
   * [[GlobaLeaks Experimental Release]]
   * [[Release Procedure]]
