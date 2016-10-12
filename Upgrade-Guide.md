@@ -60,4 +60,4 @@ You have encountered a situation where the latest release of GlobaLeaks has lost
 > gl-admin delete-dropped-langs
 ```
 
-Otherwise, contact us at support@logioshermes.org.
+If you don't want to drop the language, contact us at support@logioshermes.org.
