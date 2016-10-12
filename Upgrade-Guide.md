@@ -42,7 +42,7 @@ curl https://deb.globaleaks.org/globaleaks.asc | apt-key add -
 
 # FAQs
 
-### When are migrations necessary?
+### When are database migrations necessary?
 
 Occasionally we need to update the structure of the database. When this happens we denote the change in our version string. For example when going from version `2.64.6` to version `2.65.0` you can know that a migration will occur because the middle number 64 has changed to 65. We use the minor release or major release number to signify that a migration will occur.
 
