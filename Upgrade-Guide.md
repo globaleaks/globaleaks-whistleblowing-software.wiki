@@ -40,13 +40,15 @@ If your system will report a missing or expired PGP key for the repository be su
 curl https://deb.globaleaks.org/globaleaks.asc | apt-key add -
 ```
 
-## When are migrations necessary?
+# FAQs
+
+### When are migrations necessary?
 
 Occasionally we need to update the structure of the database. When this happens we denote the change in our version string. For example when going from version `2.64.6` to version `2.65.0` you can know that a migration will occur because the middle number 64 has changed to 65. We use the minor release or major release number to signify that a migration will occur.
 
 However when for example updating from `2.64.6` to `2.64.13` no migration will occur because only the patch number (the last number in the version string) is changing.
 
-## Language Support dropped
+### Support for my language has been dropped!
 
 If you see this text when migrating your node:
 
