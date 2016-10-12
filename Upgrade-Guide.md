@@ -50,14 +50,14 @@ However when for example updating from `2.64.6` to `2.64.13` no migration will o
 
 If you see this text when migrating your node:
 
-'''
+```
 FATAL: Cannot proceed with the upgrade because the support for the following languages has been dropped:
-'''
+```
 
 You have encountered a situation where the latest release of GlobaLeaks has lost support for a language you have chosen to use. Instead of deleting data and configuration that you have setup, the node will refuse to migrate its database preserving your configuration. To resolve this issue by deleting the language you can run:
 
-'''bash
+```bash
 > gl-admin delete-dropped-langs
-'''
+```
 
 Otherwise, contact us at support@logioshermes.org.
