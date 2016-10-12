@@ -49,6 +49,7 @@ Occasionally we need to update the structure of the database. When this happens 
 However when for example updating from `2.64.6` to `2.64.13` no migration will occur because only the patch number (the last number in the version string) is changing.
 
 ### Support for my language has been dropped!
+<a name="lang-drop"></a>
 
 If you see this text when migrating your node:
 
