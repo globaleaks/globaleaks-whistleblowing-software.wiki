@@ -31,3 +31,6 @@ For Development email, Document sharing and Video Conferencing we use Google App
 ### Chat
 
 To chat we are on IRC at irc://irc.oftc.net on #globaleaks channel
+
+### Mailing List
+[GlobaLeaks-Talk](https://lists.ghserv.net/mailman/listinfo/globaleaks-talk)
