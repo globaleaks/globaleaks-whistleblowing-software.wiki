@@ -18,7 +18,8 @@ We keep out continuous integration using [Travis-CI](http://travis-ci.org).
 
 ### Social Media
 
-We have a twitter account https://twitter.com/globaleaks
+We have a [twitter account] (https://twitter.com/globaleaks)
+We have a [facebook page] (https://www.facebook.com/globaleaks/)
 
 ### Collaboration
 
