@@ -35,7 +35,7 @@ GlobaLeaks can be upgraded manually with the following commands:
 apt-get update && apt-get install globaleaks
 ```
 
-If your system will report a missing or expired PGP key for the repository be sure to fetch the updated key:
+If your system will report a missing or expired PGP key (W: GPG error: http://deb.globaleaks.org trusty/ Release: The following signatures were invalid: KEYEXPIRED) for the repository be sure to fetch the updated key:
 ```bash
 curl https://deb.globaleaks.org/globaleaks.asc | apt-key add -
 ```
