@@ -15,7 +15,7 @@ If you forget the admin password, but have access to the database, changing it i
       -v, --verbose         enable verbose output of executed commands
                             [default: False]
 
-here is an example of usage:
+Here is example usage:
 
     gl-reset-password --file /var/globaleaks/db/glbackend.db
 
@@ -36,75 +36,32 @@ Having tried that, write us to support@logioshermes.org or come to irc.oftc.net 
 
 ## Log files
 
-GlobaLeaks does have different kind of log files and logging priority to facilitate the debugging at various levels.
+There are a few useful logs and corresponding log files when GlobaLeaks is installed.
 
-The log files are stored in the working directory (by default **/var/globaleaks**), under the "log" directory, as follows:
- * globaleaks.log - Main application log
- * twistd.log - Logging/debugging HTTP-requests and Twisted related issue
- * jsondump/ - Log of JSON I/O of each request into this directory
+GlobaLeaks process:
 
-### GlobaLeaks Log
+`/var/globaleaks/logs/globaleaks.log`
 
-globaleaks.log contains the applicative log of GlobaLeaks. You can choose the working_dir using
-the command line option --working-dir, and you can enhance the log verbosity using:
-
+The verbosity is configurable at startup with the following options:
     --loglevel DEBUG
-    --loglevel ERROR
     --loglevel INFO
+    --loglevel ERROR
     --loglevel CRITICAL (default option)
+    -o, --orm-debug       enable ORM debugging (AVAILABLE ONLY IN DEVEL MODE)
+    -j, --request-log     enable request/response logging (AVAILABLE ONLY IN
 
-This will increase the amount of recorded detail about of the event.
+**Privacy Note**: some log entries of the orm-debug, request-log and the DEBUG and INFO level will contain information about users. These options should not be used in production.
 
-**Privacy Note**: some log entries of the DEBUG and ERROR level may contain information about users
-and the file. This option is likely better used only while troubleshooting and not
-in production.
+Tor: `/var/log/tor/log`
+Iptables: `/var/log/syslog`
+AppArmor: `/var/log/kern.log`
 
-### Twisted Log
-
-maybe enabled the twisted logging, using via command line the option:
-
-    --twistd_log (or -t)
-
-twistd.log contains the HTTP-requests, with HTTP code and time of service.
-Some error information is presented also in twistd.log
-
-This log is stored in **/var/globaleaks/log/** (or in the specified *workingdir*/log)
-
-### JSON I/O Log
-
-Using the option:
-
-    --jsondump=$NUMBER_MAJOR_or_EQUAL_THAN_ZERO
-
-Or:
-
-    -j $NUMBER_OR_ZERO
-
-Enables extremely verbose logging activity. Inside the directory, a different file is made for every HTTP path contacted in the REST communications, with their requests and response logged.
-
-If $NUMBER_MAJOR_THAN_ZERO is passed to the option, specify the amount of requests/responses
-that to be logged before the option deactivates.
-
-The logs are stored in **/var/globaleaks/log/jsondump/** (or in the specified
-*workingdir*/log/jsondump)
 
 ## Error reporting (via Email)
 
-GlobaLeaks does support a method to catch all Python/Twisted language exceptions, unexpected and unhandled exception that represent
-software bugs, then sending them via email as a way to pre-emptively detect issues.
+GlobaLeaks supports a method to catch all Python/Twisted language exceptions. These unexpected and unhandled exceptions are software bugs, which are sent via email to either the system administrator's address or `globaleaks-stackexception@lists.globaleaks.org` by default.
 
-By default this is enabled on GlobaLeaks 0.2 and also sends application errors to the GlobaLeaks Project.
-We strongly advise changing the line for error reporting via email in settings.py.
-
-    self.error_reporting_destmail = your_email_address@domain.com
-
-These settings (that are not guaranteed to work), sets up a SMTP server, protected by login
-and password, to send mails.
-
-    self.error_reporting_username = smtp@address.tld
-    self.error_reporting_password = mysafepassword
-    self.error_reporting_server = a.smtp.server.address.tld
-    self.error_reporting_port = 12345
+You are **strongly** encouraged to change the exception mail address.
 
 ## General overview
 
