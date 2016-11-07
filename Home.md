@@ -3,7 +3,7 @@
 
 Consult our non-technical [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) to plan and organise your whistleblowing initiative.
 
-Feature improvements and bug fixes to GlobaLeaks are detailed in the [changelog](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG)
+Feature improvements and bug fixes to GlobaLeaks are detailed in the [CHANGELOG](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG)
 
 Requests for help and inquiries about the software can be directed to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](https://lists.ghserv.net/mailman/listinfo/globaleaks-talk), or get an immediate response in the [IRC chatroom](https://kiwiirc.com/client/irc.oftc.net/?nick=gl-?#globaleaks)
 
