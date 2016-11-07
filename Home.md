@@ -14,9 +14,9 @@ Follow along on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.i
 If you need to contact us privately to propose a specific whistleblowing initiative or involve the Hermes Center in a formal capacity, please [contact us directly](http://logioshermes.org/home/about-mission/contacts/). We'd love to help you out!
 
 # Donate
-Helping software development of GlobaLeaks is possible by clicking one of the options below.
+To support the GlobaLeaks project you can help us with donations that will goes entirely for the software development.
 
-[![Bitcoin](https://bitpay.com/img/donate-button-sm.png)](https://www.globaleaks.org/bitcoin.html) [![PayPal](https://www.paypalobjects.com/en_US/i/btn/x-click-butcc-donate.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id= 22CAHH6GRRCTC) [![Subscription](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://globaleaks.org/paypal.html) [![Flattr](http://api.flattr.com/button/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=GlobaLeaks&url=https://github.com/globaleaks/globaleaks&title=GlobaLeaks&language=en&tags=github&category=software)
+[Help us by sending us a small donation!](https://www.globaleaks.org/donate.html)
 
 # GlobaLeaks Documentation
 The following sections form the complete documentation of the GlobaLeaks project:
