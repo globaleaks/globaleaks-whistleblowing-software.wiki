@@ -56,7 +56,7 @@ Setup the backend and its dependencies:
  cd GlobaLeaks/backend
  virtualenv -p python2.7 glenv
  source glenv/bin/activate
- python setup.py develop --always-unzip
+ pip install -r requirements.txt
 ```
 
 ### Run the Backend
@@ -68,14 +68,16 @@ static file like the javascript+html client served by the backend service.
 
 In a development environment, we can't rely on these path. Therefore, we need to specify that the paths must change. The backend makes this easy with the following option "-z" (development mode):
 
+Note that all of the following commands are executed from `GlobaLeaks/backend`.
+
 ```bash
-./backend/bin/globaleaks -z "Random GL Dev" -d -n
+./bin/globaleaks -z "Random GL Dev" -d -n
 ```
 
 When running the globaleaks backend in a VM or an external server, to inform the backend of the server's ethernet IP address add the "-a" and "-i" options as follows – assuming the IP of the VM running globaleaks is 172.16.225.238:
 
 ```bash
-./backend/bin/globaleaks -z "blah@blah.org" -d -n -i 172.16.225.238 -a 172.16.225.238
+./bin/globaleaks -z "blah@blah.org" -d -n -i 172.16.225.238 -a 172.16.225.238
 ```
 
 When the backend starts, the service will expose these urls:
@@ -88,7 +90,7 @@ When the backend starts, the service will expose these urls:
 For more help with the available options run:
 
 ```bash
-./backend/bin/globaleaks --help
+./bin/globaleaks --help
 ```
 
 Some useful options for development are: 
@@ -106,13 +108,13 @@ Globaleaks follows twisted's unit testing workflow named [trial](http://twistedm
 
 Ensure that the system is working properly by running the unit tests:
 ```bash
-  trial backend/globaleaks
+  trial globaleaks
 ```
 
 Additionally test that the system works end to end using a browser test:
 ```bash
 # Daemonize a fresh instance of globaleaks:
-./backend/bin/globaleaks -z "rando calrissian" -n -d
+./bin/globaleaks -z "rando calrissian" -n -d
 # Run the browser tests (they require firefox)
 cd client
 grunt protractor:coverage
