@@ -34,6 +34,28 @@ If you encounter an installation issue and you are not able to successfully acce
 
 Having tried that, write us to support@logioshermes.org or come to irc.oftc.net #globaleaks.
 
+## Sanity Checks
+
+Depending on your setup. There are a few things that are usually the first things to check to see if GlobaLeaks is working.
+
+Is the service running?
+
+`service globaleaks status`
+
+Is the service responding on the loopback interface?
+
+`curl -vvv localhost:8082`
+
+Is the service listening on external interfaces?
+Is Tor2Web service listening on 443?
+
+`netstat -tap`
+
+Are exceptions being generated?
+
+`less /var/globleaks/logs/globaleaks.log`
+
+
 ## Log files
 
 There are a few useful logs and corresponding log files when GlobaLeaks is installed.
