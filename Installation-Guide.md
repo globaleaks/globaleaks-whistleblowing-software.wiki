@@ -1,10 +1,10 @@
-Installing and running GlobaLeaks on a Linux|GNU system.
+Installing and running GlobaLeaks on a Debian base system
 
-Before starting the installation, make sure to have read and satisfied the [[Technical Requirements]] .
+Before starting the installation, make sure to read and understand the [[Technical Requirements]] .
 
 If installing on a Virtual Server, please read [OpenVZ Special Requirement](https://github.com/globaleaks/GlobaLeaks/wiki/Technical-requirements#openvz-special-requirements-nat)
 
-If you want to support our research here you find the guidelines for setting up the [[GlobaLeaks Experimental Release]].
+If you want to support our research you can follow the guidelines to set up the [[GlobaLeaks Experimental Release]].
 
 ### Install GlobaLeaks
 Copy & paste the following commands in your terminal:
