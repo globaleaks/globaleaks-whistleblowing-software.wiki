@@ -159,15 +159,15 @@ rm *.db
 rm */globaleaks_2.60.114* */Sources* */Packages* */Release*
 
 # re-sign everything
-gpg --detach-sign -o Release.gpg Release
+gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
 cd precise
-gpg --detach-sign -o Release.gpg Release
+gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
 cd ../trusty
-gpg --detach-sign -o Release.gpg Release
+gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
 cd ../wheezy
-gpg --detach-sign -o Release.gpg Release
+gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
 cd ../jessie
-gpg --detach-sign -o Release.gpg Release
+gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
 
 # done
 ```
