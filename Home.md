@@ -16,7 +16,7 @@ If you need to contact us privately to propose a specific whistleblowing initiat
 # Donate
 To support the GlobaLeaks project you can help us with donations that will goes entirely for the software development.
 
-[Help us by sending us a small donation!](https://www.globaleaks.org/donate.html)
+[Help us by sending us a small donation!](https://www.globaleaks.org)
 
 # GlobaLeaks Documentation
 The following sections form the complete documentation of the GlobaLeaks project:
