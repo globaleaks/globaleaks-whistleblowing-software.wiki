@@ -70,7 +70,7 @@ Now let's fix the tor2web path to point to the letsencrypt generated certificate
 
 ```bash
 ln -s /etc/letsencrypt/live/$PUBLICHOSTNAME/privkey.pem /home/tor2web/certs/tor2web-key.pem
-ln -s /etc/letsencrypt/live/$PUBLICHOSTNAME/cert.pem /home/tor2web/certs/tor2web-certificate.pem
+ln -s /etc/letsencrypt/live/$PUBLICHOSTNAME/cert.pem /home/tor2web/certs/tor2web-cert.pem
 ln -s /etc/letsencrypt/live/$PUBLICHOSTNAME/chain.pem /home/tor2web/certs/tor2web-intermediate.pem
 ```
 
