@@ -108,4 +108,4 @@ Enjoy!
 
 # Comments and Feedback
 
-Comment and feedbacks to globaleaks-talk @ lists.globaleaks.org (subscribe at https://lists.ghserv.net/mailman/listinfo/globaleaks-talk)!
+GlobaLeaks Support Forum [https://forum.globaleaks.org/c/support/glinstallation](https://forum.globaleaks.org/c/support/glinstallation)
