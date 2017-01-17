@@ -1,11 +1,11 @@
-Customize your installation, making it capable of receiving anonymoussubmissio that get dispatched to configured recipients.
+Customize your installation, making it capable of receiving anonymous submissions that get dispatched to configured recipients.
 
 ### STEP 1 - Access Authentication interface
 The authentication interface is where you can log in.
 Both admin and recipients can authenticate with username and password.
 
 You can reach the authentication interface with your browser in two ways:
-* From the same computer you installed GlobaLeaks:
+* From the same computer you installed GlobaLeaks on:
 
     Example: http://127.0.0.1:8082/#/login
 
