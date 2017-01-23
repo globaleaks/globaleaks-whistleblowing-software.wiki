@@ -1,24 +1,6 @@
-## Safety first
+To safely upgrade a GlobaLeaks please proceed with a backup of your setup by following the [Backup Guide](https://github.com/globaleaks/GlobaLeaks/wiki/backup-guide)
 
-To safely backup a GlobaLeaks installation, being able to restore it after upgrade if something went wrong, before upgrading type the following commands:
-
-    mkdir -p /backups/globaleaks/
-    version=`dpkg -l | awk '$2=="globaleaks" { print $3 }'`
-    tar zcvfp /backups/globaleaks/backup.tar.gz /var/globaleaks/ /etc/default/globaleaks 
-
-If something goes wrong and you need to rollback, you will be able to just uninstall the current package, then install with "dpkg -i" the package you installed before from the deb file and unroll the /var/globaleaks data directory back.
-
-If you are working with an hardware that do not use the GRUB bootloader, you should face a situation where the configuration of Globaleaks package fails in the postinstall script.
-
-You can verify that you are in this situation looking for AppArmor opinion on this; type 
-
-    aa-status
-if the answer is something like "AppArmor not available in kernel" or you already know not having GRUB installed, you must deactivate it changing an option in Globaleaks conf file: open
-
-    vi /etc/default/globaleaks
-
-and give zero value to option APPARMOR_SANDBOXING=1 .
-Then re-run the upgrade procedure.
+If something goes wrong and you need to rollback, you will be able to just uninstall the current package, then install the same version of globaleaks that is currently installed.
 
 ## Upgrade script
 GlobaLeaks includes an update script intented to easy the upgrade process.
