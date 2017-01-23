@@ -11,6 +11,7 @@
   * [[Troubleshooting Guide]]
   * [[Advanced Configuration]]
   * [[Upgrade Guide]]
+  * [[Backup Guide]]
   * [[Integration Guide]]
 * [Software Security](https://github.com/globaleaks/GlobaLeaks/wiki#software-security)
   * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub)
