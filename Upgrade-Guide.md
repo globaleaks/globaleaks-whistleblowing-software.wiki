@@ -2,8 +2,9 @@
 
 To safely backup a GlobaLeaks installation, being able to restore it after upgrade if something went wrong, before upgrading type the following commands:
 
-    tar zcvfp /tmp/globaleaks-data-backup-pre-upgrade.tar.gz /var/globaleaks/ /etc/default/globaleaks
-    tar zcvfp /tmp/globaleaks-package-backup-pre-upgrade.tar.gz /var/cache/apt/archives/globaleaks*   
+    mkdir -p /backups/globaleaks/
+    version=`dpkg -l | awk '$2=="globaleaks" { print $3 }'`
+    tar zcvfp /backups/globaleaks/backup.tar.gz /var/globaleaks/ /etc/default/globaleaks 
 
 If something goes wrong and you need to rollback, you will be able to just uninstall the current package, then install with "dpkg -i" the package you installed before from the deb file and unroll the /var/globaleaks data directory back.
 
