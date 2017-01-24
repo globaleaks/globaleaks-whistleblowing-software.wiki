@@ -89,7 +89,6 @@ The application also attaches the following CSS classes to the `#bodyDefault` `<
 | Class       | Description |
 |-------------|-------------|
 | .ext-public | appended on every page intended for Whistleblower's. These are the public pages. |
-| .ext-login  | appended to every page used for logging users (IE receivers, custodians, and admins). |
 | .ext-embed  | always appended to #bodyDefault if the url of page includes `?embedded=true` |
 | .ext-authenticated   | appended to every page when a user is authenticated. This field may be deprecated. |
 
