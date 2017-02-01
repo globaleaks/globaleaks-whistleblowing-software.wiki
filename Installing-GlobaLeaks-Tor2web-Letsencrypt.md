@@ -64,8 +64,8 @@ cd letsencrypt
 #Now acquire the certificate
 
 ```bash
-./letsencrypt-auto certonly --standalone --preferred-challenges http-01 -d $PUBLICHOSTNAME \
---agree-tos --text --renew-by-default --email $YOUREMAIL 
+./letsencrypt-auto certonly --standalone --preferred-challenges http-01 \
+-d $PUBLICHOSTNAME --agree-tos --text --renew-by-default --email $YOUREMAIL 
 ```
 (Be sure that no service is binded to port 80; if this was the case, stop this service, and acquire the certificate with the above command)
 
