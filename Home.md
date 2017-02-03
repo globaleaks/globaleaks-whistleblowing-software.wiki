@@ -17,13 +17,7 @@ Do you want to chat with us? Join our [web chat](https://webchat.oftc.net/?nick=
 
 If you need professional support please use this form: https://www.globaleaks.org/contact/
 
-Other resources:
-
 Follow along on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.imgur.com/wWzX9uB.png)](https://twitter.com/globaleaks) and [Facebook](https://www.facebook.com/globaleaks) [![Facebook](http://i.imgur.com/fep1WsG.png)](https://www.facebook.com/globaleaks)
-
-[The Hermes Center for Transparency and Digital Human Rights](http://logioshermes.org) – the organisation established to support GlobaLeaks – wants to help other organisations with good intentions set up whistleblowing initiatives. We recommend you follow the [GlobaLeaks Fast Track Program](https://docs.google.com/document/d/1uUQXCpM-9Oc0o5ICD8jAEhSABa2tnx0XQNnmoU0E5mM/pub). This is a collaborative workflow to quickly and safely get a GlobaLeaks installation up and running.
-
-If you need to contact us privately to propose a specific whistleblowing initiative or involve the Hermes Center in a formal capacity, please [contact us directly](http://logioshermes.org/home/about-mission/contacts/). We'd love to help you out!
 
 # Donate
 To support the GlobaLeaks project you can help us with donations that will goes entirely for the software development.
