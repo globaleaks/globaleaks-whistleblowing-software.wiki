@@ -5,7 +5,7 @@ Consult our non-technical [guidelines for whistleblowing initiatives](https://do
 
 Feature improvements and bug fixes to GlobaLeaks are detailed in the [CHANGELOG](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG)
 
-If you need technical support, have general questions or new ideas on using GlobaLeaks, please post your message on [Community Support Forum][GlobaLeaks Support Forum](https://forum.globaleaks.org).
+If you need technical support, have general questions or new ideas on using GlobaLeaks, please post your message on [Community Support Forum](https://forum.globaleaks.org).
 
 For non-profit support for Projects for Investigative Journalism, Activism and Human Rights Defense, contact [Hermes Center, the GlobaLeaks NGO](mailto:projects@hermescenter.org)!
 
@@ -13,15 +13,11 @@ For Media Inquiry, if you are a journalists that want to speak with us [drop us 
 
 Do you want to contribute to software development or to report a bug? Please open an issue on [Github](https://github.com/globaleaks/GlobaLeaks/issues/)
 
-Do you want to chat with us? WebChat (https://webchat.oftc.net/?nick=gl-guest.&channels=globaleaks) to join our IRC channel at irc.oftc.net #globaleaks
+Do you want to chat with us? Join our [web chat](https://webchat.oftc.net/?nick=gl-guest.&channels=globaleaks) or join our our IRC channel #globaleaks on irc.oftc.net
 
 If you need professional support please use this form: https://www.globaleaks.org/contact/
 
 Other resources:
-
-Join #globaleaks, our IRC chat channel on the irc.oftc.net server.
-Follow us on Twitter
-Follow us on Facebook
 
 Follow along on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.imgur.com/wWzX9uB.png)](https://twitter.com/globaleaks) and [Facebook](https://www.facebook.com/globaleaks) [![Facebook](http://i.imgur.com/fep1WsG.png)](https://www.facebook.com/globaleaks)
 
