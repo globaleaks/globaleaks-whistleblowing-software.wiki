@@ -1,26 +1,24 @@
 # GlobaLeaks
 [GlobaLeaks](https://www.globaleaks.org) is an open-source, free software intended to enable secure and anonymous whistleblowing initiatives developed by the [Hermes Center for Transparency and Digital Human Rights](https://www.hermescenter.org).
 
-Consult our non-technical [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) to plan and organise your whistleblowing initiative.
+- Consult our non-technical [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) to plan and organize your whistleblowing initiative.
 
-Feature improvements and bug fixes to GlobaLeaks are detailed in the [CHANGELOG](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG)
+- For instructions about how __to install__ the platform follow this [guide](/installation-guide).
 
-If you need technical support, have general questions or new ideas on using GlobaLeaks, please post your message on [Community Support Forum](https://forum.globaleaks.org).
+- If you need technical support, have general questions or new ideas on using GlobaLeaks, please post your message on [Community Support Forum](https://forum.globaleaks.org).
 
-For non-profit support for Projects for Investigative Journalism, Activism and Human Rights Defense, contact [Hermes Center, the GlobaLeaks NGO](mailto:projects@hermescenter.org)!
+- For non-profit support of investigative journalism, activism, or human rights defense, contact the [Hermes Center](mailto:projects@hermescenter.org).
 
-For Media Inquiry, if you are a journalists that want to speak with us [drop us an email](mailto:media@globaleaks.org)!
+- For Media Inquiries, [drop us an email](mailto:media@globaleaks.org).
 
-Do you want to contribute to software development or to report a bug? Please open an issue on [Github](https://github.com/globaleaks/GlobaLeaks/issues/)
+- If you find a bug or have a request for a featureOpen an issue on [Github](https://github.com/globaleaks/GlobaLeaks/issues/).
 
-Do you want to chat with us? Join our [web chat](https://webchat.oftc.net/?nick=gl-guest.&channels=globaleaks) or join our our IRC channel #globaleaks on irc.oftc.net
+- Join our irc channel #globaleaks on irc.oftc.net or use the [web chat](https://webchat.oftc.net/?nick=gl-guest.&channels=globaleaks) to chat with the developers.
 
-If you need professional support please use this form: https://www.globaleaks.org/contact/
-
-Follow along on [Twitter](https://twitter.com/globaleaks) [![Twitter](http://i.imgur.com/wWzX9uB.png)](https://twitter.com/globaleaks) and [Facebook](https://www.facebook.com/globaleaks) [![Facebook](http://i.imgur.com/fep1WsG.png)](https://www.facebook.com/globaleaks)
+- If you need professional support please use this [form](https://www.globaleaks.org/contact/).
 
 # Donate
-To support the GlobaLeaks project you can help us with donations that will goes entirely for the software development.
+To support the GlobaLeaks project you can help us with donations that will goes entirely to the software development.
 
 [Help us by sending us a small donation!](https://www.globaleaks.org)
 
