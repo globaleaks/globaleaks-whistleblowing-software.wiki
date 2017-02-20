@@ -32,14 +32,14 @@ sudo apt-get install build-essential python-pip libssl-dev libffi-dev python-vir
 Install the latest versions of NodeJS and NPM:
 
 ```bash
-curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
-Install the latest versions of Grunt and Bower:
+Install the latest version of Grunt:
 
 ```bash
-sudo npm install -g grunt-cli bower
+sudo npm install -g grunt-cli
 ```
 
 Setup the client:
@@ -47,7 +47,7 @@ Setup the client:
 ```bash
  cd GlobaLeaks/client
  npm install
- bower update
+ grunt copy:sources
 ```
 
 Setup the backend and its dependencies:
