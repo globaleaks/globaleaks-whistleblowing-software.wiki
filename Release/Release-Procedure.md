@@ -42,19 +42,10 @@ You must first create new tags in the GlobaLeaks tree. Every time either one of 
 
 ##### Update the client
 
-First edit the client version described in package.json and in bower.json changing the release version:
+First edit the client version described in package.json changing the release version:
 
 ```
 vi client/package.json
-
-{
-  ...
-  "version": "0.1",
-  ...
-}
-
-
-vi bower.json
 
 {
   ...
