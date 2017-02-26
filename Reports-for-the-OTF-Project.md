@@ -1,6 +1,6 @@
 The following is the repository of the periodic reports we produce on monthly basis to illustrate our activity with respect to our research and development funders.
 
-Project: ```OTF Grant```
+Project: ```OTF```
 
 Reference period: ```July 2014 - June 2016```
 
