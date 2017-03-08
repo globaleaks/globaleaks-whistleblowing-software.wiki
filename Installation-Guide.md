@@ -20,4 +20,4 @@ There is a [[Configuration Guide]] for your new GlobaLeaks node.
 ### Expose GlobaLeaks via HTTPS as a normal website
 GlobaLeaks is generally exposed only via [Tor](https://www.torproject.org/) (which is preferable)
 
-While not as secure, the need to expose it via HTTPS as a normal website is doable by means of a specialized HTTPS proxy called Tor2web. For this you need to follow the [step-by-step guide](https://github.com/globaleaks/GlobaLeaks/wiki/Installing-GlobaLeaks-Tor2web-Letsencrypt) which also covers [Letsencrypt](https://letsencrypt.org/).
+While not as secure, it is possible to run GlobaLeaks like a normal website. It is possible through the admin interface under Network Settings. You interface there will help you get a certificate. We recommend using [Letsencrypt](https://letsencrypt.org/) as your Certificate Authority.
