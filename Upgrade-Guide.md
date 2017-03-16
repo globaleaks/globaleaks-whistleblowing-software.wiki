@@ -55,13 +55,18 @@ Note that this guide assumes you can still connect to the service over tor.
 
 - Update to a version later than `2.66`
 - Add the hostname that will appear on the SSL certificate to `Network Settings > Hostname`
-- Disable Network application sand boxing under `Network Settings > Network application sandboxing`
-- Stop GlobaLeaks
+- Disable Network application sand boxing under `Network Settings`
+- Stop GlobaLeaks with: `service globaleaks stop`
 - Remove Tor2Web from the system with: `apt-get remove tor2web`
-- Start GlobaLeaks
+- Start GlobaLeaks with: `service globaleaks start`
 - Check iptables is disabled with: `iptables --list`
 - Connect through Tor and upload your private key, certificate, chain file to `Network Settings > HTTPS Settings`
 - Click enable in `Network Settings > HTTPS Settings`
-- Test the URL displayed by the interface.
+- Verify that the service is listening on ports `80` with: `netstat -tulpen`
+If the output does not look like the following you may need to the following line to `/etc/default/globaleaks` and restart the service.
+```
+LISTENING_IP=0.0.0.0
+```
+- Try to visit the URL displayed in `Network Settings > HTTPS Settings` with a normal web browser.
 
 If the steps worked subprocesses managed by GlobaLeaks should be listening publicly on port 443. You can test the connect against an external service like [ssl labs](https://www.ssllabs.com/ssltest/) to verify the quality of the session.
