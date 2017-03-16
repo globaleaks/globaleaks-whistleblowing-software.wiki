@@ -49,7 +49,7 @@ If you don't want to drop the language, contact us at support@logioshermes.org.
 
 ### How do I use the built in HTTPS server instead of Tor2Web?
 
-Version `2.66` of GlobaLeaks introduced a HTTPS functionality directly controllable from the administration interface (under Network Settings > HTTPS Settings). In order to migrate an existing installation of GlobaLeaks that uses Tor2Web as the public web proxy you can do the following. 
+Version `2.66` of GlobaLeaks introduced HTTPS functionality directly controllable from the administration interface (under `Network Settings > HTTPS Settings`). In order to migrate an existing installation of GlobaLeaks that uses Tor2Web as the public web proxy you can do the following. 
 
 Note that this guide assumes you can still connect to the service over tor.
 
@@ -62,8 +62,21 @@ Note that this guide assumes you can still connect to the service over tor.
 - Check iptables is disabled with: `iptables --list`
 - Connect through Tor and upload your private key, certificate, chain file to `Network Settings > HTTPS Settings`
 - Click enable in `Network Settings > HTTPS Settings`
-- Verify that the service is listening on ports `80` with: `netstat -tulpen`
+- Verify that the service is listening on port `80` with: `netstat -tulpen`
 If the output does not look like the following you may need to the following line to `/etc/default/globaleaks` and restart the service.
+
+Netstat output
+```bash
+ubuntu@ip-172-1-0-2:~$ netstat -tulpen
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       User       Inode       PID/Program name
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN      0          34391       python               
+tcp        0      0 127.0.0.1:9040          0.0.0.0:*               LISTEN      0          31936       tor               
+tcp        0      0 0.0.0.0:8082            0.0.0.0:*               LISTEN      0          31592       python                              
+tcp        0      0 127.0.0.1:9050          0.0.0.0:*               LISTEN      0          30134       tor          
+```
+
+Line to add to `/etc/default/globaleaks`
 ```
 LISTENING_IP=0.0.0.0
 ```
