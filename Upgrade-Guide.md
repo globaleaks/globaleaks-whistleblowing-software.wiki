@@ -45,3 +45,23 @@ You have encountered a situation where the latest release of GlobaLeaks has lost
 ```
 
 If you don't want to drop the language, contact us at support@logioshermes.org.
+
+
+### How do I use the built in HTTPS server instead of Tor2Web?
+
+Version `2.66` of GlobaLeaks introduced a HTTPS functionality directly controllable from the administration interface (under Network Settings > HTTPS Settings). In order to migrate an existing installation of GlobaLeaks that uses Tor2Web as the public web proxy you can do the following. 
+
+Note that this guide assumes you can still connect to the service over tor.
+
+- Update to a version later than `2.66`
+- Add the hostname that will appear on the SSL certificate to `Network Settings > Hostname`
+- Disable Network application sand boxing under `Network Settings > Network application sandboxing`
+- Stop GlobaLeaks
+- Remove Tor2Web from the system with: `apt-get remove tor2web`
+- Start GlobaLeaks
+- Check iptables is disabled with: `iptables --list`
+- Connect through Tor and upload your private key, certificate, chain file to `Network Settings > HTTPS Settings`
+- Click enable in `Network Settings > HTTPS Settings`
+- Test the URL displayed by the interface.
+
+If the steps worked subprocesses managed by GlobaLeaks should be listening publicly on port 443. You can test the connect against an external service like [ssl labs](https://www.ssllabs.com/ssltest/) to verify the quality of the session.
