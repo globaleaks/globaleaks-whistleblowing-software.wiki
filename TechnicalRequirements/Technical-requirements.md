@@ -1,7 +1,7 @@
 Make sure you understand and satisfy each of these technical requirements:
 
 ## Operating System
-GlobaLeaks can run on many different operating systems, and [Ubuntu Trusty Tahr 14.04 LTS](http://releases.ubuntu.com/trusty/) is officially supported.
+GlobaLeaks can run on many different operating systems, and [Ubuntu Xenial 16.04 LTS](http://releases.ubuntu.com/xenial/) is officially supported.
 
 Support for more Linux|GNU distributions is planned.
 
