@@ -3,7 +3,7 @@
 
 - Consult our non-technical [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) to plan and organize your whistleblowing initiative.
 
-- For instructions about how __to install__ the platform follow this [guide](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-Guide).
+- For instructions about how to install the platform follow this [guide](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-Guide).
 
 - If you need technical support, have general questions or new ideas on using GlobaLeaks, please post your message on [Community Support Forum](https://forum.globaleaks.org).
 
