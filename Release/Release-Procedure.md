@@ -149,15 +149,9 @@ rm *.db
 # delete old version (here we're just removing last broken release 2.60.114)
 rm */globaleaks_2.60.114* */Sources* */Packages* */Release*
 
-# re-sign everything
-gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
-cd precise
-gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
-cd ../trusty
-gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
-cd ../wheezy
-gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
-cd ../jessie
+# re-sign every distribution release with
+# follows the example for the xenial release
+cd xenial
 gpg --detach-sign --digest-algo SHA512 -o Release.gpg Release
 
 # done
