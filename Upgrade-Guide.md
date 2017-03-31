@@ -63,7 +63,7 @@ Note that this guide assumes you can still connect to the service over tor.
 - Connect through Tor and upload your private key, certificate, chain file to `Network Settings > HTTPS Settings`
 - Click enable in `Network Settings > HTTPS Settings`
 - Verify that the service is listening on port `80` with: `netstat -tulpen`
-If the output does not look like the following you may need to the following line to `/etc/default/globaleaks` and restart the service.
+If the output does not look like the following you may need to remove the following line to `/etc/default/globaleaks` and restart the service.
 
 Netstat output
 ```bash
