@@ -7,7 +7,7 @@ If installing on a Virtual Server, please read [OpenVZ Special Requirement](http
 If you want to support our research you can follow the guidelines to set up the [[GlobaLeaks Experimental Release]].
 
 ### Install GlobaLeaks
-Copy & paste the following commands in your terminal:
+Copy & Paste the following commands in your terminal:
 ```
 curl https://deb.globaleaks.org/install-globaleaks.sh | sudo -E bash
 ```
