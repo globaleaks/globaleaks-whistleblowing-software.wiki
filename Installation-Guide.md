@@ -9,7 +9,8 @@ If you want to support our research you can follow the guidelines to set up the 
 ### Install GlobaLeaks
 Copy & paste the following commands in your terminal:
 ```
-curl https://deb.globaleaks.org/install-globaleaks.sh | sudo -E bash```
+curl https://deb.globaleaks.org/install-globaleaks.sh | sudo -E bash
+```
 
 ### Configure GlobaLeaks
 There is a [[Configuration Guide]] for your new GlobaLeaks node.
