@@ -17,5 +17,4 @@ This section lists the various software used.
 ### Software used to build the client
 * [AngularJS](http://angularjs.org/), an open-source JavaScript framework, maintained by Google, that assists with running single-page applications;
 * [Grunt](http://gruntjs.com/), a JavaScript Task Runner;
-* [Bower](http://bower.io/), A package manager for the web;
 * [WebStorm](https://www.jetbrains.com/webstorm/), an great Javascript IDE licensed and kindly offered us by [JetBrains](https://www.jetbrains.com).
