@@ -20,7 +20,7 @@ That way the file can be later processed for the PGP-encryption, being resilient
 ##### PGP Email Encryption
 All email notifications sent to the recipients are encrypted with PGP by default.
 
-##### Password Encryption
+##### Password Hashing
 All the passwords of recipients and the admin that are being stored to the database are hashed using scrypt as described in the [Password Storage](https://docs.google.com/a/apps.globaleaks.org/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/edit#heading=h.ibk1v235g7wb) section of the Application Security Design and Details document.
 
 ##### UUIDv4 Randomness
