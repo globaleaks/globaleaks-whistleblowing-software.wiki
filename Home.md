@@ -11,7 +11,7 @@
 
 - For Media Inquiries, [drop us an email](mailto:media@globaleaks.org).
 
-- If you find a bug or have a request for a featureOpen an issue on [Github](https://github.com/globaleaks/GlobaLeaks/issues/).
+- If you find a bug or have a request for a feature open an issue on [Github](https://github.com/globaleaks/GlobaLeaks/issues/).
 
 - Join our irc channel #globaleaks on irc.oftc.net or use the [web chat](https://webchat.oftc.net/?nick=gl-guest.&channels=globaleaks) to chat with the developers.
 
