@@ -23,7 +23,7 @@ The hosting provider and physical location of GlobaLeaks instance is important. 
 
 If you decide to host it on a VPS there are some added risks because of [Virtual machine escapes](https://en.wikipedia.org/wiki/Virtual_machine_escape). Cases where virtual machine exploits have been carried out are known to the public [even in the hands of very sketchy companies](http://www.vupen.com/blog/20120904.Advanced_Exploitation_of_Xen_Sysret_VM_Escape_CVE-2012-0217.php).
 
-Carefully consider the power of the kinds of adversaries you want to protection against. When in doubt go for the most secure option. For the purpose of server security, that is to **not** host GlobaLeaks on a virtual machine, but instead using **dedicated hardware**.
+Carefully consider the power of the kinds of adversaries you want to protection against. When in doubt go for the most secure option that is dedicated hardware.
 
 ## Email account
 GlobaLeaks makes use of email to handle tip notification. To this aim you need an email account to be used to send Tip related notifications to the recipients.
