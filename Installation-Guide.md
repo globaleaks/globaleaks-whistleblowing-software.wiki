@@ -1,6 +1,6 @@
 Installing and running GlobaLeaks on a Debian base system
 
-Before starting the installation, make sure to read and understand the [[Technical Requirements]] .
+Before starting the installation, make sure to read and understand the [[Technical Requirements]].
 
 If you want to support our research you can follow the guidelines to set up the [[GlobaLeaks Experimental Release]].
 
