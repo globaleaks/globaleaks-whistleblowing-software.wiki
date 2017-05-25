@@ -1,9 +1,9 @@
 Make sure you understand and satisfy each of these technical requirements:
 
 ## Operating System
-GlobaLeaks can run on many different operating systems, and [Ubuntu Xenial 16.04 LTS](http://releases.ubuntu.com/xenial/) is officially supported.
+GlobaLeaks is designed to run on Linux and [Ubuntu Xenial 16.04 LTS](http://releases.ubuntu.com/xenial/) is the officially supported platform.
 
-Support for more Linux|GNU distributions is planned.
+Support for more distributions is planned.
 
 ## Server sizing
 
