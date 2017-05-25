@@ -17,14 +17,6 @@ The two-server architecture requires that you use different data-centres for hos
 - STORAGE: 40GB Allocate more based on data retention policy and (expected) traffic.
 - I/O    : 10Mbit/s (shared)
 
-## Server security considerations
-
-The hosting provider and physical location of GlobaLeaks instance is important. If an adversary is able to identify where it is located and it is hosted on a VPS this can lead to some risks.
-
-If you decide to host it on a VPS there are some added risks because of [Virtual machine escapes](https://en.wikipedia.org/wiki/Virtual_machine_escape). Cases where virtual machine exploits have been carried out are known to the public [even in the hands of very sketchy companies](http://www.vupen.com/blog/20120904.Advanced_Exploitation_of_Xen_Sysret_VM_Escape_CVE-2012-0217.php).
-
-Carefully consider the power of the kinds of adversaries you want to protection against. When in doubt go for the most secure option that is dedicated hardware.
-
 ## Email account
 GlobaLeaks makes use of email to handle tip notification. To this aim you need an email account to be used to send Tip related notifications to the recipients.
 This e-mail account needs to be available and the respective SMTP server must support [SMTPS](https://en.wikipedia.org/wiki/SMTPS) or [SMTP](https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol)/[TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) in order to securely manage sending of e-mail.
