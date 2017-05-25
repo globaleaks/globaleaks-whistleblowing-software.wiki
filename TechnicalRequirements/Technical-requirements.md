@@ -31,5 +31,3 @@ This e-mail account needs to be available and the respective SMTP server must su
 
 ## Linux skills
 To setup and maintain GlobaLeaks you should have basic Linux skills, practice in installing packages, upgrading, running web servers, basic debugging and analysis of email logs.
-
-Proceed with the installation by following the [[Installation-Guide]]
