@@ -17,11 +17,6 @@
 
 - If you need professional support please use this [form](https://www.globaleaks.org/contact/).
 
-# Donate
-To support the GlobaLeaks project you can help us with donations that will goes entirely to the software development.
-
-[Help us by sending us a small donation!](https://www.globaleaks.org)
-
 # GlobaLeaks Documentation
 The following sections form the complete documentation of the GlobaLeaks project:
 
