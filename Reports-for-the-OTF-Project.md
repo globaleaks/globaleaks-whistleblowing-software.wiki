@@ -5,7 +5,7 @@ Project: ```OTF```
 OTF Project 2017-2018:
 * [2017 April](https://docs.google.com/document/d/14h60EStERPoofbmjn0WWTBkN7AR-Rb8FCf6JC9xNSuY/pub)
 
-OTF Project 2014-2018:
+OTF Project 2014-2015:
 
 * [2014 July to August](https://docs.google.com/document/d/1_8svPsyPSqqJCptbd5UimBIyIEX-cuK9YZLxTPSFDgU/pub)
 
