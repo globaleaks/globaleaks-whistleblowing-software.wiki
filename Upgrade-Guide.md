@@ -83,3 +83,7 @@ LISTENING_IP=0.0.0.0
 - Try to visit the URL displayed in `Network Settings > HTTPS Settings` with a normal web browser.
 
 If the steps worked subprocesses managed by GlobaLeaks should be listening publicly on port 443. You can test the connect against an external service like [ssl labs](https://www.ssllabs.com/ssltest/) to verify the quality of the session.
+
+### HTTPS is disabled and I can no longer connect to GlobaLeaks
+
+If you accidentally disabled HTTPS or determined from `/var/globaleaks/log/globaleaks.log` that the service is no longer serving HTTPS, you may have limited options to connect safely to the platform. If you are running Tor, the platform will be available at its onion address through the Tor browser. If you have specifically removed Tor you may have to proxy your http connections from the application server to re-access the service to repair the configuration.
