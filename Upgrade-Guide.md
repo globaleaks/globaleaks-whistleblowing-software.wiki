@@ -87,3 +87,11 @@ If the steps worked subprocesses managed by GlobaLeaks should be listening publi
 ### HTTPS is disabled and I can no longer connect to GlobaLeaks
 
 If you accidentally disabled HTTPS or determined from `/var/globaleaks/log/globaleaks.log` that the service is no longer serving HTTPS, you may have limited options to connect safely to the platform. If you are running Tor, the platform will be available at its onion address through the Tor browser. If you have specifically removed Tor you may have to proxy your http connections from the application server to re-access the service to repair the configuration.
+
+### GlobaLeaks fails to update due to Tor version incompatibility
+
+If while running ```apt-get install globaleaks``` in order to update the platform you encounter a Tor version incompatibility be sure to have added to your distribution the official Tor repository.
+This requirement has been probably added after your first setup and to fix the inconvenience you should run the following command:
+```bash
+add-apt-repository "deb http://deb.torproject.org/torproject.org $(lsb_release -sc) main"
+```
