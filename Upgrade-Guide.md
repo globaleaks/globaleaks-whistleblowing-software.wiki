@@ -6,13 +6,13 @@ If something goes wrong and you need to rollback, you will be able to just unins
 GlobaLeaks includes an update script intented to easy the upgrade process.
 
 In order to upgrade GlobaLeaks perform the following command:
-```
+```bash
 gl-update
 ```
 
 ## Manual update
 GlobaLeaks can be upgraded manually with the following commands:
-```
+```bash
 apt-get update && apt-get install globaleaks
 ```
 
