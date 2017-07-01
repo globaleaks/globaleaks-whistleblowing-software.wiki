@@ -1,15 +1,18 @@
+## How to update GlobaLeaks
 To safely upgrade a GlobaLeaks please proceed with a backup of your setup by following the [Backup Guide](https://github.com/globaleaks/GlobaLeaks/wiki/backup-guide)
 
 If something goes wrong and you need to rollback, you will be able to just uninstall the current package, then install the same version of globaleaks that is currently installed.
 
-## How to update GlobaLeaks
 In order to update GlobaLeaks perform the following commands:
 ```bash
 apt-get update && apt-get install globaleaks
 ```
-
 ## In case of errors
-The GlobaLeaks install script is designed to allow the update of GlobaLeaks fixing most common compatibility issues.
+The above commands should allow you to perform regularly updates.
+On some conditions due to special updates it could be possible that those commands result in a failure.
+Consult this page for known specific FAQs on precise failures.
+
+In case you do not find any specific documented solution for your failure, you could run the GlobaLeaks install script again that is designed to allow the update of GlobaLeaks and fixing most common compatibility issues.
 
 To run the install script for updating globaleaks perform the following commands:
 ```bash
