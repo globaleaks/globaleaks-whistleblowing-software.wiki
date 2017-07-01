@@ -1,7 +1,7 @@
 ## How to update GlobaLeaks
 To safely upgrade a GlobaLeaks please proceed with a backup of your setup by following the [Backup Guide](https://github.com/globaleaks/GlobaLeaks/wiki/backup-guide)
 
-If something goes wrong and you need to rollback, you will be able to just uninstall the current package, then install the same version of globaleaks that is currently installed.
+This is necessary so that if something goes wrong and you need to rollback, you will be able to just uninstall the current package, then install the same version of globaleaks that is currently installed.
 
 In order to update GlobaLeaks perform the following commands:
 ```bash
