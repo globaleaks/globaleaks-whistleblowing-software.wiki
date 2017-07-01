@@ -2,18 +2,18 @@ To safely upgrade a GlobaLeaks please proceed with a backup of your setup by fol
 
 If something goes wrong and you need to rollback, you will be able to just uninstall the current package, then install the same version of globaleaks that is currently installed.
 
-## Upgrade script
-GlobaLeaks includes an update script intented to easy the upgrade process.
-
-In order to upgrade GlobaLeaks perform the following command:
-```bash
-gl-update
-```
-
-## Manual update
-GlobaLeaks can be upgraded manually with the following commands:
+## How to update GlobaLeaks
+In order to update GlobaLeaks perform the following commands:
 ```bash
 apt-get update && apt-get install globaleaks
+```
+
+## In case of errors
+The GlobaLeaks install script is designed to allow the update of GlobaLeaks fixing most common compatibility issues.
+
+To run the install script for updating globaleaks perform the following commands:
+```bash
+curl https://deb.globaleaks.org/install-globaleaks.sh | bash
 ```
 
 If your system will report a missing or expired PGP key (W: GPG error: http://deb.globaleaks.org trusty/ Release: The following signatures were invalid: KEYEXPIRED) for the repository be sure to fetch the updated key:
