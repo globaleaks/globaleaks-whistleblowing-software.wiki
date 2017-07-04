@@ -20,4 +20,4 @@ While not as secure, it is possible to run GlobaLeaks like a normal website thro
 
 The interface guides you through the configuration of an HTTPS certificate that could be manual setup or automatically setupped depending on your project needs.
 
-The automad HTTPS enrollment makes us of certificates issued by [Letsencrypt Certificate Authority](https://letsencrypt.org/).
+The automad HTTPS enrollment makes us of certificates issued by [Let's Encrypt Certificate Authority](https://letsencrypt.org/).
