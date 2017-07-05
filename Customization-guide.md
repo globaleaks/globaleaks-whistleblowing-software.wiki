@@ -8,7 +8,7 @@ This is the safe and suggested guide to customize GlobaLeaks.
 
 ## Node Info Customization
 
-On page [http://yoursite.com/#/admin/content](http://[...]/#/admin/content), in the "Main Configuration" tab it's possible to customize the following options:
+On page [https://yoursite.com/#/admin/content](https://[...]/#/admin/content), in the "Main Configuration" tab it's possible to customize the following options:
 
 * Initiative logo
 * Node name
@@ -21,7 +21,7 @@ On page [http://yoursite.com/#/admin/content](http://[...]/#/admin/content), in 
 
 ## Look and Feel Customization
 
-On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Theme Customization" it's possible to customize the look and feel by uploading custom CSS.
+On page [https://[...]/#/admin/content](https://[...]/#/admin/content), on tab "Theme Customization" it's possible to customize the look and feel by uploading custom CSS.
 
 `DANGER!` Be aware that you can easily compromise a whistleblowers identity by embedding custom fonts, images from external sources, and links to other websites. This is especially important if you are making the platform available over HTTPS.
 
@@ -76,7 +76,7 @@ Let's create a file styles.css as follow:
 
 ## Translations Customization
 
-On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Translation Customization" it's possible to enable current translation languages and eventually load custom translations.
+On page [https://[...]/#/admin/content](https://[...]/#/admin/content), on tab "Translation Customization" it's possible to enable current translation languages and eventually load custom translations.
 
 GlobaLeaks is currently translated in a lot of languages thanks to the [Transifex community Effort](https://www.transifex.com/projects/p/globaleaks/).
 
@@ -98,16 +98,16 @@ Refer to [this file](https://github.com/globaleaks/GlobaLeaks/blob/devel/client/
 ### Translated links useful for landing pages
 
 Globaleaks offers the possibility to provide users links automatically localized in a chosen language in order to avoid users to switch the language manually.
-For every link it would be possible to provide localized links by simply appending the short code of the language to the url. For example to provide a internationalized landing page for [http://[...]/#/admin/submission](/#/submission)) it would be possible to use:
+For every link it would be possible to provide localized links by simply appending the short code of the language to the url. For example to provide a internationalized landing page for [https://[...]/#/admin/submission](/#/submission)) it would be possible to use:
 
-- [http://[...]/#/admin/submission/it](/#/submission/it) for Italian page
-- [http://[...]/#/admin/submission/ru](/#/submission/ru) for Russian page
+- [https://[...]/#/admin/submission/it](/#/submission/it) for Italian page
+- [https://[...]/#/admin/submission/ru](/#/submission/ru) for Russian page
 
-For the full list of the languages code available please refer to the application page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Translation Customization". 
+For the full list of the languages code available please refer to the application page [https://[...]/#/admin/content](https://[...]/#/admin/content), on tab "Translation Customization". 
 
 ## Notification Templates Customization
 
-On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tabs "Plaintext Notification Templates" and "Encrypted Notification Templates" it's possible to configure mail templates for plaintext and encrypted notification respectively.
+On page [https://[...]/#/admin/content](https://[...]/#/admin/content), on tabs "Plaintext Notification Templates" and "Encrypted Notification Templates" it's possible to configure mail templates for plaintext and encrypted notification respectively.
 
 For example, by defining a notification template email with:
 
@@ -186,4 +186,3 @@ This file can be customized in content and has its own set of Keyword (beside th
   * %FileList%: list of the file download
   * %FilesNumber%: number of the files
   * %TotalSize%: total size of the files
-
