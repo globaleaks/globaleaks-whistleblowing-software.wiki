@@ -1,5 +1,3 @@
-# GlobaLeaks Framework Architecture
-
 The GlobaLeaks framework enables everyone, even if not technically skilled, to set up whistleblowing platforms.
 
 The following text contains terms also described in [GlobaLeaks Glossary] (https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
