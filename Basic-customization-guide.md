@@ -1,4 +1,4 @@
-The Basic Customization Guide enables you to customize all the most important features of the application like for example:
+The Customization Guide enables you to customize all the most important features of the application like for example:
 * texts of the interface;
 * the look and feel (CSS, Fonts, Logos, Background)
 
