@@ -24,5 +24,5 @@
   * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
   * [[Release Procedure]]
 
-* [[Infrastructure]]
+* [Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#infrastructure)
 * [Contribute](https://github.com/globaleaks/GlobaLeaks/blob/master/CONTRIBUTING.md)
