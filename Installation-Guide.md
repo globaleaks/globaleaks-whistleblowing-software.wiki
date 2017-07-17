@@ -8,7 +8,7 @@ If you want to support our research you can follow the guidelines to set up the 
 Copy & Paste the following commands in your terminal:
 ```bash
 wget https://deb.globaleaks.org/install-globaleaks.sh
-chmox +x install-globaleaks.sh
+chmod +x install-globaleaks.sh
 ./install-globaleaks.sh
 ```
 
