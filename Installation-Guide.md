@@ -6,7 +6,7 @@ If you want to support our research you can follow the guidelines to set up the 
 
 ### Install GlobaLeaks
 
-PRIVACY DISCLAIMER: By executing the following set commands the IP address of your server will be logged by our system, that will further receive requests for downloading GlobaLeaks installation files and reports of failure of execution of installation script with the commandline that failed and it's status code.
+PRIVACY DISCLAIMER: By executing the following set of commands, the IP address of your server will be logged by our system, that will further receive requests for downloading GlobaLeaks installation files and reports of failure of execution of installation script with the commandline that failed and it's status code.
 
 Copy & Paste the following commands in your terminal:
 ```bash
