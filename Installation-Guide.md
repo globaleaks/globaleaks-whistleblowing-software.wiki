@@ -5,6 +5,9 @@ Before starting the installation, make sure to read and understand the [[Technic
 If you want to support our research you can follow the guidelines to set up the [[GlobaLeaks Experimental Release]].
 
 ### Install GlobaLeaks
+
+PRIVACY DISCLAIMER: By executing the following set commands the IP address of your server will be logged by our system, that will further receive requests for downloading GlobaLeaks installation files and reports of failure of execution of installation script with the commandline that failed and it's status code.
+
 Copy & Paste the following commands in your terminal:
 ```bash
 wget https://deb.globaleaks.org/install-globaleaks.sh
