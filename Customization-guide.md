@@ -95,14 +95,6 @@ The application also attaches the following CSS classes to the `#bodyDefault` `<
  
 Refer to [this file](https://github.com/globaleaks/GlobaLeaks/blob/devel/client/tests/end2end/files/application-home.css) for an example on how to use these classes.
 
-
-### Configuration Profiles
-
-After v2.74.0, the setup of wizard of GlobaLeaks includes the ability to choose the a configuration profile. These profiles will contain configuration from all of the above fields. 
-
-For the moment, only the default profile is available.
-
-
 ### Translated links useful for landing pages
 
 Globaleaks offers the possibility to provide users links automatically localized in a chosen language in order to avoid users to switch the language manually.
@@ -112,6 +104,12 @@ For every link it would be possible to provide localized links by simply appendi
 - [https://[...]/#/admin/submission/ru](/#/submission/ru) for Russian page
 
 For the full list of the languages code available please refer to the application page [https://[...]/#/admin/content](https://[...]/#/admin/content), on tab "Translation Customization". 
+
+## Configuration Profiles
+
+After v2.74.0, the setup of wizard of GlobaLeaks includes the ability to choose the a configuration profile. These profiles will contain configuration from all of the above fields. 
+
+For the moment, only the default profile is available.
 
 ## Notification Templates Customization
 
