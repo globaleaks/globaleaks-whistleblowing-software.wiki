@@ -125,6 +125,12 @@ To use a keyword, just write them with the percentage signs.
 
 The following is the list of all the availalbe keywords
 
+### Configuration Profiles
+
+After v2.74.0, the setup of wizard of GlobaLeaks includes the ability to choose the a configuration profile. These profiles will contain configuration from all of the above fields. 
+
+For the moment, only the default profile is available.
+
 ### Shared keywords available in all notification templates
 
 Notification: Encrypted or Plaintext mail about a new Tip, File, Message, Comment.
