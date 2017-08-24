@@ -95,6 +95,14 @@ The application also attaches the following CSS classes to the `#bodyDefault` `<
  
 Refer to [this file](https://github.com/globaleaks/GlobaLeaks/blob/devel/client/tests/end2end/files/application-home.css) for an example on how to use these classes.
 
+
+### Configuration Profiles
+
+After v2.74.0, the setup of wizard of GlobaLeaks includes the ability to choose the a configuration profile. These profiles will contain configuration from all of the above fields. 
+
+For the moment, only the default profile is available.
+
+
 ### Translated links useful for landing pages
 
 Globaleaks offers the possibility to provide users links automatically localized in a chosen language in order to avoid users to switch the language manually.
@@ -124,12 +132,6 @@ For each specific template are available some specific keyword; for example, enc
 To use a keyword, just write them with the percentage signs.
 
 The following is the list of all the availalbe keywords
-
-### Configuration Profiles
-
-After v2.74.0, the setup of wizard of GlobaLeaks includes the ability to choose the a configuration profile. These profiles will contain configuration from all of the above fields. 
-
-For the moment, only the default profile is available.
 
 ### Shared keywords available in all notification templates
 
