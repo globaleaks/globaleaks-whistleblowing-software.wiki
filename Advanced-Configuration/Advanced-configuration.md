@@ -155,18 +155,17 @@ The code snippet to deploy it is:
 
 ## Custom homepage
 
-While not recommended it is also possible to upload your own custom html for the application to load when a user lands on https://yourdomain.com/. The setting can be accessed from Admin > General Settings > File Customization. The custom html must contain the necessary angular directives to build interact with the "HomePageCtrl". The default home page html as of 28/09/2017 is simple enough.
+While not recommended it is also possible to upload your own custom html for the application to load when a user lands on https://yourdomain.com/. The file can be uploaded from Admin > General Settings > File Customization. The custom html must contain the necessary angular directives to build interact with the "HomePageCtrl". The default home page html as of 28/09/2017 is simple enough. [Source](https://github.com/globaleaks/GlobaLeaks/blob/v2.72.4/client/app/index.html#L161-L172)
 
 ```html
-        <div id="BodyDefault" data-ng-if="!Utils.isHomepage() || !node.homepage" data-ng-class="Utils.classExtension()">
-          <div id="PrivacyBadgeBox" data-ng-if="Utils.showPrivacyBadge()" data-ng-include="'views/partials/privacybadge.html'"></div>
-          <div id="HeaderBox" data-ng-if="!embedded" data-ng-include="'views/partials/header.html'"></div>
-          <div id="MessagesConsoleBox" data-ng-include="'views/partials/messageconsole.html'"></div>
-           <div id="ContentBox" class="container-fluid">
-            <a id="top"></a>
-            <div data-ng-view=""></div>
-          </div>
-           <div id="FooterBox" data-ng-if="!embedded" data-ng-include="'views/partials/footer.html'"></div>
-        </div>
+<div id="BodyDefault" data-ng-if="!Utils.isHomepage() || !node.homepage" data-ng-class="Utils.classExtension()">
+  <div id="PrivacyBadgeBox" data-ng-if="Utils.showPrivacyBadge()" data-ng-include="'views/partials/privacybadge.html'"></div>
+    <div id="HeaderBox" data-ng-if="!embedded" data-ng-include="'views/partials/header.html'"></div>
+    <div id="MessagesConsoleBox" data-ng-include="'views/partials/messageconsole.html'"></div>
+    <div id="ContentBox" class="container-fluid">
+      <a id="top"></a>
+    <div data-ng-view=""></div>
+  </div>
+  <div id="FooterBox" data-ng-if="!embedded" data-ng-include="'views/partials/footer.html'"></div>
+</div>
 ```
-[Source](https://github.com/globaleaks/GlobaLeaks/blob/v2.72.4/client/app/index.html#L161-L172)
