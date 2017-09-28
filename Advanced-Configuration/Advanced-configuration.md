@@ -3,6 +3,7 @@ Tweak advanced settings here:
 * [Init Script Settings](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#init-script-settings)
 * [GlobaLeaks Widget](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#globaleaks-widget)
 * [Cover Traffic Widget](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#globaleaks-widget)
+* [Custom homepage](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#custom-homepage)
 
 ## Init Script Settings
 ### Data Settings
@@ -151,3 +152,21 @@ The code snippet to deploy it is:
 ```
 <iframe src="https://myleaksite.tor2web.org/antanistaticmap/decoy.html"></iframe>
 ```
+
+## Custom homepage
+
+While not recommended it is also possible to upload your own custom html for the application to load when a user lands on https://yourdomain.com/. The setting can be accessed from Admin > General Settings > File Customization. The custom html must contain the necessary angular directives to build interact with the "HomePageCtrl". The default home page html as of 28/09/2017 is simple enough.
+
+```html
+        <div id="BodyDefault" data-ng-if="!Utils.isHomepage() || !node.homepage" data-ng-class="Utils.classExtension()">
+          <div id="PrivacyBadgeBox" data-ng-if="Utils.showPrivacyBadge()" data-ng-include="'views/partials/privacybadge.html'"></div>
+          <div id="HeaderBox" data-ng-if="!embedded" data-ng-include="'views/partials/header.html'"></div>
+          <div id="MessagesConsoleBox" data-ng-include="'views/partials/messageconsole.html'"></div>
+           <div id="ContentBox" class="container-fluid">
+            <a id="top"></a>
+            <div data-ng-view=""></div>
+          </div>
+           <div id="FooterBox" data-ng-if="!embedded" data-ng-include="'views/partials/footer.html'"></div>
+        </div>
+```
+[Source](https://github.com/globaleaks/GlobaLeaks/blob/v2.72.4/client/app/index.html#L161-L172)
