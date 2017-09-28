@@ -160,11 +160,11 @@ While not recommended it is also possible to upload your own custom html for the
 ```html
 <div id="BodyDefault" data-ng-if="!Utils.isHomepage() || !node.homepage" data-ng-class="Utils.classExtension()">
   <div id="PrivacyBadgeBox" data-ng-if="Utils.showPrivacyBadge()" data-ng-include="'views/partials/privacybadge.html'"></div>
-    <div id="HeaderBox" data-ng-if="!embedded" data-ng-include="'views/partials/header.html'"></div>
-    <div id="MessagesConsoleBox" data-ng-include="'views/partials/messageconsole.html'"></div>
-    <div id="ContentBox" class="container-fluid">
-      <a id="top"></a>
-    <div data-ng-view=""></div>
+  <div id="HeaderBox" data-ng-if="!embedded" data-ng-include="'views/partials/header.html'"></div>
+  <div id="MessagesConsoleBox" data-ng-include="'views/partials/messageconsole.html'"></div>
+  <div id="ContentBox" class="container-fluid">
+    <a id="top"></a>
+  <div data-ng-view=""></div>
   </div>
   <div id="FooterBox" data-ng-if="!embedded" data-ng-include="'views/partials/footer.html'"></div>
 </div>
