@@ -1,43 +1,9 @@
-# GlobaLeaks
+# GlobaLeaks's Developer Documentation
 [GlobaLeaks](https://www.globaleaks.org) is an open-source, free software intended to enable secure and anonymous whistleblowing initiatives developed by the [Hermes Center for Transparency and Digital Human Rights](https://www.hermescenter.org).
 
-- Consult our non-technical [guidelines for whistleblowing initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) to plan and organize your whistleblowing initiative.
+The following sections form the GlobaLeaks's Developer Documentation.
 
-- For instructions about how to install the platform follow this [guide](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-Guide).
-
-- If you need technical support, have general questions or new ideas on using GlobaLeaks, please post your message on [Community Support Forum](https://forum.globaleaks.org).
-
-- For non-profit support of investigative journalism, activism, or human rights defense, contact the [Hermes Center](mailto:projects@hermescenter.org).
-
-- For Media Inquiries, [drop us an email](mailto:media@globaleaks.org).
-
-- If you find a bug or have a request for a feature open an issue on [Github](https://github.com/globaleaks/GlobaLeaks/issues/).
-
-- Join our irc channel #globaleaks on irc.oftc.net or use the [web chat](https://webchat.oftc.net/?nick=gl-guest.&channels=globaleaks) to chat with the developers.
-
-- If you need professional support please use this [form](https://www.globaleaks.org/contact/).
-
-# GlobaLeaks Documentation
-The following sections form the complete documentation of the GlobaLeaks project:
-
-* [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary) - presents the terminology used throughout GlobaLeaks.
-* [Architecture](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture) - explains the foundation and concepts that underpin GlobaLeaks.
-* [Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki#setup_guide) - guidelines for setup and best practices for organisations.
-* [Software Security](https://github.com/globaleaks/GlobaLeaks/wiki#software-security) - security features of Globaleaks.
-* [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#software-development) - the process of making GlobaLeaks what it is.
-* [Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#infrastructure) - the testing and development infrastructure.
-
-## Setup Guide
-The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site:
- * [[Technical Requirements]] - prerequisites to GlobaLeaks.
- * [[Installation Guide]] - installation and setup of GlobaLeaks.
- * [Quick Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Installing-GlobaLeaks-Tor2web-Letsencrypt) - use of GlobaLeaks with Tor2web and HTTPS with a gratis digital certificate from Lets Encrypt.
- * [[Configuration Guide]] - how to set up GlobaLeaks.
- * [[Advanced Configuration]] - the more obscure and in-depth system settings.
- * [[Customization Guide]] - adjust and customize GlobaLeaks to suit your whistleblowing site.
- * [[Troubleshooting Guide]] - debug GlobaLeaks if something doesn't work.
- * [[Upgrade Guide]] - stay up to date.
- * [[Integration Guide]] - use GlobaLeaks within third party websites.
+For the user manual refer to the [GlobaLeaks's User Manual](https://globaleaks.readthedocs.io/en/latest/).
 
 ## Software Security
 The security and anonymity features built into GlobaLeaks:
@@ -50,7 +16,7 @@ The security and anonymity features built into GlobaLeaks:
 * [Security Awareness](https://github.com/globaleaks/GlobaLeaks/wiki/Security-Awareness) - Tips and privacy warnings in the user interface
 
 ## Software Development
-Consult first the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary) and familiarise yourself with the terms used.
+Consult first the [Glossary](https://globaleaks.readthedocs.io/en/latest/Glossary.html) and familiarise yourself with the terms used.
 For a general understanding of the project, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub).
 A deeper understanding of GlobaLeaks' architecture can be attained by reading [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture).
 
@@ -87,14 +53,6 @@ The [[Release Procedure]] outlines preparation and publishing of new versions of
 
 ### Releases Archive
 GlobaLeaks releases are archived in our official deb repository: [deb.globaleaks.org](https://deb.globaleaks.org/)
-
-## Infrastructure
-The GlobaLeaks team makes use of several cloud services and donated servers to manage various services related to the project.
-
-This section describes our own computing infrastructure. *Please note* that we do not accept leaks or submissions. This infrastructure is only used for project development.
-
- * [[Cloud Services]] that run GlobaLeaks development infrastructure.
- * [[Dedicated Servers]] that run GlobaLeaks testing and development instances.
 
 ## Software License
 
