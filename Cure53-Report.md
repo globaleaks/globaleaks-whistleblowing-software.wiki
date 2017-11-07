@@ -26,7 +26,5 @@ In the following we list all issues with their status and reference to GitHub co
 * [GL 01-016 Weak filesystem permissions enable local attacks ( Medium )](https://github.com/globaleaks/GlobaLeaks/issues/303)
 * [GL 01-017 Readable hard - coded credentials might compromise users ( Low )](https://github.com/globaleaks/GlobaLeaks/issues/317)
 
-### Open issue
-
 
 The GlobaLeaks team would like to thank Cure53 for the audit and Open Technology Fund for sponsoring this event.
