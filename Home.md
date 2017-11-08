@@ -3,7 +3,7 @@
 
 The following sections form the GlobaLeaks's Developer Documentation.
 
-For the user manual refer to the [GlobaLeaks's User Manual](https://globaleaks.readthedocs.io/en/latest/).
+For the user manual refer to the [GlobaLeaks's User Manual](https://docs.globaleaks.org/).
 
 ## Software Security
 The security and anonymity features built into GlobaLeaks:
