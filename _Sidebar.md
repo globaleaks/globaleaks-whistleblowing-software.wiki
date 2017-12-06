@@ -1,4 +1,4 @@
-**[Developer Documentation](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-globaleaks-documentation)**
+**[Documentation](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-globaleaks-documentation)**
 
 * [User Manual](https://globaleaks.readthedocs.io/en/latest/)
 * [Software Security](https://github.com/globaleaks/GlobaLeaks/wiki#software-security)
