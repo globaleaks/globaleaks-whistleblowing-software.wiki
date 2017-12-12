@@ -71,13 +71,7 @@ In a development environment, we can't rely on these path. Therefore, we need to
 Note that all of the following commands are executed from `GlobaLeaks/backend`.
 
 ```bash
-./bin/globaleaks -z "Random GL Dev" -d -n
-```
-
-When running the globaleaks backend in a VM or an external server, to inform the backend of the server's ethernet IP address add the "-a" and "-i" options as follows – assuming the IP of the VM running globaleaks is 172.16.225.238:
-
-```bash
-./bin/globaleaks -z "blah@blah.org" -d -n -i 172.16.225.238 -a 172.16.225.238
+./bin/globaleaks -z "Developer Name" -n
 ```
 
 When the backend starts, the service will expose these urls:
@@ -98,7 +92,6 @@ Some useful options for development are:
 ```
     -l DEBUG, --loglevel DEBUG: enable verbose debug logging
     -n, --nodeamon: do not run in background, ^C kills the process
-    -d, --disable-mail-torification: do not use Tor for email notifications
 ```
 
 For even more control of the development settings, modify the `settings.py file in `backend/globaleaks/`
@@ -114,7 +107,7 @@ Ensure that the system is working properly by running the unit tests:
 Additionally test that the system works end to end using a browser test:
 ```bash
 # Daemonize a fresh instance of globaleaks:
-./bin/globaleaks -z "rando calrissian" -n -d
+./bin/globaleaks -z "run-name" -d
 # Run the browser tests (they require firefox)
 cd client
 grunt protractor:coverage
@@ -149,7 +142,6 @@ grunt updateTranslations
 ```
 
 ### Getting Help
-
 If you run into an error at this step or any previous step, read the [Troubleshooting Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide). If that doesn't help, please report the issue to the [ticketing system](https://github.com/globaleaks/globaleaks/issues) or try to resolve it yourself!
 
 ### Fin
