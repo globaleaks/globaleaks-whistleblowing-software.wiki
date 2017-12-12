@@ -17,7 +17,7 @@ These instructions can work on other systems such as Mac OSX. Just **note** that
 Clone the repository:
 
 ###
-````bash
+```bash
  git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
 
