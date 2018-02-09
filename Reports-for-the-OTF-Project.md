@@ -12,6 +12,7 @@ OTF Project 2017-2018:
 * [2017 October](https://docs.google.com/document/u/1/d/e/2PACX-1vRkTLo9a0Exe_t4w1yCVZMx7uhG62QkLsU-muVEjLLDBswxYODmVhteWN8KXqNbMmI8SNaSrkI0LD7r/pub)
 * [2017 November](https://docs.google.com/document/d/e/2PACX-1vSCePBXgbjcVraeg_6mecZMbdifyIDXsYFECj2AhKWo4kkG3efuUu5sWItcT7Zhz7FVWl3ws1syuPXm/pub)
 * [2017 December](https://docs.google.com/document/d/e/2PACX-1vRvKMAb3nGbknf5X7ySD4i0GVNMQy6MCVZ67ApKmlcsrF3afBZ6QlLKuZdCWj2UmUgU0agyUS9vY3bE/pub)
+* [2018 January](https://docs.google.com/document/d/e/2PACX-1vR78hv2zdqsDXfcZUD3q9Wg47mpFrbsEQCoQbiKO7kdm7QzwfB6lWNB_rwwxeoDRS6jJlGip_tJrh1_/pub)
 
 OTF Project 2014-2016:
 
