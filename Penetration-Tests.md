@@ -12,7 +12,7 @@ These are the detailed reports of penetration tests we've received, along with t
 | 2013 Q2  | GlobaLeaks | [Cure53](https://cure53.de/) | Web Security Audit | [[Cure53-Report]] | 
 | 2013 Q4  | Tor2web | [VeraCode](https://www.veracode.com/) | Overall Audit | [[VeraCode-Report]] |
 | 2014 | GlobaLeaks | [LeastAuthority](https://leastauthority.com/) | Source Code Audit | [[LeastAuthority-Report]]
-| 2018 | GlobaLeaks | [SubGraph](https://subgraph.com/) | Overall Audit | [report|[Security-Audit-5:-Team-Subgraph]]
+| 2018 | GlobaLeaks | [SubGraph](https://subgraph.com/) | Overall Audit | [[report|Security-Audit-5:-Team-Subgraph]]
 
 
 If you want to carry out or sponsor an Independent Security Audit, please email projects at  info@globaleaks.org
