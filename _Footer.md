@@ -1,1 +1,1 @@
-2011-2017 [Hermes Center for Transparency and Digital Human Rights](https://www.hermescenter.org).
+2011-2018 [Hermes Center for Transparency and Digital Human Rights](https://www.hermescenter.org).
