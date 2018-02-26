@@ -8,11 +8,11 @@ These are the detailed reports of penetration tests we've received, along with t
 
 | Date | Software | Auditor | Goal | Report | 
 | ------------- | ----------- | ----------- | ----------- | ----------- | 
-| 2013 Q1   | GlobaLeaks | [iSecPartners](https://www.isecpartners.com) | Architecture Audit | [[iSecPartners-Re]] | 
-| 2013 Q2  | GlobaLeaks | [Cure53](https://cure53.de/) | Web Security Audit | [[Cure53-Report]] | 
-| 2013 Q4  | Tor2web | [VeraCode](https://www.veracode.com/) | Overall Audit | [[VeraCode-Report]] |
-| 2014 | GlobaLeaks | [LeastAuthority](https://leastauthority.com/) | Source Code Audit | [[LeastAuthority-Report]]
-| 2018 | GlobaLeaks | [SubGraph](https://subgraph.com/) | Overall Audit | [[report|Security-Audit-5:-Team-Subgraph]]
+| 2013 Q1   | GlobaLeaks | [iSecPartners](https://www.isecpartners.com) | Architecture Audit | [report](https://github.com/globaleaks/GlobaLeaks/wiki/Security-Audit-1:-iSecPartners) | 
+| 2013 Q2  | GlobaLeaks | [Cure53](https://cure53.de/) | Web Security Audit | [report](https://github.com/globaleaks/GlobaLeaks/wiki/Security-Audit-2:-Cure53) | 
+| 2013 Q4  | Tor2web | [VeraCode](https://www.veracode.com/) | Overall Audit | [report](https://github.com/globaleaks/GlobaLeaks/wiki/Security-Audit-3:-VeraCode) |
+| 2014 | GlobaLeaks | [LeastAuthority](https://leastauthority.com/) | Source Code Audit | [report](https://github.com/globaleaks/GlobaLeaks/wiki/Security-Audit-4:-LeastAuthority)
+| 2018 | GlobaLeaks | [SubGraph](https://subgraph.com/) | Overall Audit | [report](https://github.com/globaleaks/GlobaLeaks/wiki/Security-Audit-5:-Team-Subgraph)
 
 
 If you want to carry out or sponsor an Independent Security Audit, please email projects at  info@globaleaks.org
