@@ -15,4 +15,4 @@ These are the detailed reports of penetration tests we've received, along with t
 | 2018 | GlobaLeaks | [SubGraph](https://subgraph.com/) | Overall Audit | [[Security-Audit-5:-Team-Subgraph]]
 
 
-If you want to carry out or sponsor an Independent Security Audit, please email projects at logioshermes.org 
+If you want to carry out or sponsor an Independent Security Audit, please email projects at  info@globaleaks.org
