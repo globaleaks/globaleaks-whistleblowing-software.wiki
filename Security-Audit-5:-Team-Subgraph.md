@@ -2,7 +2,7 @@ GlobaLeaks received its fifth security audit conducted by the [Subgraph](https:/
 
 The penetration test yielded an overall of 2 issues along with some additional design and implementation suggestions.
 
-The complete report is available for download: [report](https://drive.google.com/file/d/0B6tQ4kKC2rLzUnc5WlU5LTU3cjQ/edit?usp=sharing)
+The complete report is available for download: [report](https://drive.google.com/open?id=1GiHWMmOf5sJKpoM0o-OiSvOnqXq57wGL)
 
 No high impact security issue has been identified.
 
