@@ -18,7 +18,7 @@ Configure dput for the upload to `deb.globaleaks.org`:
     method = scp
     fqdn = deb.globaleaks.org
     incoming = /srv/packages/mini-dinstall/incoming
-    allowed_distributions = (jessie|wheezy|xenial|trusty)
+    allowed_distributions = (wheezy|jessie|stretch|trusty|xenial)
 
 ## Step by Step Release Tagging
 
@@ -89,7 +89,7 @@ GlobaLeaks can be built just like any other debian package. Refer to Debian's [N
 
 For each distro/version you should checkout on the relevant branch and perform the following packaging steps.
 
-Available distributions: precise, trusty,(ubuntu) wheezy, jessie (debian)
+Available distributions: trusty,xenial (ubuntu) wheezy, jessie, stretch (debian)
 
 ```bash
 "mkdir GLRelease"
