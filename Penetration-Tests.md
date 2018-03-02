@@ -1,6 +1,6 @@
 The GlobaLeaks Project is periodically subject to independent security audit and penetration tests in order to verify and improve the security of the system.
 
-Thanks to the [Open Technology Fund](https://www.opentechfund.org) [GlobaLeaks](https://globaleaks.org) received already 5 independent penetration tests here available.
+Thanks to the [Open Technology Fund](https://www.opentechfund.org) GlobaLeaks received already 5 independent penetration tests here available.
 
 Many others, during the years, have been performed by some private adopters.
 
