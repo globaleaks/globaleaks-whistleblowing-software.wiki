@@ -18,5 +18,6 @@ This section lists the various software used.
 
 ### Software used to build the client
 * [AngularJS](http://angularjs.org/), an open-source JavaScript framework, maintained by Google, that assists with running single-page applications;
-* [Bootstrap](https://getbootstrap.com/), open source toolkit for developing with HTML, CSS, and JS;* [OpenPGP.js](https://github.com/openpgpjs/openpgpjs), an OpenPGP implementation for JavaScript;
+* [Bootstrap](https://getbootstrap.com/), open source toolkit for developing with HTML, CSS, and JS;
+* [OpenPGP.js](https://github.com/openpgpjs/openpgpjs), an OpenPGP implementation for JavaScript;
 * [Grunt](http://gruntjs.com/), a JavaScript Task Runner;
