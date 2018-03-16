@@ -126,7 +126,7 @@ grunt protractor:test
 
 
 ### Deal with the internationalization of GlobaLeaks
-In order to push translations on Transifex the following grunt commends are available.
+In order to push translations on Transifex the following grunt commands are available.
 
 All the commands should be run from inside the `/client` directory.
 
