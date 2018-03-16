@@ -26,7 +26,7 @@ Install the latest versions of Pip and Virtualenv:
 ###
 ```bash
 sudo apt-get update
-sudo apt-get install build-essential python-pip libssl-dev libffi-dev python-virtualenv python-dev
+sudo apt-get install -y build-essential python-pip libssl-dev libffi-dev python-virtualenv python-dev
 ```
 
 Install the latest versions of NodeJS and NPM:
