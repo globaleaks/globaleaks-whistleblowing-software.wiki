@@ -9,7 +9,7 @@ As part of efforts to handle import/export, distribution, and versioning of ques
         "questionnaire_schema": 1,
 
         ## The Document UUID stays the same through the life of questionnare (mandatory)
-        "questionnare_uuid": "953617f2-9d01-4ee4-88b3-1c4430f6fd81",
+        "questionnaire_uuid": "953617f2-9d01-4ee4-88b3-1c4430f6fd81",
 
         ## Changeset UUID - refers to THIS set of changes.
         "changeset_uuid": "b5170bcd-0ffd-4469-93e0-14bc6029812a",
