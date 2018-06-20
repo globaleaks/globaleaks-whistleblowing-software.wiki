@@ -48,13 +48,6 @@ Continuation lines should be wrapper like this:
     foo = long_function_name(var_one, var_two,
                              var_three, var_four)
 
-or this:
-
-    def long_function_name(var_one,
-                var_two, var_three,
-                var_four):
-        print(var_one)
-
 They should NOT be wrapper like this:
 
     foo = long_function_name(var_one, var_two,
