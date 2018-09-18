@@ -3,6 +3,7 @@ The following is the repository of the periodic reports we produce on monthly ba
 Project: ```OTF```
 
 OTF Project 2017-2018:
+* [2018 August](https://docs.google.com/document/d/e/2PACX-1vSUd5kh3BoXF2JodH-6QZjgvF7pFQ8Z59YnRD1dkOp6STr-jcDMUryKy5SoCSlxQ0ec10zujV9t4wYi/pub)
 * [2018 July](https://docs.google.com/document/d/e/2PACX-1vTApzrdUi37ZorDg-utxzpHxPS6pAzDykYbOs04fo_i-r1gJpKlQ1wtbX5ZBhhVnlchCKNzdnejQqRF/pub)
 * [2018 June](https://docs.google.com/document/d/e/2PACX-1vTffcXL_9iOM_4QRYhvugssJqouNM1sopWx3UY-WNZ7MEW5a3t09TqgyNQNIV-DpmI0u3RmLs1kEfHE/pub)
 * [2018 May](https://docs.google.com/document/d/e/2PACX-1vSCmCqEUP1O0BqinNHNsNua8Chq9h6lqAy2-mIEjTjY4WvI643lCnBKVZIsheOA1fQzBn2JkdryBgnV/pub)
