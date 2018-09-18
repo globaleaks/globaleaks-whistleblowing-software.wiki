@@ -45,4 +45,4 @@ OTF Project 2014-2016:
 * [2014 November](https://docs.google.com/document/d/1VFLjjlfM1uwv6nPoiJy8N1oIEqXEKsdS_zbJg1WwbCE/pub)
 * [2014 October](https://docs.google.com/document/d/1q4rEKYYSyszqv54_OsK2eFD4d65h6wtGh0c8lUM78is/pub)
 * [2014 September](https://docs.google.com/document/d/1YkIW33zL4v1rlfOrmeTSkW_NLEFtgmPDsnKpkfTNIS0/pub)
-* [2014 July to August](https://docs.google.com/document/d/1Ou0uPob8Clc3-YrfKL7AjSnH_6G9p5Cz4bmOrKr8yhY/pub)
+* [2014 August](https://docs.google.com/document/d/1Ou0uPob8Clc3-YrfKL7AjSnH_6G9p5Cz4bmOrKr8yhY/pub)
