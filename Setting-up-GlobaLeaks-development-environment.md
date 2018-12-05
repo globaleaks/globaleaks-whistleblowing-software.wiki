@@ -1,7 +1,6 @@
 This guide will help you set up an environment for working with the Globaleaks code base. After completing this guide you will be ready to contribute to the Globaleaks project or customize your own installation of Globaleaks to the max!
 
-If you are an Ubuntu user you can skip this guide and use the official [setup_development_environment.sh](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/devel/scripts/setup_development_environment.sh) bash script.
-
+If you are an Ubuntu user you can skip this guide and use the official setup_development_environment.sh bash script. This script will clone the repository for you, so run it in the directory in which you want to develop GL
 
 ### Requirements
 This guide assumes you run a Debian based system.
