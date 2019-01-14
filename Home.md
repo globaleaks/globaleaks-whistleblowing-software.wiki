@@ -20,6 +20,8 @@ Consult first the [Glossary](https://globaleaks.readthedocs.io/en/latest/Glossar
 For a general understanding of the project, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub).
 A deeper understanding of GlobaLeaks' architecture can be attained by reading [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture).
 
+For Italian Audience, an article to the Rules that Public Agencies must follows to modify GlobaLeaks and redistribuite the modification: [Regole di Riuso a cui devono attenersi le Pubbliche Amministrazioni che modificano il software di Whistleblowing GlobaLeaks](https://www.globaleaks.org/it/anticorruzione/regole-di-riuso-a-cui-devono-attenersi-le-pubbliche-amministrazioni-che-modificano-il-software-di-whistleblowing-globaleaks/)
+
 ### Software Development Guidelines
 If you plan to contribute to the development of GlobaLeaks, the following setup and style guides is suggested reading:
 
