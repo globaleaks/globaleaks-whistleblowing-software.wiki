@@ -116,16 +116,6 @@ Simply as
 dput globaleaks ../globaleaks_${version}_all.changes
 ```
 
-### Generate GlobaLeaks images
-
-After generating a `GlobaLeaks` package, you can build the new images.
-Don't forget to test it manually too!
-
-```bash
-cd appliance/platform-version/
-/path/to/packer build -var deb=/path/to/globaleaks_*.deb template.json
-```
-
 ### GlobaLeaks Release Announcement Procedure
 * Prepare email message for announcement
 * Send an email to mailing lists
