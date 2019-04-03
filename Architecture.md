@@ -173,14 +173,6 @@ It will be the responsibility of such machine to process the incoming submission
 
 The submitted data will be stored on this node for a configurable amount of time.
 
-## Tor2web Node
-
-A user of GlobaLeaks interested in being anonymous will access it through its Tor Hidden Service address. The person running a GlobaLeaks node can optionally setup their own Tor2web instance or use the publicly available tor2web nodes.
-
-If you decide to run your own instance you will need to acquire an SSL certificate.
-
-The user of GlobaLeaks that accesses it through a tor2web node will not be anonymous, unless they are protecting themselves through other means. This means that the Tor2web node knows the IP address of the client.
-
 ## Public Website
 
 This is the public website of the initiative. It will be through such website that the whistleblower will discover of the initiative, get directions on how to stay safe and get delivered a copy of the globaleaks client software.
