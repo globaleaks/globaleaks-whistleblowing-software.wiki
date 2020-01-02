@@ -18,7 +18,7 @@ Configure dput for the upload to `deb.globaleaks.org`:
     method = scp
     fqdn = deb.globaleaks.org
     incoming = /srv/packages/mini-dinstall/incoming
-    allowed_distributions = (bionic|xenial|stretch)
+    allowed_distributions = (buster|bionic)
 
 ## Step by Step Release Tagging
 
@@ -74,7 +74,7 @@ export DEBEMAIL="info@globaleaks.org"
 dch -i
 git commit -a -m "commit before new tag message"
 git push origin
-git tag -s v0.1 -m 'GlobaLeaks version 0.1' -u $signing_user
+git tag -s v0.1 -m 'GlobaLeaks version 0.1'
 git push origin --tags
 ```
 ### Install build dependencies
