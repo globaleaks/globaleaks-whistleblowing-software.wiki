@@ -2,9 +2,9 @@
 
 * [User Manual](https://globaleaks.readthedocs.io/en/latest/)
 * [Software Security](https://github.com/globaleaks/GlobaLeaks/wiki#software-security)
-  * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub)
-  * [Application Security](https://docs.google.com/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub)
-  * [[Penetration Tests]]
+  * [Threat Model](https://www.globaleaks.org/docs/en/threat-model.pdf)
+  * [Application Security](https://www.globaleaks.org/docs/en/application-security.pdf)
+  * [Penetration Tests](https://www.globaleaks.org/docs/en/penetration-tests.pdf)
 
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-software-development)
   * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
