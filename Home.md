@@ -11,7 +11,7 @@ The security and anonymity features built into GlobaLeaks:
 * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) - an overview of GlobaLeaks with regards to security considerations.
 * [Application Security](https://docs.google.com/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub)
 * [Encryption](https://github.com/globaleaks/GlobaLeaks/wiki/Encryption) - protect of data in GlobaLeaks
-* [Penetration Tests](https://github.com/globaleaks/GlobaLeaks/wiki/Penetration-Tests) - all PT and Security Audits performed against GlobaLeaks
+* [Penetration Tests](https://www.globaleaks.org/docs/en/penetration-tests.pdf) - all PT and Security Audits performed against GlobaLeaks
 
 ## Software Development
 Consult first the [Glossary](https://globaleaks.readthedocs.io/en/latest/Glossary.html) and familiarise yourself with the terms used.
