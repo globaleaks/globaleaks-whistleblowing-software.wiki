@@ -6,7 +6,7 @@ If you are an Ubuntu user you can skip this guide and use the official setup_dev
 This guide assumes you run a Debian based system.
 
 We assume the following software is installed on your system:
-* [Python](http://python.org/download/) version 2.7 available as `python` in your path;
+* [Python](http://python.org/download/) version 3 available as `python` in your path;
 * [apt-get](http://manpages.ubuntu.com/manpages/wily/man8/apt-get.8.html) see the note below 
 
 These instructions can work on other systems such as Mac OSX. Just **note** that the commands that use `apt-get` will not be available. You must use other methods instead of `apt-get` and `curl` to install `npm`, `nodejs`, `pip`, and `virtualenv`.
@@ -25,37 +25,33 @@ Install the latest versions of Pip and Virtualenv:
 ###
 ```bash
 sudo apt-get update
-sudo apt-get install -y build-essential python-pip libssl-dev libffi-dev python-virtualenv python-dev
+apt-get install curl dh-apparmor debhelper devscripts dput git libssl-dev python3-dev python3-pip python3-setuptools python3-sphinx python3-venv
 ```
 
 Install the latest versions of NodeJS and NPM:
 
 ```bash
-curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
 Install the latest version of Grunt:
 
-```bash
-sudo npm install -g grunt-cli
-```
-
 Setup the client:
 
 ```bash
  cd GlobaLeaks/client
- npm install
- grunt copy:sources
+ npm install -d
+ grunt build
 ```
 
 Setup the backend and its dependencies:
 
 ```bash
  cd GlobaLeaks/backend
- virtualenv -p python2.7 glenv
+ python3 -menv glenv
  source glenv/bin/activate
- pip install -r requirements.txt
+ pip3 install -r requirements.txt
 ```
 
 ### Run the Backend
@@ -143,6 +139,6 @@ grunt updateTranslations
 ### Getting Help
 If you run into an error at this step or any previous step, read the [Troubleshooting Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide). If that doesn't help, please report the issue to the [ticketing system](https://github.com/globaleaks/globaleaks/issues) or try to resolve it yourself!
 
-### Fin
+### End
 
 Congratulations! You are done! If you found anything out of order, out of date, or inaccurate please create an issue!
