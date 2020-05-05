@@ -8,9 +8,9 @@ For the user manual refer to the [GlobaLeaks's User Manual](https://docs.globale
 ## Software Security
 The security and anonymity features built into GlobaLeaks:
 
-* [Threat Model](https://www.globaleaks.org/docs/en/threat-model.pdf) - an overview of GlobaLeaks with regards to security considerations.
-* [Application Security](https://www.globaleaks.org/docs/en/application-security.pdf) - the technical specification of globaleaks security capabilities
-* [Penetration Tests](https://www.globaleaks.org/docs/en/penetration-tests.pdf) - all PT and Security Audits performed against GlobaLeaks
+* [Threat Model](https://docs.globaleaks.org/en/latest/security/ThreatModel.html) - an overview of GlobaLeaks with regards to security considerations.
+* [Application Security](https://docs.globaleaks.org/en/latest/security/ApplicationSecurity.html) - the technical specification of globaleaks security capabilities
+* [Penetration Tests](https://docs.globaleaks.org/en/latest/security/PenetrationTests.html) - all PT and Security Audits performed against GlobaLeaks
 
 ## Software Development
 Consult first the [Glossary](https://globaleaks.readthedocs.io/en/latest/Glossary.html) and familiarise yourself with the terms used.
