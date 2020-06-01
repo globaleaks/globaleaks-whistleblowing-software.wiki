@@ -5,19 +5,9 @@ The following sections form the GlobaLeaks's Developer Documentation.
 
 For the user manual refer to the [GlobaLeaks's User Manual](https://docs.globaleaks.org/).
 
-## Software Security
-The security and anonymity features built into GlobaLeaks:
-
-* [Threat Model](https://docs.globaleaks.org/en/latest/security/ThreatModel.html) - an overview of GlobaLeaks with regards to security considerations.
-* [Application Security](https://docs.globaleaks.org/en/latest/security/ApplicationSecurity.html) - the technical specification of globaleaks security capabilities
-* [Penetration Tests](https://docs.globaleaks.org/en/latest/security/PenetrationTests.html) - all PT and Security Audits performed against GlobaLeaks
+For Italian Audience, an article to the Rules that Public Agencies must follows to modify GlobaLeaks and redistribuite the modification: [Regole di Riuso a cui devono attenersi le Pubbliche Amministrazioni che modificano il software di Whistleblowing GlobaLeaks](https://www.globaleaks.org/it/anticorruzione/regole-di-riuso-a-cui-devono-attenersi-le-pubbliche-amministrazioni-che-modificano-il-software-di-whistleblowing-globaleaks/)
 
 ## Software Development
-Consult first the [Glossary](https://globaleaks.readthedocs.io/en/latest/Glossary.html) and familiarise yourself with the terms used.
-For a general understanding of the project, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub).
-A deeper understanding of GlobaLeaks' architecture can be attained by reading [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture).
-
-For Italian Audience, an article to the Rules that Public Agencies must follows to modify GlobaLeaks and redistribuite the modification: [Regole di Riuso a cui devono attenersi le Pubbliche Amministrazioni che modificano il software di Whistleblowing GlobaLeaks](https://www.globaleaks.org/it/anticorruzione/regole-di-riuso-a-cui-devono-attenersi-le-pubbliche-amministrazioni-che-modificano-il-software-di-whistleblowing-globaleaks/)
 
 ### Software Development Guidelines
 If you plan to contribute to the development of GlobaLeaks, the following setup and style guides is suggested reading:
@@ -25,11 +15,6 @@ If you plan to contribute to the development of GlobaLeaks, the following setup 
 - [How to setup a GlobaLeaks development environment](https://github.com/globaleaks/GlobaLeaks/wiki/setting-up-globaleaks-development-environment)
 - [Code styles guidelines for Backend development](https://github.com/globaleaks/GlobaLeaks/wiki/code-style-guidelines-for-globaleaks-backend-development)
 - [Code styles guidelines for Client development](https://github.com/globaleaks/GlobaLeaks/wiki/code-style-guidelines-for-globaleaks-client-development)
-
-### Software Internationalization
-An effort in coordination with the [Localization Lab](http://www.localizationlab.org) to localize GlobaLeaks in [more than 20 languages](https://www.transifex.com/projects/p/globaleaks/) is ongoing.
-
-To read more about how translation works and how you can help, visit the [Localization Lab's translator guide](http://www.localizationlab.org/guide).
 
 ### Unit-Testing
 The GlobaLeaks codebase is continuously and comprehensively unit tested thanks to both [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/), and [Codacy](https://codacy.com).
