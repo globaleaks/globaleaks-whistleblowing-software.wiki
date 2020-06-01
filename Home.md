@@ -17,7 +17,7 @@ If you plan to contribute to the development of GlobaLeaks, the following setup 
 - [Code styles guidelines for Client development](https://github.com/globaleaks/GlobaLeaks/wiki/code-style-guidelines-for-globaleaks-client-development)
 
 ### Unit-Testing
-The GlobaLeaks codebase is continuously and comprehensively unit tested thanks to both [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/), and [Codacy](https://codacy.com).
+The GlobaLeaks codebase is continuously and comprehensively unit tested thanks to both [Travis CI](https://travis-ci.org/), [Codacy](https://codacy.com) and [Saucelabs](https://saucelabs.com/).
 
 #### Build Quality Indicators
 | Branch | Status | Quality | Coverage | Browser Compatibility
