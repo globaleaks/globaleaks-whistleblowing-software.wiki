@@ -77,12 +77,6 @@ git push origin
 git tag -s v0.1 -m 'GlobaLeaks version 0.1'
 git push origin --tags
 ```
-### Install build dependencies
-To install build dependencies execute:
-```bash
-"mk-build-deps -i"
-```
-At this point, you are ready to build the package.
 
 ### Build GlobaLeaks for each supported platform
 GlobaLeaks can be built just like any other debian package. Refer to Debian's [New Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/) for any trouble.
